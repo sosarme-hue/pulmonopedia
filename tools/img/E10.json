@@ -1,0 +1,7 @@
+{
+  "tos": {"files": ["Woman coughing.png", "A woman coughing in a railway carriage. Lithograph after H.M Wellcome L0024875.jpg"], "wiki": "Chronic cough", "q": "person coughing"},
+  "disnea": {"files": ["Signs of respiratory distress illustration.png", "SymptomsFeverCoughSOB (cropped).jpg"], "wiki": "Shortness of breath", "q": "shortness of breath dyspnea illustration"},
+  "hemoptisis": {"files": ["Lung - Therapeutic Bronchial Artery Embolization With Spherical Microspheres (49160126541).jpg", "Hemoptysis (hy).png"], "wiki": "Hemoptysis", "q": "bronchial artery embolization hemoptysis"},
+  "respiracion": {"files": ["Gray955.png", "2303 Anatomy of Nose-Pharynx-Mouth-Larynx.jpg", "Larynx Willis Gray 1858 681.png"], "wiki": "Vocal cord dysfunction", "q": "larynx vocal cords anatomy"},
+  "prematuro": {"files": ["Premature infant CPAP.jpg", "Premature infant receiving care in an incubator at a clinic in Dnipro, Ukraine, using neonatal equipment provided by Nova Ukraine.jpg", "Infant-Incubator-wBaby-1978-USA.jpg"], "wiki": "Bronchopulmonary dysplasia", "q": "premature infant incubator CPAP"}
+}

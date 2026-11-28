@@ -1,0 +1,7 @@
+{
+  "radon": {"files": ["Radon detector.jpg", "Radon Map Europe.png"], "wiki": "Health effects of radon", "q": "radon detector home"},
+  "vacunacion": {"files": ["Flu vaccination.jpg", "Influenza vaccine.jpg"], "wiki": "Influenza vaccine", "q": "influenza vaccination injection arm"},
+  "avion": {"files": ["Airplane cabin.jpg", "Portable oxygen concentrator.jpg"], "wiki": "Cabin pressurization", "q": "aircraft cabin interior passengers"},
+  "respirar": {"files": ["Pursed lip breathing.jpg", "Diaphragmatic breathing.gif"], "wiki": "Pursed-lip breathing", "q": "breathing exercise physiotherapy"},
+  "embarazo": {"files": ["Pregnant woman.jpg", "Pregnancy 26 weeks 1.jpg"], "wiki": "Asthma in pregnancy", "q": "pregnant woman portrait"}
+}

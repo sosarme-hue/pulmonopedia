@@ -1,0 +1,7 @@
+{
+  "alveolo": {"files": ["Alveolus diagram.svg", "Blausen 0766 RespiratorySystem 02.png"], "wiki": "Diffusing capacity for carbon monoxide", "q": "pulmonary alveoli gas exchange illustration"},
+  "sueno": {"files": ["Obstruction ventilation apnée sommeil.svg", "Polysomnography.jpg"], "wiki": "Apnea–hypopnea index", "q": "polysomnography sleep study recording"},
+  "cuestionario": {"files": ["Questionnaire.jpg"], "wiki": "MRC breathlessness scale", "q": "medical questionnaire form clipboard"},
+  "escala": {"files": ["Stethoscope-2.png"], "wiki": "CURB-65", "q": "clinical risk score medical assessment"},
+  "nino": {"files": ["Pulse oximeter.jpg"], "wiki": "Vital signs", "q": "child pulse oximeter finger paediatric"}
+}

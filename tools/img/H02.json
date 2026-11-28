@@ -1,0 +1,10 @@
+{
+  "p-graham": {"files": ["Evarts Ambrose Graham. Photograph. Wellcome V0026470.jpg", "Portrait of Ewarts Ambrose Graham Wellcome M0017929.jpg"], "wiki": "Evarts Ambrose Graham", "q": "Evarts Ambrose Graham surgeon portrait"},
+  "p-waksman": {"files": ["Selman Waksman NYWTS.jpg", "Selman Waksman.jpg"], "wiki": "Selman Waksman", "q": "Selman Waksman portrait"},
+  "p-doll": {"files": ["Richard Doll.jpg", "Austin Bradford Hill.jpg"], "wiki": "Richard Doll", "q": "Richard Doll epidemiologist portrait"},
+  "p-ibsen": {"files": [], "wiki": "Bjørn Aage Ibsen", "q": "Bjørn Ibsen anaesthesiologist"},
+  "p-avery": {"files": [], "wiki": "Mary Ellen Avery", "q": "Mary Ellen Avery pediatrician"},
+  "p-aoyagi": {"files": [], "wiki": "Takuo Aoyagi", "q": "Takuo Aoyagi pulse oximetry"},
+  "p-sullivan": {"files": [], "wiki": "Colin Sullivan (physician)", "q": "Colin Sullivan CPAP inventor"},
+  "p-cooper": {"files": [], "wiki": "Joel D. Cooper", "q": "Joel D. Cooper thoracic surgeon"}
+}

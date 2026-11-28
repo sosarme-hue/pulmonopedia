@@ -1,0 +1,20 @@
+{
+  "ambulancia": {"files": ["Ambulancia Madrid.jpg", "UTIMValencia.jpg", "Ambulancia-samur-leon-villadiego-junio-2021-a.jpg"], "wiki": "Ambulance", "q": "ambulancia soporte vital avanzado España"},
+  "dea": {"files": ["AED - Automated external defibrillator in compartment with sign above.jpg", "Automated external defibrillator on the Pablo Ruiz Picasso Promenade 01.jpg", "Modern AED Automated external defibrillator.png"], "wiki": "Automated external defibrillator", "q": "automated external defibrillator public"},
+  "cardioversion": {"files": ["Blausen 0169 Cardioversion.png", "Electrical cardioversion.jpg", "Cardioversion.jpg"], "wiki": "Cardioversion", "q": "electrical cardioversion"},
+  "stent": {"files": ["Blausen 0034 Angioplasty Stent 01.png", "Stent4 fcm.jpg"], "wiki": "Percutaneous coronary intervention", "q": "coronary stent angioplasty illustration"},
+  "bypass": {"files": ["Blausen 0152 CABG All.png", "Heart saphenous coronary grafts.jpg", "Coronary artery bypass surgery Image 657B-PH.jpg"], "wiki": "Coronary artery bypass surgery", "q": "coronary artery bypass graft illustration"},
+  "tavi": {"files": ["TAVRprocedure.jpg", "TAVI und Sklerose Aorta 91W - CR pa - 001.jpg"], "wiki": "Transcatheter aortic valve replacement", "q": "transcatheter aortic valve implantation"},
+  "mitraclip": {"files": ["MitraClip 78jw - Roe2 Ebenen - 001.jpg", "Mitralclips - Roe pa - 001.jpg"], "wiki": "Transcatheter mitral valve repair", "q": "MitraClip mitral valve repair"},
+  "endoprotesis": {"files": ["Abdominal Aortic Aneurysm - First non-surgical repair.png", "FenGraft.jpg", "Femoral endovascular procedure.jpg"], "wiki": "Endovascular aneurysm repair", "q": "endovascular aneurysm repair stent graft"},
+  "marcapasos": {"files": ["St Jude Medical pacemaker with ruler.jpg", "Blausen 0696 PacemakerPlacement-es.png", "Blausen 0696 PacemakerPlacement.png"], "wiki": "Artificial cardiac pacemaker", "q": "pacemaker device leads"},
+  "dai": {"files": ["Implantable cardioverter defibrillator with lead.jpg", "Implantable cardioverter-defibrillator.jpg", "Implantable cardioverter defibrillator chest X-ray.jpg"], "wiki": "Implantable cardioverter-defibrillator", "q": "implantable cardioverter defibrillator"},
+  "trc": {"files": ["\"CRT - D\" cardiac resynchronization therapy with defibrillator.jpg", "Cardiac resynchronisation therapy.png"], "wiki": "Cardiac resynchronization therapy", "q": "cardiac resynchronization therapy chest x-ray"},
+  "ablacion": {"files": ["Herzkatheterlabor.jpg"], "wiki": "Catheter ablation", "q": "catheter ablation atrial fibrillation electrophysiology"},
+  "orejuela": {"files": ["Left Atrial Appendage Occlusion Device.jpg", "3D Medical Animation of Left Atrial Appendage Occlusion.jpg"], "wiki": "Left atrial appendage occlusion", "q": "left atrial appendage occlusion device"},
+  "rehabilitacion": {"files": ["Pacientes Rehabilitación Cardiaca.jpg", "Cardiac Rehabilitation Unit, County Hospital, Griffithstown - geograph.org.uk - 5631227.jpg"], "wiki": "Cardiac rehabilitation", "q": "cardiac rehabilitation exercise patients"},
+  "trasplante": {"files": ["Heart transplant surgeon.jpg", "Heart transplant closeup.jpg", "Heart transplant.jpg"], "wiki": "Heart transplantation", "q": "heart transplant surgery"},
+  "cirugia-congenita": {"files": ["Heart Surgery Practice.jpg"], "wiki": "Congenital heart defect", "q": "paediatric congenital heart surgery"},
+  "varices-tratamiento": {"files": ["Varicose vein after treatment by endovenous laser therapy (EVLT).jpg", "Sclerotherapy (Illustration).png"], "wiki": "Endovenous laser treatment", "q": "endovenous laser ablation varicose veins"},
+  "denervacion": {"files": ["Renale Denervation Katholisches Klinikum Essen.jpg"], "wiki": "Renal denervation", "q": "renal denervation catheter"}
+}

@@ -1,0 +1,7 @@
+{
+  "guia-asma": {"files": ["Asthma spacer adult.JPG", "Inhaler.jpg", "Asthma (Lungs).png"], "wiki": "Asthma", "q": "adult asthma inhaler spacer"},
+  "crisis": {"files": ["Asthma attack-illustration NIH.jpg", "Asthma spacer.JPG", "Peak flow meter.jpg"], "wiki": "Acute severe asthma", "q": "asthma attack inhaler spacer"},
+  "guia-nino": {"files": ["Treating Kids with Asthma.jpg", "Treating Kids with Asthma (5) (7163885241).jpg", "Asthma spacer.JPG"], "wiki": "Asthma in children", "q": "child asthma spacer mask"},
+  "guia-epoc": {"files": ["Copd versus healthy lung.jpg", "Centrilobular emphysema 865 lores.jpg"], "wiki": "Chronic obstructive pulmonary disease", "q": "COPD lungs illustration"},
+  "urgencias": {"files": ["Emergency room.jpg"], "wiki": "Acute exacerbation of chronic obstructive pulmonary disease", "q": "hospital emergency department non-invasive ventilation"}
+}

@@ -1,0 +1,9 @@
+{
+  "tecnica": {"files": ["Metered-Dose Inhaler Open Mouth (Adult).png", "Metered-Dose Inhaler Closed Mouth (Adult).png", "Metered-Dose Inhaler (Adult).png"], "wiki": "Metered-dose inhaler", "q": "metered dose inhaler technique illustration"},
+  "camara": {"files": ["Metered-Dose Inhaler Spacer (Adult).png", "Metered-Dose Inhaler Spacer (Child).png", "Metered-Dose Inhaler Mask (Child).png"], "wiki": "Spacer (medicine)", "q": "inhaler spacer valved holding chamber nebulizer"},
+  "oxigeno": {"files": ["Nasal cannula.jpg", "Oxygen concentrator.jpg"], "wiki": "Oxygen therapy", "q": "home oxygen concentrator nasal cannula"},
+  "vmni": {"files": ["Non-invasive ventilation.jpg"], "wiki": "Non-invasive ventilation", "q": "non-invasive ventilation BiPAP face mask"},
+  "cpap": {"files": ["CPAP.png", "CPAP machine.jpg", "CPAP Mask.jpg"], "wiki": "Continuous positive airway pressure", "q": "CPAP machine mask sleep apnea"},
+  "ecmo": {"files": ["ECMO.jpg", "Extracorporeal membrane oxygenation.jpg"], "wiki": "Extracorporeal membrane oxygenation", "q": "ECMO machine intensive care"},
+  "ronquido": {"files": ["Obstruction ventilation apnée sommeil.svg", "Blausen 0848 Sleep Apnea.png", "Mandibular advancement splint.jpg"], "wiki": "Obstructive sleep apnea", "q": "obstructive sleep apnea airway mandibular advancement device"}
+}

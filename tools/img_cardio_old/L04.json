@@ -1,0 +1,9 @@
+{
+  "mitral": {"files": ["Heart mitral valve prolapse.svg", "Mitral Valve Prolapse.png", "Cardiovascular system - Chronic mitral regurgitation -- Smart-Servier.png"], "wiki": "Mitral regurgitation", "q": "mitral valve prolapse regurgitation illustration"},
+  "valvulas": {"files": ["Heart valves.png", "Diagram of the human heart (cropped).svg", "Heart diagram-en.svg"], "wiki": "Heart valve", "q": "heart valves diagram"},
+  "endocarditis": {"files": ["Gross pathology of vegetation of infective endocarditis, annotated.jpg", "Cardiovascular system - Endocarditis 1 -- Smart-Servier.png", "Endocarditis mitral. IMG 2895.jpg"], "wiki": "Infective endocarditis", "q": "infective endocarditis vegetation valve"},
+  "reumatica": {"files": ["Rheumatic heart disease, gross pathology 20G0013 lores.jpg", "Rheumatic heart disease - low mag.jpg", "Rheumatic heart disease world map - DALY - WHO2004.svg"], "wiki": "Rheumatic fever", "q": "rheumatic heart disease mitral valve"},
+  "mch": {"files": ["Blausen 0166 Cardiomyopathy Hypertrophic.png", "Hypertrophic obstructive cardiomyopathy.png"], "wiki": "Hypertrophic cardiomyopathy", "q": "hypertrophic cardiomyopathy heart illustration"},
+  "mcd": {"files": ["Blausen 0165 Cardiomyopathy Dilated.png", "Dilated Cardiomyopathy.jpg", "Blausen 0165 Cardiomyopathy Dilated.svg"], "wiki": "Dilated cardiomyopathy", "q": "dilated cardiomyopathy heart illustration"},
+  "arritmogenica": {"files": ["Arrhythmogenic right ventricular cardiomyopathy.jpg", "Cardiac magnetic resonance Arrhythmogenic right ventricular dysplasia.gif", "Arrhythmogenic right ventricular cardiomyopathy - histology.jpg"], "wiki": "Arrhythmogenic cardiomyopathy", "q": "arrhythmogenic right ventricular cardiomyopathy"}
+}

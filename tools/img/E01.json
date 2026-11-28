@@ -1,0 +1,8 @@
+{
+  "asma": {"files": ["Asthma before-after.png", "Asthma (Lungs).png", "Asthma attack-illustration NIH.jpg"], "wiki": "Asthma", "q": "asthma bronchus inflammation illustration"},
+  "asma-grave": {"files": ["Asthma attack-illustration NIH.jpg", "Asthma (Lungs).png"], "wiki": "Severe asthma", "q": "severe asthma inhaler"},
+  "asma-infantil": {"files": ["Treating Kids with Asthma.jpg", "Treating Kids with Asthma (5) (7163885241).jpg"], "wiki": "Childhood asthma", "q": "child inhaler spacer asthma"},
+  "rinitis": {"files": ["Blausen 0015 AllergicRhinitis.png", "Depiction of a person suffering from Allergic Rhinitis.png", "Misc pollen colorized.jpg"], "wiki": "Allergic rhinitis", "q": "allergic rhinitis pollen"},
+  "cilios": {"files": ["Bronchiolar epithelium 3 - SEM.jpg", "Blausen 0766 RespiratoryEpithelium.png"], "wiki": "Primary ciliary dyskinesia", "q": "respiratory epithelium cilia microscopy"},
+  "bronquiolos": {"files": ["Illu bronchi lungs.jpg", "Bronchiolar epithelium 3 - SEM.jpg"], "wiki": "Bronchiolitis obliterans", "q": "bronchioles alveoli illustration"}
+}

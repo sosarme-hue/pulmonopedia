@@ -1,0 +1,8 @@
+{
+  "pulsioximetro": {"files": ["Pulse oximeter.jpg", "Pulse Oximeter.jpg", "Oximeter.jpg"], "wiki": "Pulse oximetry", "q": "fingertip pulse oximeter oxygen saturation"},
+  "gasometria": {"files": ["Arterial blood gas syringe.jpg", "Blood gas analyzer.jpg"], "wiki": "Arterial blood gas test", "q": "arterial blood gas syringe analyzer"},
+  "rx-torax": {"files": ["Chest Xray PA 3-8-2010.png", "Normal posteroanterior (PA) chest radiograph (X-ray).jpg"], "wiki": "Chest radiograph", "q": "normal chest x-ray posteroanterior"},
+  "tc-torax": {"files": ["Thorax CT peripheres Bronchialcarcinom li OF.jpg", "CT of the thorax lung window.jpg"], "wiki": "High-resolution computed tomography", "q": "chest CT lung window axial"},
+  "cribado": {"files": ["UPMCEast CTscan.jpg"], "wiki": "Lung cancer screening", "q": "CT scanner low dose lung cancer screening"},
+  "pet": {"files": ["PET-MIPS-anim.gif", "PET-image.jpg"], "wiki": "Positron emission tomography", "q": "FDG PET-CT lung cancer"}
+}

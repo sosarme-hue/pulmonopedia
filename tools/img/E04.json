@@ -1,0 +1,8 @@
+{
+  "tos-ferina": {"files": ["Bordetella pertussis.jpg", "Pertussis.jpg"], "wiki": "Whooping cough", "q": "Bordetella pertussis bacteria"},
+  "resfriado": {"files": ["Sneeze.JPG", "Rhinovirus isosurface.png", "Rhinovirus.PNG"], "wiki": "Common cold", "q": "common cold sneeze rhinovirus"},
+  "tuberculosis": {"files": ["Tuberculosis-x-ray-1.jpg", "Mycobacterium tuberculosis 8438 lores.jpg", "TB Culture.jpg"], "wiki": "Tuberculosis", "q": "pulmonary tuberculosis chest x-ray"},
+  "micobacterias": {"files": ["Mycobacterium avium-intracellulare.jpg", "Lady windermere syndrome ct.JPG", "Mycobacterium kansasii growing on Lowenstein–Jensen medium.jpg"], "wiki": "Nontuberculous mycobacteria", "q": "Mycobacterium avium complex"},
+  "aspergillus": {"files": ["Aspergillus fumigatus 01.jpg", "Aspergilloma.jpg", "Aspergillus.jpg"], "wiki": "Aspergillosis", "q": "Aspergillus fumigatus microscopy"},
+  "absceso": {"files": ["Lung abscess.jpg", "Pleuraempyem mit angrenzend konsolidierter Lunge 66M - CT axial KM - 001.jpg", "Pleural empyema.jpg"], "wiki": "Lung abscess", "q": "lung abscess air fluid level x-ray"}
+}

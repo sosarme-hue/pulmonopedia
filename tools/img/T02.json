@@ -1,0 +1,8 @@
+{
+  "rehabilitacion": {"files": ["Pulmonary rehabilitation.jpg", "Stationary bicycle.jpg"], "wiki": "Pulmonary rehabilitation", "q": "pulmonary rehabilitation exercise COPD patient"},
+  "fisioterapia": {"files": ["Chest physiotherapy.jpg", "Flutter valve.jpg"], "wiki": "Airway clearance therapy", "q": "chest physiotherapy airway clearance device"},
+  "tabaco": {"files": ["Nicotine patch.JPG", "Cigarette.jpg"], "wiki": "Smoking cessation", "q": "nicotine patch smoking cessation"},
+  "vacuna": {"files": ["Influenza vaccination.jpg", "Flu vaccination.jpg"], "wiki": "Influenza vaccine", "q": "influenza vaccination injection arm"},
+  "cirugia": {"files": ["Video-assisted thoracoscopic surgery.jpg", "Da Vinci Surgical System.jpg"], "wiki": "Lobectomy", "q": "video-assisted thoracoscopic surgery lung lobectomy"},
+  "radioterapia": {"files": ["Linear accelerator.jpg", "Medical linear accelerator.jpg"], "wiki": "Stereotactic radiation therapy", "q": "linear accelerator radiotherapy room"}
+}

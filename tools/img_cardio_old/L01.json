@@ -1,0 +1,9 @@
+{
+  "hipertension": {"files": ["Blausen 0486 HighBloodPressure 01.png", "Omron HEM-7000 20110121.jpg", "Blood pressure measurement.jpg"], "wiki": "Hypertension", "q": "blood pressure measurement arm cuff"},
+  "colesterol": {"files": ["Blausen 0227 Cholesterol.png", "Lipemic plasma.jpg"], "wiki": "Hypercholesterolemia", "q": "cholesterol artery plaque illustration"},
+  "xantomas": {"files": ["Xanthoma.jpg", "Xanthelasma palpebrarum.jpg"], "wiki": "Familial hypercholesterolemia", "q": "tendon xanthoma familial hypercholesterolemia"},
+  "aterosclerosis": {"files": ["Blausen 0257 CoronaryArtery Plaque.png", "Late complications of atherosclerosis.PNG", "Atherosclerosis, aorta, gross pathology PHIL 846 lores.jpg"], "wiki": "Atherosclerosis", "q": "atherosclerosis plaque artery illustration"},
+  "sindrome-metabolico": {"files": ["Waist measurement.jpg", "Metabolic syndrome-es.svg", "Obesity6.JPG"], "wiki": "Metabolic syndrome", "q": "waist circumference measurement"},
+  "angina": {"files": ["Blausen 0259 CoronaryArteryDisease 02.png", "Angina pectoris.png"], "wiki": "Angina", "q": "coronary artery disease angina illustration"},
+  "infarto": {"files": ["Blausen 0463 HeartAttack.png", "Heart attack diagram.png", "Myocardial infarction.svg"], "wiki": "Myocardial infarction", "q": "myocardial infarction illustration"}
+}

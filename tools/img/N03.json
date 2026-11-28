@@ -1,0 +1,7 @@
+{
+  "n-cribado": {"files": ["Lung CA seen on CXR.jpg", "Thorax CT Lungenkarzinom.jpg"], "wiki": "Lung cancer screening", "q": "low-dose CT lung nodule"},
+  "n-inmunoterapia": {"files": ["Monoclonal antibodies.svg", "Antibody.svg"], "wiki": "Checkpoint inhibitor", "q": "PD-1 checkpoint inhibitor T cell illustration"},
+  "n-microcitico": {"files": ["Lung small cell carcinoma (1) by core needle biopsy.jpg", "Small cell lung cancer - cytology.jpg"], "wiki": "Small-cell carcinoma", "q": "small cell lung carcinoma histology"},
+  "n-robotica": {"files": ["Bronchoscopy nci-vol-1951-300.jpg"], "wiki": "Bronchoscopy", "q": "robotic bronchoscopy"},
+  "n-gli": {"files": ["Spirometry NIH.jpg", "Flow-volume-loop.svg"], "wiki": "Spirometry", "q": "spirometry test patient"}
+}

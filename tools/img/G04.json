@@ -1,0 +1,6 @@
+{
+  "guia-apnea": {"files": ["CPAP_Mask.jpg", "Blausen 0848 Sleep Apnea.png"], "wiki": "Obstructive sleep apnea", "q": "CPAP mask sleep apnea"},
+  "guia-tos": {"files": ["Coughing.jpg", "Cough.jpg"], "wiki": "Chronic cough", "q": "person coughing"},
+  "guia-oxigeno": {"files": ["Nasal cannula.jpg", "Oxygen concentrator.jpg", "Oxygen therapy.jpg"], "wiki": "Oxygen therapy", "q": "nasal cannula oxygen therapy"},
+  "guia-tabaco": {"files": ["Broken cigarette.jpg", "No smoking symbol.svg"], "wiki": "Smoking cessation", "q": "broken cigarette quit smoking"}
+}

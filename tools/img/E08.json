@@ -1,0 +1,8 @@
+{
+  "neumotorax": {"files": ["Pneumothorax CXR.jpg", "Blausen 0742 Pneumothorax.png"], "wiki": "Pneumothorax", "q": "pneumothorax chest x-ray"},
+  "diafragma": {"files": ["Gray391.png", "Diaphragm.png", "Pectus excavatum.jpg"], "wiki": "Thoracic diaphragm", "q": "thoracic diaphragm anatomy illustration"},
+  "apnea": {"files": ["Obstruction ventilation apnée sommeil.svg", "CPAP.png"], "wiki": "Obstructive sleep apnea", "q": "obstructive sleep apnea airway illustration"},
+  "hipoventilacion": {"files": ["CPAP.png", "Nasal cannula.jpg"], "wiki": "Obesity hypoventilation syndrome", "q": "non-invasive ventilation mask sleep"},
+  "neuromuscular": {"files": ["Blausen 0657 MultipolarNeuron.png"], "wiki": "Neuromuscular disease", "q": "motor neuron muscle fibre illustration"},
+  "insuficiencia-respiratoria": {"files": ["Plastic oxygen mask on an ER patient.jpg", "Nasal cannula.jpg"], "wiki": "Respiratory failure", "q": "oxygen mask patient hospital"}
+}

@@ -1,0 +1,12 @@
+{
+  "cc-adulto": {"files": ["Tetralogy of Fallot.svg", "Atrial septal defect-en.png", "Echocardiogram 4chambers.jpg"], "wiki": "Adult congenital heart disease", "q": "congenital heart defect illustration"},
+  "embarazo": {"files": ["Pregnancy 26 weeks 1.jpg", "Pregnant woman.jpg"], "wiki": "Pre-eclampsia", "q": "pregnant woman blood pressure measurement"},
+  "cardiooncologia": {"files": ["Echocardiogram 4chambers.jpg", "R-CHOP infusion (R,C,H,O components).jpg"], "wiki": "Cardio-oncology", "q": "chemotherapy infusion echocardiogram"},
+  "chagas": {"files": ["Triatoma infestans.jpg", "Trypanosoma cruzi in a blood smear.jpg"], "wiki": "Chagas disease", "q": "Triatoma infestans kissing bug"},
+  "urgencias": {"files": ["SESCAM ambulance.jpg", "Mercedes Benz Sprinter Spanish Red Cross ambulance, Irun, Spain. (17045693340).jpg"], "wiki": "Emergency medical services in Spain", "q": "ambulance Spain"},
+  "dolor-pecho": {"files": ["Heart Attack Chest Pain.png", "A man having a Heart Attack.png"], "wiki": "Myocardial infarction", "q": "chest pain heart attack illustration"},
+  "torax": {"files": ["Blausen 0458 Heart ThoracicCavity.png", "Heart-thorax-gray.gif"], "wiki": "Chest pain", "q": "thoracic cavity heart lungs illustration"},
+  "palpitaciones": {"files": ["Radial pulse.jpg", "Measurement of radial pulse.jpg"], "wiki": "Palpitations", "q": "taking radial pulse wrist"},
+  "edemas": {"files": ["Combinpedal.jpg", "Oedema.jpg"], "wiki": "Edema", "q": "pitting edema leg"},
+  "soplo": {"files": ["Doctor uses a stethoscope to examine a young patient.JPEG", "Auscultation of a women.jpg"], "wiki": "Heart murmur", "q": "heart auscultation stethoscope"}
+}

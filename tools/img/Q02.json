@@ -1,0 +1,9 @@
+{
+  "inhalador-faq": {"files": ["Albuterol Inhaler.JPG", "Ventolin Inhaler N 100 ug inh.jpg", "Inhaler.jpg"], "wiki": "Inhaler", "q": "salbutamol inhaler"},
+  "deporte": {"files": [], "wiki": "Pulmonary rehabilitation", "q": "older adults brisk walking exercise"},
+  "ronquido-faq": {"files": ["Obstruction ventilation apnée sommeil.svg", "Sleeping man.jpg"], "wiki": "Obstructive sleep apnea", "q": "obstructive sleep apnea airway illustration"},
+  "vapeo-faq": {"files": ["Electronic cigarette.jpg", "E-cigarette.jpg"], "wiki": "Electronic cigarette", "q": "electronic cigarette vaping"},
+  "tb-faq": {"files": ["Tuberculosis-x-ray-1.jpg", "Mycobacterium tuberculosis 8438 lores.jpg", "Mycobacterium tuberculosis.jpg"], "wiki": "Tuberculosis", "q": "tuberculosis chest x-ray"},
+  "embarazo-faq": {"files": ["Pregnant woman.jpg"], "wiki": "Asthma in pregnancy", "q": "pregnant woman"},
+  "avion-faq": {"files": ["Cabin of B 737 2015-06 616.jpg"], "wiki": "Cabin pressurization", "q": "airliner in flight"}
+}

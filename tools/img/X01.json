@@ -1,0 +1,324 @@
+{
+ "h-hipocrates": {
+  "files": [
+   "Hippocrates rubens.jpg"
+  ],
+  "wiki": "Hippocrates",
+  "q": "Hippocrates engraving portrait"
+ },
+ "h-galeno": {
+  "files": [
+   "Galen detail.jpg"
+  ],
+  "wiki": "Galen",
+  "q": "Galen portrait engraving"
+ },
+ "h-ibn-al-nafis": {
+  "files": [
+   "Ibn an-Nafis, Commentary on Avicenna's Wellcome L0011502.jpg"
+  ],
+  "wiki": "Ibn al-Nafis",
+  "q": "Ibn al-Nafis manuscript"
+ },
+ "h-vesalio-fabrica": {
+  "files": [
+   "Vesalius, De humani corporis fabrica, 1543 Wellcome L0028440.jpg",
+   "Andreas Vesalius.jpg"
+  ],
+  "wiki": "De humani corporis fabrica",
+  "q": "Vesalius Fabrica 1543"
+ },
+ "h-bomba-de-vacio": {
+  "files": [
+   "An Experiment on a Bird in an Air Pump by Joseph Wright of Derby, 1768.jpg",
+   "Boyle air pump.jpg",
+   "Robert Boyle 0001.jpg"
+  ],
+  "wiki": "Robert Boyle",
+  "q": "Boyle air pump engraving"
+ },
+ "h-malpighi-pulmonibus": {
+  "files": [
+   "M. Malpighi, \"De pulmonibus...\", title page Wellcome L0021158.jpg"
+  ],
+  "wiki": "Marcello Malpighi",
+  "q": "Malpighi De pulmonibus"
+ },
+ "h-inventum-novum": {
+  "files": [
+   "Title page; Inventum novum ex percussione... Wellcome L0000116.jpg"
+  ],
+  "wiki": "Leopold Auenbrugger",
+  "q": "Auenbrugger Inventum novum percussion"
+ },
+ "h-lavoisier": {
+  "files": [
+   "David - Portrait of Monsieur Lavoisier and His Wife.jpg",
+   "Antoine laurent lavoisier.jpg"
+  ],
+  "wiki": "Antoine Lavoisier",
+  "q": "Lavoisier portrait David"
+ },
+ "h-estetoscopio": {
+  "files": [
+   "Laennec stethoscope of 1819 Wellcome M0016400.jpg",
+   "Rene-Theophile-Hyacinthe Laennec.jpg"
+  ],
+  "wiki": "Stethoscope",
+  "q": "Laennec stethoscope 1819"
+ },
+ "h-espirometro": {
+  "files": [
+   "Hutchinson's spirometer Wellcome M0011297.jpg",
+   "Hutchinson's spirometer Wellcome M0011295.jpg"
+  ],
+  "wiki": "Spirometer",
+  "q": "Hutchinson spirometer 1846"
+ },
+ "h-sanatorio": {
+  "files": [
+   "Görbersdorf, Schlesien - Dr. Brehmer's Heilanstalt; Schwanenteich; Katharinenhöhe (Zeno Ansichtskarten).jpg"
+  ],
+  "wiki": "Tuberculosis sanatorium",
+  "q": "tuberculosis sanatorium historical postcard"
+ },
+ "h-bacilo-koch": {
+  "files": [
+   "Robert Koch BeW.jpg",
+   "Mycobacterium tuberculosis 8438 lores.jpg",
+   "Mycobacterium tuberculosis.jpg"
+  ],
+  "wiki": "Robert Koch",
+  "q": "Robert Koch tuberculosis bacillus"
+ },
+ "h-forlanini": {
+  "files": [
+   "Carlo Forlanini 3.jpg"
+  ],
+  "wiki": "Carlo Forlanini",
+  "q": "Carlo Forlanini artificial pneumothorax"
+ },
+ "h-rayos-x": {
+  "files": [
+   "First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.gif",
+   "X-ray by Wilhelm Röntgen of Albert von Kölliker's hand - 18960123-02.jpg",
+   "Wilhelm Conrad Röntgen (1845--1923).jpg"
+  ],
+  "wiki": "X-ray",
+  "q": "Röntgen first X-ray hand"
+ },
+ "h-broncoscopia-killian": {
+  "files": [
+   "Killian bronchoscopy technique.jpg",
+   "Killian.jpg"
+  ],
+  "wiki": "Gustav Killian",
+  "q": "Gustav Killian bronchoscopy"
+ },
+ "h-haldane": {
+  "files": [
+   "John Scott Haldane 1910.jpg"
+  ],
+  "wiki": "John Scott Haldane",
+  "q": "John Scott Haldane physiologist"
+ },
+ "h-bcg": {
+  "files": [
+   "Albert Calmette.jpg"
+  ],
+  "wiki": "BCG vaccine",
+  "q": "Calmette Guérin BCG"
+ },
+ "h-pulmon-de-acero": {
+  "files": [
+   "Iron lung CDC.jpg",
+   "Polio patient in iron lung (NCP 3631), National Museum of Health and Medicine (284972620).jpg"
+  ],
+  "wiki": "Iron lung",
+  "q": "iron lung polio ward"
+ },
+ "h-graham": {
+  "files": [
+   "Evarts Ambrose Graham. Photograph. Wellcome V0026470.jpg"
+  ],
+  "wiki": "Evarts Ambrose Graham",
+  "q": "Evarts Graham surgeon"
+ },
+ "h-estreptomicina": {
+  "files": [
+   "Selman Waksman NYWTS.jpg"
+  ],
+  "wiki": "Streptomycin",
+  "q": "Selman Waksman streptomycin"
+ },
+ "h-ensayo-mrc": {
+  "files": [],
+  "wiki": "Austin Bradford Hill",
+  "q": "Medical Research Council streptomycin trial 1948"
+ },
+ "h-doll-hill": {
+  "files": [
+   "Richard Doll.jpg",
+   "Austin Bradford Hill.jpg"
+  ],
+  "wiki": "Richard Doll",
+  "q": "Richard Doll Bradford Hill smoking lung cancer"
+ },
+ "h-polio-copenhague": {
+  "files": [],
+  "wiki": "1952 Copenhagen polio epidemic",
+  "q": "Copenhagen 1952 polio manual ventilation Blegdam hospital"
+ },
+ "h-inhalador": {
+  "files": [
+   "Inhaler.jpg"
+  ],
+  "wiki": "Metered-dose inhaler",
+  "q": "metered dose inhaler"
+ },
+ "h-surfactante": {
+  "files": [
+   "Alveolus diagram.svg"
+  ],
+  "wiki": "Pulmonary surfactant",
+  "q": "pulmonary alveolus surfactant diagram"
+ },
+ "h-enfisema": {
+  "files": [
+   "Emphysema low mag.jpg"
+  ],
+  "wiki": "Alpha-1 antitrypsin deficiency",
+  "q": "emphysema histology"
+ },
+ "h-tabaco": {
+  "files": [
+   "Cigarette smoke.jpg"
+  ],
+  "wiki": "Smoking and Health: Report of the Advisory Committee to the Surgeon General of the United States",
+  "q": "Surgeon General 1964 smoking report"
+ },
+ "h-sdra": {
+  "files": [
+   "ARDS.jpg"
+  ],
+  "wiki": "Acute respiratory distress syndrome",
+  "q": "ARDS chest X-ray"
+ },
+ "h-salbutamol": {
+  "files": [],
+  "wiki": "Salbutamol",
+  "q": "salbutamol inhaler"
+ },
+ "h-pulsioximetro": {
+  "files": [
+   "Pulse Oximeter Blue Colour.jpg",
+   "Hospital Pulse Oximeter (22924168424).jpg"
+  ],
+  "wiki": "Pulse oximetry",
+  "q": "pulse oximeter finger"
+ },
+ "h-oxigenoterapia": {
+  "files": [
+   "Nasal cannula.jpg"
+  ],
+  "wiki": "Oxygen therapy",
+  "q": "home oxygen nasal cannula"
+ },
+ "h-cpap": {
+  "files": [
+   "CPAP.png"
+  ],
+  "wiki": "Continuous positive airway pressure",
+  "q": "CPAP mask sleep apnea"
+ },
+ "h-trasplante-pulmonar": {
+  "files": [],
+  "wiki": "Lung transplantation",
+  "q": "lung transplantation surgery"
+ },
+ "h-cftr": {
+  "files": [
+   "CFTR.png"
+  ],
+  "wiki": "Cystic fibrosis transmembrane conductance regulator",
+  "q": "CFTR protein structure"
+ },
+ "h-cochrane": {
+  "files": [],
+  "wiki": "Cochrane (organisation)",
+  "q": "Archie Cochrane"
+ },
+ "h-biologicos-asma": {
+  "files": [],
+  "wiki": "Omalizumab",
+  "q": "monoclonal antibody asthma"
+ },
+ "h-cribado-tc": {
+  "files": [],
+  "wiki": "Lung cancer screening",
+  "q": "low-dose CT lung cancer screening"
+ },
+ "h-espirometria-gli": {
+  "files": [
+   "Spirometer.jpg"
+  ],
+  "wiki": "Spirometry",
+  "q": "spirometry test"
+ },
+ "h-moduladores-cftr": {
+  "files": [],
+  "wiki": "Elexacaftor/tezacaftor/ivacaftor",
+  "q": "cystic fibrosis CFTR modulator"
+ },
+ "h-antifibroticos": {
+  "files": [],
+  "wiki": "Idiopathic pulmonary fibrosis",
+  "q": "idiopathic pulmonary fibrosis CT honeycombing"
+ },
+ "h-tuberculosis-resistente": {
+  "files": [
+   "Mycobacterium tuberculosis Ziehl-Neelsen stain 02.jpg"
+  ],
+  "wiki": "Multidrug-resistant tuberculosis",
+  "q": "Mycobacterium tuberculosis Ziehl-Neelsen"
+ },
+ "h-covid": {
+  "files": [
+   "Novel Coronavirus SARS-CoV-2.jpg"
+  ],
+  "wiki": "COVID-19 pandemic",
+  "q": "SARS-CoV-2 electron microscope"
+ },
+ "h-vrs": {
+  "files": [],
+  "wiki": "Respiratory syncytial virus",
+  "q": "respiratory syncytial virus electron micrograph"
+ },
+ "h-epoc-biologicos": {
+  "files": [],
+  "wiki": "Chronic obstructive pulmonary disease",
+  "q": "COPD lungs illustration"
+ },
+ "h-novedades-2024": {
+  "files": [],
+  "wiki": "Pulmonary hypertension",
+  "q": "pulmonary arterial hypertension illustration"
+ },
+ "h-brensocatib": {
+  "files": [
+   "Bronchiectasis.jpg"
+  ],
+  "wiki": "Bronchiectasis",
+  "q": "bronchiectasis CT scan"
+ },
+ "h-nerandomilast": {
+  "files": [],
+  "wiki": "Pulmonary fibrosis",
+  "q": "pulmonary fibrosis lung"
+ },
+ "h-remision-asma": {
+  "files": [],
+  "wiki": "Asthma",
+  "q": "asthma inhaler"
+ }
+}

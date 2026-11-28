@@ -1,0 +1,18 @@
+{
+  "ieca": {"files": ["Losartan potassium1.jpg", "Medicine storage container 07.jpg", "Two boxes and a blister pack of Co-Diovan (Valsartan and hydrochlorothiazide), Singapore - 20150210.jpg"], "wiki": "ACE inhibitor", "q": "ACE inhibitor tablets blister"},
+  "amlodipino": {"files": ["Amlodipine.jpg", "Exforge.jpg"], "wiki": "Calcium channel blocker", "q": "amlodipine tablets"},
+  "diureticos": {"files": ["Furosemide (cropped).jpg", "Furosemide (1).JPG", "Opened and unopened blister packs of Co-Diovan (Valsartan and hydrochlorothiazide), Singapore - 20150223-01.jpg"], "wiki": "Diuretic", "q": "furosemide tablets"},
+  "betabloqueantes": {"files": ["Propranolol tablets (UK).jpg", "Bisoprolol 2,5 mg.jpg"], "wiki": "Beta blocker", "q": "beta blocker tablets bisoprolol"},
+  "estatinas": {"files": ["Atorvastatin varieties.jpg", "Atorvastatin model.jpg"], "wiki": "Statin", "q": "statin tablets atorvastatin"},
+  "pcsk9": {"files": ["Autoinjector-0664.jpg", "Autoinjector with Amgevita by Amgen (Adalimumab)-6391.jpg"], "wiki": "PCSK9 inhibitor", "q": "autoinjector pen subcutaneous"},
+  "aspirina": {"files": ["Regular strength enteric coated aspirin tablets.jpg", "Regular strength enteric coated aspirin tablets 2.jpg"], "wiki": "Aspirin", "q": "aspirin tablets"},
+  "anticoagulantes": {"files": ["Rivaroxaban (Xarelto®) tablets.jpg", "Xarelto 20 mg tbl.jpg", "Xarelto.jpg"], "wiki": "Direct oral anticoagulant", "q": "rivaroxaban tablets"},
+  "sintrom": {"files": ["CoaguChek INRange.jpg", "CoaguChekXS with SoftClix and test strip.png", "Warfarintablets5-3-1.jpg"], "wiki": "Prothrombin time", "q": "INR coagulometer point of care"},
+  "farmacos-ic": {"files": ["Pilulier semainier.JPG", "Pill Organizer With Vitamins And Medicines.jpg"], "wiki": "Management of heart failure", "q": "weekly pill organizer"},
+  "glp1": {"files": ["Ozempic® 3ml.jpg", "Lilly mounjaro KwikPen Tirzepatid 5 mg per dose rate-9441.jpg", "Autoinjector with Trulicity by Lilly (Dulaglutid)-3129.jpg"], "wiki": "GLP-1 receptor agonist", "q": "semaglutide pen"},
+  "antiarritmicos": {"files": ["ECG Atrial Fibrillation 98 bpm.jpg", "Afib ecg (CardioNetworks ECGpedia).jpg", "Atrial Fibrillation in two leads.jpg"], "wiki": "Antiarrhythmic agent", "q": "atrial fibrillation ECG"},
+  "digital": {"files": ["Digitalis purpurea LC0101.jpg", "Digitalis purpurea RF.jpg", "Digitalis purpurea - Purple Foxglove - Roter Fingerhut - Hesse - Germany - 04.jpg"], "wiki": "Digoxin", "q": "Digitalis purpurea foxglove"},
+  "nitroglicerina": {"files": ["Nitroglycern 1 (cropped).jpg", "Nitroglycerin (1).JPG", "Нитроглицерин в таблетках.jpg"], "wiki": "Nitroglycerin (medication)", "q": "nitroglycerin sublingual spray"},
+  "interacciones": {"files": ["Assorted Medications (33931804863).jpg", "Pills and medicines 01.jpg", "VariousPills.jpg"], "wiki": "Drug interaction", "q": "assorted pills medicines"},
+  "polipildora": {"files": ["Pill Box (32636946385).jpg", "Pill box with pills.JPG", "Pill Dispenser (daily).jpg"], "wiki": "Polypill", "q": "weekly pill box"}
+}

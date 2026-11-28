@@ -1,0 +1,17 @@
+{
+  "p-galeno": {"files": ["Galenus.jpg", "Galen detail.jpg", "Claudius Galenus (1906) - Veloso Salgado.png"], "wiki": "Galen", "q": "Galen of Pergamon portrait engraving"},
+  "p-ibn-al-nafis": {"files": ["Ibn al-nafis page.jpg", "Ibn an-Nafis, Commentary on Avicenna's Wellcome L0011502.jpg", "Ibn Al Nafis statue.jpg"], "wiki": "Ibn al-Nafis", "q": "Ibn al-Nafis manuscript pulmonary circulation"},
+  "p-servet": {"files": ["Michael Servetus.jpg", "Monument to Michael Servetus, Geneva.jpg"], "wiki": "Michael Servetus", "q": "Michael Servetus portrait engraving"},
+  "p-harvey": {"files": ["William Harvey 2.jpg", "William Harvey.jpg"], "wiki": "William Harvey", "q": "William Harvey portrait"},
+  "p-hales": {"files": ["Stephen Hales Mezzotint.jpg", "Stephen Hales.jpg"], "wiki": "Stephen Hales", "q": "Stephen Hales portrait"},
+  "p-heberden": {"files": ["William Heberden. Mezzotint by J. Ward after Sir W. Beechey. Wellcome M0011691.jpg"], "wiki": "William Heberden", "q": "William Heberden portrait"},
+  "p-withering": {"files": ["William Withering.jpg", "William Withering Wellcome V0018949.jpg"], "wiki": "William Withering", "q": "William Withering portrait"},
+  "p-laennec": {"files": ["Rene-Theophile-Hyacinthe Laennec.jpg", "Rene-Theophile-Hyacinthe Laennec2.jpg", "Laennec - Théobald Chartran.jpg"], "wiki": "René Laennec", "q": "René Laennec portrait"},
+  "p-riva-rocci": {"files": ["Riva Rocci 1863-1937.jpg"], "wiki": "Scipione Riva-Rocci", "q": "Scipione Riva-Rocci portrait"},
+  "p-korotkov": {"files": ["Korotkov.jpeg", "Sphygmomanometer used by Korotkoff.jpg"], "wiki": "Nikolai Korotkov", "q": "Nikolai Korotkov portrait"},
+  "p-einthoven": {"files": ["Willem Einthoven.jpg", "Nobelprijswinnaars. Prof. dr. W. Einthoven (1860-1927), Bestanddeelnr 935-0839.jpg", "Portrait of William Einthoven, head and shoulders. Wellcome M0009957.jpg"], "wiki": "Willem Einthoven", "q": "Willem Einthoven portrait"},
+  "p-lewis": {"files": ["Thomas Lewis (cardiologist).jpg", "Thomas Lewis (cardiologist)2.jpg"], "wiki": "Thomas Lewis (cardiologist)", "q": "Sir Thomas Lewis cardiologist portrait"},
+  "p-forssmann": {"files": ["Werner Forssmann nobel.jpg"], "wiki": "Werner Forssmann", "q": "Werner Forssmann portrait"},
+  "p-cournand": {"files": ["André Frédéric Cournand nobel.jpg", "Dickinson W. Richards nobel.jpg"], "wiki": "André Frédéric Cournand", "q": "André Cournand Dickinson Richards Nobel 1956"},
+  "p-taussig": {"files": ["Helen B. Taussig ©Lynn Gilbert (cropped).jpg", "Helen B. Taussig ©Lynn Gilbert.jpg"], "wiki": "Helen B. Taussig", "q": "Helen Taussig portrait"}
+}

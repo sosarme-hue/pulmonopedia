@@ -1,0 +1,7 @@
+{
+  "dejar-fumar": {"files": [], "wiki": "Smoking cessation", "q": "quit smoking broken cigarette"},
+  "vapeo": {"files": [], "wiki": "Electronic cigarette", "q": "electronic cigarette vaping device"},
+  "ejercicio": {"files": [], "wiki": "Physical exercise", "q": "people running jogging outdoors"},
+  "alimentacion": {"files": [], "wiki": "Mediterranean diet", "q": "fresh fruit and vegetables healthy diet"},
+  "contaminacion": {"files": ["Smog over Almaty.jpg", "Smog boven mexico city november 1985.jpg"], "wiki": "Air pollution", "q": "city smog air pollution"}
+}

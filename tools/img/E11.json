@@ -1,0 +1,9 @@
+{
+  "ejercicio-asma": {"files": ["Asthma attack-illustration NIH.jpg", "Asthma before-after.png"], "wiki": "Exercise-induced bronchoconstriction", "q": "exercise induced asthma runner inhaler"},
+  "traquea": {"files": ["Illu conducting passages.svg", "Gray960.png"], "wiki": "Tracheomalacia", "q": "trachea bronchi anatomy illustration"},
+  "senos": {"files": ["Depiction of nasal polyps.png", "Polyposis nasi 1.jpg", "Blausen 0800 Sinusitis.png"], "wiki": "Nasal polyp", "q": "paranasal sinuses nasal polyps illustration"},
+  "legionella": {"files": ["Legionella pneumophila 01.jpg", "Legionella pneumophila (SEM).jpg", "LegionellaPneumophila Kolonie.jpg"], "wiki": "Legionnaires' disease", "q": "Legionella pneumophila microscopy"},
+  "pneumocystis": {"files": ["Pneumocystis jirovecii AO AL.jpg", "Smear of Pneumocystis carinii. Toluidine blue stain PHIL 596 lores.jpg", "Pneumocystis carinii PHIL 2998 lores.jpg"], "wiki": "Pneumocystis pneumonia", "q": "Pneumocystis jirovecii microscopy"},
+  "histoplasma": {"files": ["Histoplasma capsulatum.jpg", "Histoplasmosis.jpg"], "wiki": "Histoplasmosis", "q": "Histoplasma capsulatum microscopy"},
+  "noc": {"files": ["Organizing pneumonia - high mag.jpg", "Organizing pneumonia - very high mag.jpg"], "wiki": "Cryptogenic organizing pneumonia", "q": "organizing pneumonia CT histology"}
+}

@@ -1,0 +1,9 @@
+{
+  "extrasistoles": {"files": ["NSR and Ectopic beats (PVC and PAC).svg", "PVC10.JPG"], "wiki": "Premature ventricular contraction", "q": "premature ventricular contraction ECG"},
+  "tv": {"files": ["Lead II rhythm ventricular tachycardia Vtach VT.JPG", "Ventricular Tachycardia.svg", "Electrocardiogram of Ventricular Tachycardia.png"], "wiki": "Ventricular tachycardia", "q": "ventricular tachycardia ECG"},
+  "bloqueo": {"files": ["Rhythm strip showing third degree heart block.jpg", "3rd degree heart block.PNG"], "wiki": "Third-degree atrioventricular block", "q": "complete heart block ECG"},
+  "qt-largo": {"files": ["Long QT subtypes.jpg", "Lqts1 (CardioNetworks ECGpedia).png", "Brugada syndrome ECGs.jpg"], "wiki": "Long QT syndrome", "q": "long QT syndrome ECG"},
+  "sincope": {"files": ["Pietro Longhi 027.jpg", "Recovery position.svg"], "wiki": "Syncope (medicine)", "q": "fainting syncope"},
+  "pots": {"files": ["Example of orthostatic tachycardia in POTS patient.jpg", "Tilt table test showing POTS.webp", "Postural Orthostatic Tachycardia Syndrome.jpg"], "wiki": "Postural orthostatic tachycardia syndrome", "q": "postural orthostatic tachycardia syndrome"},
+  "estenosis-aortica": {"files": ["Aortic stenosis 1.JPG", "Aortic stenosis.jpg", "Calcific aortic stenosis - valve -- low mag.jpg"], "wiki": "Aortic stenosis", "q": "aortic valve stenosis calcified"}
+}

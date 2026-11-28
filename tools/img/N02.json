@@ -1,0 +1,7 @@
+{
+  "n-vrs": {"files": ["Respiratory syncytial virus 01.jpg", "Blausen 0623 Lungs NormalvsBronchiolitis.png"], "wiki": "Respiratory syncytial virus", "q": "respiratory syncytial virus electron micrograph"},
+  "n-tb": {"files": ["Mycobacterium tuberculosis 8438 lores.jpg", "TB Culture.jpg", "Mycobacterium tuberculosis.jpg"], "wiki": "Multidrug-resistant tuberculosis", "q": "Mycobacterium tuberculosis scanning electron micrograph"},
+  "n-sotatercept": {"files": ["Pulmonary hypertension - very high mag.jpg", "Blausen 0729 Pulmonary Hypertension.png"], "wiki": "Sotatercept", "q": "pulmonary arterial hypertension illustration arteries"},
+  "n-apnea": {"files": ["Obstruction ventilation apnée sommeil.svg", "Wiki-CPAP.JPG"], "wiki": "Obstructive sleep apnea", "q": "obstructive sleep apnea airway illustration"},
+  "n-fq": {"files": ["Blausen 0286 CysticFibrosis.png", "CFTR Protein Structure.png"], "wiki": "CFTR modulator", "q": "cystic fibrosis lungs illustration"}
+}

@@ -1,0 +1,17 @@
+{
+  "h-papiro-ebers": {"files": ["A page from the Ebers Papyrus, written circa 1500 B.C. Wellcome M0008455.jpg", "Papyrus Ebers.png", "Ebers7766.jpg"], "wiki": "Ebers Papyrus", "q": "Ebers papyrus page"},
+  "h-ibn-al-nafis": {"files": ["Ibn an-Nafis, Commentary on Avicenna's Wellcome L0011502.jpg", "Ibn al-nafis page.jpg"], "wiki": "Ibn al-Nafis", "q": "Ibn al-Nafis manuscript commentary anatomy Canon"},
+  "h-vesalio-fabrica": {"files": ["Vesalius, De humani corporis fabrica, 1543 Wellcome L0028440.jpg", "Internal organ and text, by Vesalius. Wellcome L0003692.jpg"], "wiki": "De humani corporis fabrica", "q": "Vesalius Fabrica 1543 engraving"},
+  "h-fabricio-valvulas": {"files": ["Veins of upper leg \"De venarum ostiolis\", Fabricius 1604 Wellcome L0018724.jpg"], "wiki": "Hieronymus Fabricius", "q": "Fabricius De venarum ostiolis venous valves"},
+  "h-de-motu-cordis": {"files": ["Exercitationes Anatomicae de motu cordis Wellcome L0028761.jpg", "Exercitationes Anatomicae de motu cordis Wellcome L0028762.jpg", "William Harvey (1578-1657) Venenbild.jpg"], "wiki": "De Motu Cordis", "q": "Harvey De motu cordis 1628 title page"},
+  "h-malpighi-pulmonibus": {"files": ["M. Malpighi, \"De pulmonibus...\", title page Wellcome L0021158.jpg", "M. Malpighi, \"De pulmonibus...\" Wellcome L0021258.jpg"], "wiki": "Marcello Malpighi", "q": "Malpighi De pulmonibus 1661"},
+  "h-lancisi-muerte-subita": {"files": ["De subitaneis mortibus libri duo Wellcome L0049831.jpg"], "wiki": "Giovanni Maria Lancisi", "q": "Lancisi De subitaneis mortibus"},
+  "h-hales-presion": {"files": ["Stephen Hales measuring blood pressure in a horse (1705).png"], "wiki": "Stephen Hales", "q": "Stephen Hales blood pressure horse engraving"},
+  "h-inventum-novum": {"files": ["Title page; Inventum novum ex percussione... Wellcome L0000116.jpg"], "wiki": "Leopold Auenbrugger", "q": "Auenbrugger Inventum novum 1761 title page"},
+  "h-digital-withering": {"files": ["Withering, An account of the foxglove, 1785 Wellcome M0016335.jpg", "W. Withering \"Account of foxglove\"; power of foxglove Wellcome M0016336.jpg"], "wiki": "William Withering", "q": "Withering An Account of the Foxglove 1785 plate Digitalis purpurea"},
+  "h-estetoscopio": {"files": ["Laennec stethoscope of 1819 Wellcome M0016400.jpg", "Laennec stethoscope, 1826 Wellcome M0016402.jpg"], "wiki": "Stethoscope", "q": "Laennec monaural wooden stethoscope"},
+  "h-esfigmomanometro": {"files": ["Riva-Rocci's spygmomanometer in use. Wellcome M0018871.jpg", "Sphygmomanometer used by Korotkoff.jpg"], "wiki": "Scipione Riva-Rocci", "q": "Riva-Rocci sphygmomanometer"},
+  "h-electrocardiografo": {"files": ["Willem Einthoven ECG.jpg"], "wiki": "Electrocardiography", "q": "Einthoven string galvanometer electrocardiograph 1911"},
+  "h-marcapasos": {"files": ["First pacemaker (Siemens-Elema 1958).jpg", "Arne Larsson.jpg"], "wiki": "Artificial cardiac pacemaker", "q": "first implantable pacemaker 1958 Elmqvist Senning"},
+  "h-valvula-starr-edwards": {"files": ["Starr-Edwards-Mitral-Valve.jpg", "Starr-Edwards prosthesis of mitral valve E00910 (CardioNetworks ECHOpedia).jpg"], "wiki": "Starr–Edwards valve", "q": "Starr-Edwards caged ball valve"}
+}

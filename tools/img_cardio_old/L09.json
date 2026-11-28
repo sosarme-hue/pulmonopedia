@@ -1,0 +1,17 @@
+{
+  "tension": {"files": ["Digital blood pressure monitor strap on woman s arm.jpg"], "wiki": "Blood pressure", "q": "upper arm blood pressure monitor"},
+  "pulso": {"files": ["A man taking a woman's pulse. Wellcome V0017255F2.jpg"], "wiki": "Pulse", "q": "taking radial pulse wrist"},
+  "analitica": {"files": ["Vacutainer with blood collection tube.jpg", "Blood Collection Tube 01.JPG", "Blood collection renal function test tube.jpg"], "wiki": "Lipid profile", "q": "blood collection tubes laboratory"},
+  "ldl": {"files": [], "wiki": "Low-density lipoprotein", "q": "low-density lipoprotein structure illustration"},
+  "glucometro": {"files": ["(20250417) Blood glucose meter 04.jpg", "(20250417) Blood glucose meter 09.jpg"], "wiki": "Glycated hemoglobin", "q": "blood glucose meter finger"},
+  "cintura": {"files": ["Waist measurement.jpg"], "wiki": "Waist–hip ratio", "q": "waist circumference measuring tape"},
+  "pulsioximetro": {"files": [], "wiki": "Pulse oximetry", "q": "finger pulse oximeter"},
+  "ecg-normal": {"files": ["SinusRhythmLabels.svg", "Normal Sinus Rhythm Unlabeled.jpg", "12 lead generated sinus rhythm.JPG"], "wiki": "Electrocardiography", "q": "normal sinus rhythm ECG"},
+  "fe": {"files": [], "wiki": "Ejection fraction", "q": "echocardiogram apical four chamber view"},
+  "troponina": {"files": ["Troponin Ribbon Diagram.png", "Troponin 1YV0.png", "Troponin evolution.JPG"], "wiki": "Troponin", "q": "cardiac troponin test"},
+  "inr": {"files": [], "wiki": "Prothrombin time", "q": "INR coagulometer point of care"},
+  "rinon": {"files": ["Blausen 0592 KidneyAnatomy 01.png", "Blausen 0593 KidneyAnatomy 02.png"], "wiki": "Kidney", "q": "kidney anatomy illustration"},
+  "zonas": {"files": ["Heart rate monitor.jpg", "Polar RS400 Heart Rate Monitor.jpg", "Garmin heart rate monitor.jpg"], "wiki": "Heart rate monitor", "q": "heart rate monitor running"},
+  "ninos": {"files": ["202306 Blood Pressure Measurement Child.svg", "US Navy 060603-N-3714J-017 Navy Hospital Corpsman 3rd Class Marcus Ferrill, of Cameron, Calif., takes a child's blood pressure.jpg"], "wiki": "Pediatrics", "q": "child blood pressure measurement"},
+  "mayores": {"files": [], "wiki": "Gestational hypertension", "q": "pregnant woman blood pressure check"}
+}

@@ -1,0 +1,9 @@
+{
+  "pulmones": {"files": ["Illu conducting passages.svg", "Blausen 0770 RespiratorySystem 02.png", "Respiratory system complete en.svg"], "wiki": "Respiratory system", "q": "human respiratory system lungs illustration"},
+  "bronquios": {"files": ["Illu bronchi lungs.jpg", "Blausen 0766 RespiratoryEpithelium.png"], "wiki": "Bronchus", "q": "bronchial tree illustration"},
+  "alveolos": {"files": ["Alveolus diagram.svg", "Blausen 0766 RespiratorySystem 02.png", "Alveolus.jpg"], "wiki": "Pulmonary alveolus", "q": "alveoli capillaries gas exchange diagram"},
+  "pleura": {"files": ["Gray965.png", "2322 Pleurea.jpg"], "wiki": "Pulmonary pleurae", "q": "pleura visceral parietal diagram"},
+  "diafragma-anat": {"files": ["Gray391.png", "Diaphragm.png"], "wiki": "Thoracic diaphragm", "q": "thoracic diaphragm anatomy illustration"},
+  "ventilacion": {"files": ["Diaphragmatic breathing.gif", "Lungvolumes Updated.png", "2316 Inspiration and Expiration.jpg"], "wiki": "Breathing", "q": "inspiration expiration diaphragm diagram"},
+  "tronco": {"files": ["2328 Respiratory Centers of the Brain.jpg", "Brainstemcolor.svg", "Blausen 0110 Brainstem.png"], "wiki": "Respiratory center", "q": "respiratory centres brainstem medulla pons"}
+}

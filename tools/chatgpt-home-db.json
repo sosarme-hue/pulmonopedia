@@ -1,0 +1,2360 @@
+{
+ "diseases": [
+  {
+   "id": "asthma",
+   "group": "airways",
+   "title": [
+    "Asma",
+    "Asthma"
+   ],
+   "desc": [
+    "Inflamación de las vías aéreas con síntomas y limitación al flujo habitualmente variables.",
+    "Airway inflammation with usually variable symptoms and airflow limitation."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/asthma"
+  },
+  {
+   "id": "severe-asthma",
+   "group": "airways",
+   "title": [
+    "Asma grave",
+    "Severe asthma"
+   ],
+   "desc": [
+    "Asma que requiere evaluación especializada tras comprobar diagnóstico, técnica, adherencia y factores asociados.",
+    "Asthma requiring specialist assessment after checking diagnosis, technique, adherence and contributing factors."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/asthma"
+  },
+  {
+   "id": "occupational-asthma",
+   "group": "airways",
+   "title": [
+    "Asma ocupacional",
+    "Occupational asthma"
+   ],
+   "desc": [
+    "Asma causada por sensibilizantes o irritantes del entorno laboral.",
+    "Asthma caused by workplace sensitizers or irritants."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/asthma"
+  },
+  {
+   "id": "exercise-induced-bronchoconstriction",
+   "group": "airways",
+   "title": [
+    "Broncoconstricción inducida por ejercicio",
+    "Exercise-induced bronchoconstriction"
+   ],
+   "desc": [
+    "Estrechamiento transitorio de los bronquios relacionado con ejercicio; no toda disnea de esfuerzo tiene esta causa.",
+    "Transient exercise-related airway narrowing; not all exertional breathlessness has this cause."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/asthma"
+  },
+  {
+   "id": "copd",
+   "group": "airways",
+   "title": [
+    "EPOC",
+    "COPD"
+   ],
+   "desc": [
+    "Enfermedad con obstrucción persistente al flujo, asociada a exposiciones y otros factores de susceptibilidad.",
+    "Disease with persistent airflow obstruction related to exposures and other susceptibility factors."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/copd"
+  },
+  {
+   "id": "emphysema",
+   "group": "airways",
+   "title": [
+    "Enfisema",
+    "Emphysema"
+   ],
+   "desc": [
+    "Destrucción de paredes alveolares y aumento de espacios aéreos; puede formar parte de la EPOC.",
+    "Alveolar wall destruction and enlarged air spaces; may be part of COPD."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/copd"
+  },
+  {
+   "id": "chronic-bronchitis",
+   "group": "airways",
+   "title": [
+    "Bronquitis crónica",
+    "Chronic bronchitis"
+   ],
+   "desc": [
+    "Síndrome de tos y expectoración crónicas; no implica por sí solo una EPOC confirmada.",
+    "A syndrome of chronic cough and sputum; does not itself establish COPD."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/asthma"
+  },
+  {
+   "id": "obliterative-bronchiolitis",
+   "group": "airways",
+   "title": [
+    "Bronquiolitis obliterante",
+    "Obliterative bronchiolitis"
+   ],
+   "desc": [
+    "Lesión de pequeñas vías aéreas que puede producir obstrucción persistente.",
+    "Small airway injury that may cause persistent airflow obstruction."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/asthma"
+  },
+  {
+   "id": "tracheobronchomalacia",
+   "group": "airways",
+   "title": [
+    "Traqueobroncomalacia",
+    "Tracheobronchomalacia"
+   ],
+   "desc": [
+    "Debilidad de la pared traqueobronquial con colapso excesivo durante la respiración.",
+    "Tracheobronchial wall weakness with excessive collapse during breathing."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/asthma"
+  },
+  {
+   "id": "bronchiectasis",
+   "group": "bronchiectasis",
+   "title": [
+    "Bronquiectasias",
+    "Bronchiectasis"
+   ],
+   "desc": [
+    "Dilatación bronquial permanente asociada a alteración del aclaramiento e infecciones o inflamación recurrentes.",
+    "Permanent bronchial dilation associated with impaired clearance and recurrent infection or inflammation."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/bronchiectasis"
+  },
+  {
+   "id": "cystic-fibrosis",
+   "group": "bronchiectasis",
+   "title": [
+    "Fibrosis quística",
+    "Cystic fibrosis"
+   ],
+   "desc": [
+    "Enfermedad genética relacionada con CFTR que afecta secreciones y varios órganos.",
+    "A CFTR-related genetic disease affecting secretions and multiple organs."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/cystic-fibrosis"
+  },
+  {
+   "id": "primary-ciliary-dyskinesia",
+   "group": "bronchiectasis",
+   "title": [
+    "Discinesia ciliar primaria",
+    "Primary ciliary dyskinesia"
+   ],
+   "desc": [
+    "Trastorno de los cilios que dificulta el aclaramiento de secreciones desde edades tempranas.",
+    "A ciliary disorder impairing secretion clearance from early life."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/bronchiectasis"
+  },
+  {
+   "id": "diffuse-panbronchiolitis",
+   "group": "bronchiectasis",
+   "title": [
+    "Panbronquiolitis difusa",
+    "Diffuse panbronchiolitis"
+   ],
+   "desc": [
+    "Enfermedad inflamatoria bronquiolar asociada a síntomas respiratorios crónicos y sinusitis.",
+    "Inflammatory bronchiolar disease associated with chronic respiratory symptoms and sinusitis."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/bronchiectasis"
+  },
+  {
+   "id": "community-acquired-pneumonia",
+   "group": "infection",
+   "title": [
+    "Neumonía adquirida en la comunidad",
+    "Community-acquired pneumonia"
+   ],
+   "desc": [
+    "Infección del parénquima pulmonar adquirida fuera del entorno hospitalario.",
+    "Infection of lung parenchyma acquired outside the hospital setting."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pneumonia"
+  },
+  {
+   "id": "hospital-acquired-pneumonia",
+   "group": "infection",
+   "title": [
+    "Neumonía hospitalaria",
+    "Hospital-acquired pneumonia"
+   ],
+   "desc": [
+    "Neumonía desarrollada durante ingreso, con contexto microbiológico y de riesgo propio.",
+    "Pneumonia developing during hospitalization with distinct risks and microbiology."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pneumonia"
+  },
+  {
+   "id": "aspiration-pneumonia",
+   "group": "infection",
+   "title": [
+    "Neumonía por aspiración",
+    "Aspiration pneumonia"
+   ],
+   "desc": [
+    "Infección asociada a aspiración; se distingue de la lesión química sin infección.",
+    "Infection associated with aspiration; distinct from chemical injury without infection."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pneumonia"
+  },
+  {
+   "id": "influenza",
+   "group": "infection",
+   "title": [
+    "Gripe",
+    "Influenza"
+   ],
+   "desc": [
+    "Infección vírica que puede afectar vías aéreas y causar complicaciones pulmonares.",
+    "Viral infection affecting airways and potentially causing pulmonary complications."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "covid-19",
+   "group": "infection",
+   "title": [
+    "COVID-19",
+    "COVID-19"
+   ],
+   "desc": [
+    "Infección por SARS-CoV-2 con manifestaciones respiratorias y sistémicas variables.",
+    "SARS-CoV-2 infection with variable respiratory and systemic manifestations."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "respiratory-syncytial-virus-infection",
+   "group": "infection",
+   "title": [
+    "Infección por VRS",
+    "Respiratory syncytial virus infection"
+   ],
+   "desc": [
+    "Infección relevante en lactantes, mayores y personas con factores de riesgo.",
+    "An important infection in infants, older adults and people with risk factors."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "pertussis",
+   "group": "infection",
+   "title": [
+    "Tosferina",
+    "Pertussis"
+   ],
+   "desc": [
+    "Infección bacteriana contagiosa que puede causar tos prolongada o apnea en lactantes.",
+    "Contagious bacterial infection causing prolonged cough or apnea in infants."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "acute-bronchitis",
+   "group": "infection",
+   "title": [
+    "Bronquitis aguda",
+    "Acute bronchitis"
+   ],
+   "desc": [
+    "Inflamación aguda bronquial, habitualmente vírica, tras excluir otras causas relevantes.",
+    "Acute bronchial inflammation, usually viral, after excluding important alternatives."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "lung-abscess",
+   "group": "infection",
+   "title": [
+    "Absceso pulmonar",
+    "Lung abscess"
+   ],
+   "desc": [
+    "Colección infecciosa cavitada en el pulmón que requiere estudio de causa y microbiología.",
+    "A cavitating infectious lung collection requiring etiologic and microbiological assessment."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "legionella-pneumonia",
+   "group": "infection",
+   "title": [
+    "Neumonía por Legionella",
+    "Legionella pneumonia"
+   ],
+   "desc": [
+    "Neumonía bacteriana que puede asociar manifestaciones extrapulmonares.",
+    "Bacterial pneumonia that may have extrapulmonary manifestations."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pneumonia"
+  },
+  {
+   "id": "pneumocystis-pneumonia",
+   "group": "infection",
+   "title": [
+    "Neumonía por Pneumocystis",
+    "Pneumocystis pneumonia"
+   ],
+   "desc": [
+    "Infección oportunista especialmente relevante en inmunodepresión.",
+    "An opportunistic infection particularly relevant in immunosuppression."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pneumonia"
+  },
+  {
+   "id": "invasive-pulmonary-aspergillosis",
+   "group": "infection",
+   "title": [
+    "Aspergilosis pulmonar invasiva",
+    "Invasive pulmonary aspergillosis"
+   ],
+   "desc": [
+    "Infección fúngica invasiva asociada a contextos específicos de alto riesgo.",
+    "Invasive fungal infection associated with specific high-risk settings."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "chronic-pulmonary-aspergillosis",
+   "group": "infection",
+   "title": [
+    "Aspergilosis pulmonar crónica",
+    "Chronic pulmonary aspergillosis"
+   ],
+   "desc": [
+    "Enfermedad fúngica crónica que puede aparecer sobre pulmón estructuralmente alterado.",
+    "Chronic fungal disease that may develop in structurally abnormal lungs."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "pulmonary-histoplasmosis",
+   "group": "infection",
+   "title": [
+    "Histoplasmosis pulmonar",
+    "Pulmonary histoplasmosis"
+   ],
+   "desc": [
+    "Micosis vinculada a exposición ambiental y distribución geográfica.",
+    "Fungal infection linked to environmental exposure and geographic distribution."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "pulmonary-coccidioidomycosis",
+   "group": "infection",
+   "title": [
+    "Coccidioidomicosis pulmonar",
+    "Pulmonary coccidioidomycosis"
+   ],
+   "desc": [
+    "Micosis endémica cuya sospecha depende de viajes o residencia y exposición.",
+    "An endemic fungal infection suspected from travel/residence and exposure."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "pulmonary-tuberculosis",
+   "group": "tb",
+   "title": [
+    "Tuberculosis pulmonar",
+    "Pulmonary tuberculosis"
+   ],
+   "desc": [
+    "Enfermedad por el complejo Mycobacterium tuberculosis; debe diferenciarse de infección latente.",
+    "Disease caused by the Mycobacterium tuberculosis complex; distinct from latent infection."
+   ],
+   "source": "https://www.who.int/health-topics/tuberculosis"
+  },
+  {
+   "id": "nontuberculous-mycobacterial-lung-disease",
+   "group": "tb",
+   "title": [
+    "Enfermedad pulmonar por micobacterias no tuberculosas",
+    "Nontuberculous mycobacterial lung disease"
+   ],
+   "desc": [
+    "Diagnóstico que integra clínica, imagen y microbiología; un cultivo aislado no basta siempre.",
+    "Diagnosis integrates symptoms, imaging and microbiology; a single culture is not always enough."
+   ],
+   "source": "https://www.who.int/health-topics/tuberculosis"
+  },
+  {
+   "id": "idiopathic-pulmonary-fibrosis",
+   "group": "interstitial",
+   "title": [
+    "Fibrosis pulmonar idiopática",
+    "Idiopathic pulmonary fibrosis"
+   ],
+   "desc": [
+    "Enfermedad fibrosante de causa desconocida cuyo diagnóstico requiere excluir alternativas.",
+    "Fibrosing disease of unknown cause requiring exclusion of alternative diagnoses."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis"
+  },
+  {
+   "id": "hypersensitivity-pneumonitis",
+   "group": "interstitial",
+   "title": [
+    "Neumonitis por hipersensibilidad",
+    "Hypersensitivity pneumonitis"
+   ],
+   "desc": [
+    "Respuesta pulmonar a antígenos inhalados; puede ser fibrosante o no fibrosante.",
+    "Lung response to inhaled antigens; may be fibrotic or nonfibrotic."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "nonspecific-interstitial-pneumonia",
+   "group": "interstitial",
+   "title": [
+    "Neumonía intersticial no específica",
+    "Nonspecific interstitial pneumonia"
+   ],
+   "desc": [
+    "Patrón intersticial que puede ser idiopático o asociarse a enfermedad sistémica.",
+    "An interstitial pattern that may be idiopathic or associated with systemic disease."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "cryptogenic-organizing-pneumonia",
+   "group": "interstitial",
+   "title": [
+    "Neumonía organizada criptogénica",
+    "Cryptogenic organizing pneumonia"
+   ],
+   "desc": [
+    "Patrón de organización inflamatoria sin causa identificada tras el estudio.",
+    "An inflammatory organizing pattern with no cause identified after evaluation."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "pulmonary-sarcoidosis",
+   "group": "interstitial",
+   "title": [
+    "Sarcoidosis pulmonar",
+    "Pulmonary sarcoidosis"
+   ],
+   "desc": [
+    "Enfermedad granulomatosa que puede afectar pulmones, ganglios y otros órganos.",
+    "Granulomatous disease affecting lungs, lymph nodes and other organs."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/sarcoidosis"
+  },
+  {
+   "id": "systemic-sclerosis-associated-interstitial-lung-disease",
+   "group": "interstitial",
+   "title": [
+    "Enfermedad intersticial asociada a esclerosis sistémica",
+    "Systemic sclerosis-associated interstitial lung disease"
+   ],
+   "desc": [
+    "Afectación intersticial en una enfermedad autoinmune que también puede alterar la circulación pulmonar.",
+    "Interstitial involvement in an autoimmune disease that may also affect pulmonary vessels."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "rheumatoid-arthritis-associated-interstitial-lung-disease",
+   "group": "interstitial",
+   "title": [
+    "Enfermedad intersticial asociada a artritis reumatoide",
+    "Rheumatoid arthritis-associated interstitial lung disease"
+   ],
+   "desc": [
+    "Complicación pulmonar autoinmune con varios patrones radiológicos y evolutivos.",
+    "Autoimmune lung involvement with different imaging patterns and courses."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "desquamative-interstitial-pneumonia",
+   "group": "interstitial",
+   "title": [
+    "Neumonía intersticial descamativa",
+    "Desquamative interstitial pneumonia"
+   ],
+   "desc": [
+    "Entidad intersticial frecuentemente relacionada con tabaquismo.",
+    "An interstitial entity frequently associated with smoking."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "respiratory-bronchiolitis-associated-interstitial-lung-disease",
+   "group": "interstitial",
+   "title": [
+    "Bronquiolitis respiratoria con enfermedad intersticial",
+    "Respiratory bronchiolitis-associated interstitial lung disease"
+   ],
+   "desc": [
+    "Afectación bronquiolar e intersticial vinculada habitualmente al tabaco.",
+    "Bronchiolar and interstitial involvement usually linked to smoking."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "acute-eosinophilic-pneumonia",
+   "group": "interstitial",
+   "title": [
+    "Neumonía eosinofílica aguda",
+    "Acute eosinophilic pneumonia"
+   ],
+   "desc": [
+    "Inflamación eosinofílica pulmonar de inicio agudo que puede causar insuficiencia respiratoria.",
+    "Acute eosinophilic lung inflammation that may cause respiratory failure."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "chronic-eosinophilic-pneumonia",
+   "group": "interstitial",
+   "title": [
+    "Neumonía eosinofílica crónica",
+    "Chronic eosinophilic pneumonia"
+   ],
+   "desc": [
+    "Enfermedad eosinofílica con síntomas e infiltrados de evolución subaguda o crónica.",
+    "Eosinophilic disease with subacute or chronic symptoms and infiltrates."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "drug-induced-pneumonitis",
+   "group": "interstitial",
+   "title": [
+    "Neumonitis inducida por fármacos",
+    "Drug-induced pneumonitis"
+   ],
+   "desc": [
+    "Lesión pulmonar atribuible a un medicamento tras valorar causas alternativas.",
+    "Lung injury attributed to a drug after evaluating alternative causes."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  {
+   "id": "primary-spontaneous-pneumothorax",
+   "group": "pleura",
+   "title": [
+    "Neumotórax espontáneo primario",
+    "Primary spontaneous pneumothorax"
+   ],
+   "desc": [
+    "Aire pleural sin enfermedad pulmonar conocida clínicamente.",
+    "Pleural air without clinically known underlying lung disease."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pleural-disorders"
+  },
+  {
+   "id": "secondary-spontaneous-pneumothorax",
+   "group": "pleura",
+   "title": [
+    "Neumotórax espontáneo secundario",
+    "Secondary spontaneous pneumothorax"
+   ],
+   "desc": [
+    "Aire pleural en una persona con enfermedad pulmonar subyacente.",
+    "Pleural air in a person with underlying lung disease."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pleural-disorders"
+  },
+  {
+   "id": "pleural-effusion",
+   "group": "pleura",
+   "title": [
+    "Derrame pleural",
+    "Pleural effusion"
+   ],
+   "desc": [
+    "Acumulación de líquido pleural por causas cardíacas, infecciosas, tumorales u otras.",
+    "Pleural fluid accumulation due to cardiac, infectious, malignant or other causes."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pleural-disorders"
+  },
+  {
+   "id": "pleural-empyema",
+   "group": "pleura",
+   "title": [
+    "Empiema pleural",
+    "Pleural empyema"
+   ],
+   "desc": [
+    "Infección del espacio pleural, a menudo relacionada con neumonía.",
+    "Infection of the pleural space, often related to pneumonia."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pleural-disorders"
+  },
+  {
+   "id": "chylothorax",
+   "group": "pleura",
+   "title": [
+    "Quilotórax",
+    "Chylothorax"
+   ],
+   "desc": [
+    "Acumulación de quilo en la pleura por alteración del drenaje linfático.",
+    "Chyle accumulation in the pleura from disturbed lymphatic drainage."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pleural-disorders"
+  },
+  {
+   "id": "hemothorax",
+   "group": "pleura",
+   "title": [
+    "Hemotórax",
+    "Hemothorax"
+   ],
+   "desc": [
+    "Sangre en el espacio pleural que exige valorar causa y repercusión.",
+    "Blood in the pleural space requiring assessment of cause and impact."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pleural-disorders"
+  },
+  {
+   "id": "fibrothorax",
+   "group": "pleura",
+   "title": [
+    "Fibrotórax",
+    "Fibrothorax"
+   ],
+   "desc": [
+    "Engrosamiento y fibrosis pleural que pueden limitar la expansión pulmonar.",
+    "Pleural thickening and fibrosis that may restrict lung expansion."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pleural-disorders"
+  },
+  {
+   "id": "pulmonary-embolism",
+   "group": "vascular",
+   "title": [
+    "Embolia pulmonar",
+    "Pulmonary embolism"
+   ],
+   "desc": [
+    "Obstrucción de arterias pulmonares, habitualmente por trombos de origen venoso.",
+    "Pulmonary arterial obstruction, usually by venous thrombi."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pulmonary-embolism"
+  },
+  {
+   "id": "pulmonary-arterial-hypertension",
+   "group": "vascular",
+   "title": [
+    "Hipertensión arterial pulmonar",
+    "Pulmonary arterial hypertension"
+   ],
+   "desc": [
+    "Forma de hipertensión pulmonar con afectación vascular específica; requiere clasificación y confirmación.",
+    "A pulmonary hypertension form with specific vascular disease requiring classification and confirmation."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pulmonary-hypertension"
+  },
+  {
+   "id": "chronic-thromboembolic-pulmonary-hypertension",
+   "group": "vascular",
+   "title": [
+    "Hipertensión pulmonar tromboembólica crónica",
+    "Chronic thromboembolic pulmonary hypertension"
+   ],
+   "desc": [
+    "Hipertensión pulmonar por obstrucción tromboembólica organizada persistente.",
+    "Pulmonary hypertension due to persistent organized thromboembolic obstruction."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pulmonary-hypertension"
+  },
+  {
+   "id": "pulmonary-veno-occlusive-disease",
+   "group": "vascular",
+   "title": [
+    "Enfermedad pulmonar venooclusiva",
+    "Pulmonary veno-occlusive disease"
+   ],
+   "desc": [
+    "Enfermedad vascular rara en la que algunos vasodilatadores pueden provocar edema pulmonar.",
+    "Rare vascular disease in which some vasodilators may trigger pulmonary edema."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pulmonary-hypertension"
+  },
+  {
+   "id": "pulmonary-arteriovenous-malformation",
+   "group": "vascular",
+   "title": [
+    "Malformación arteriovenosa pulmonar",
+    "Pulmonary arteriovenous malformation"
+   ],
+   "desc": [
+    "Comunicación vascular que permite paso de sangre sin intercambio capilar normal.",
+    "A vascular connection allowing blood to bypass normal capillary gas exchange."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/pulmonary-hypertension"
+  },
+  {
+   "id": "obstructive-sleep-apnea",
+   "group": "sleep",
+   "title": [
+    "Apnea obstructiva del sueño",
+    "Obstructive sleep apnea"
+   ],
+   "desc": [
+    "Colapsos repetidos de la vía aérea superior durante el sueño.",
+    "Repeated upper airway collapse during sleep."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/sleep-apnea"
+  },
+  {
+   "id": "central-sleep-apnea",
+   "group": "sleep",
+   "title": [
+    "Apnea central del sueño",
+    "Central sleep apnea"
+   ],
+   "desc": [
+    "Pausas respiratorias relacionadas con alteración del impulso ventilatorio.",
+    "Breathing pauses related to altered ventilatory drive."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/sleep-apnea"
+  },
+  {
+   "id": "obesity-hypoventilation-syndrome",
+   "group": "sleep",
+   "title": [
+    "Síndrome de hipoventilación por obesidad",
+    "Obesity hypoventilation syndrome"
+   ],
+   "desc": [
+    "Hipoventilación con hipercapnia en obesidad tras excluir otras causas.",
+    "Hypoventilation with hypercapnia in obesity after excluding other causes."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/sleep-apnea"
+  },
+  {
+   "id": "congenital-central-hypoventilation-syndrome",
+   "group": "sleep",
+   "title": [
+    "Hipoventilación central congénita",
+    "Congenital central hypoventilation syndrome"
+   ],
+   "desc": [
+    "Trastorno del control ventilatorio, con frecuencia relacionado con PHOX2B.",
+    "A ventilatory control disorder often related to PHOX2B."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/sleep-apnea"
+  },
+  {
+   "id": "lung-adenocarcinoma",
+   "group": "cancer",
+   "title": [
+    "Adenocarcinoma pulmonar",
+    "Lung adenocarcinoma"
+   ],
+   "desc": [
+    "Cáncer pulmonar no microcítico con diferenciación glandular.",
+    "Non-small cell lung cancer with glandular differentiation."
+   ],
+   "source": "https://www.cancer.gov/types/lung"
+  },
+  {
+   "id": "lung-squamous-cell-carcinoma",
+   "group": "cancer",
+   "title": [
+    "Carcinoma escamoso pulmonar",
+    "Lung squamous cell carcinoma"
+   ],
+   "desc": [
+    "Cáncer pulmonar no microcítico con diferenciación escamosa.",
+    "Non-small cell lung cancer with squamous differentiation."
+   ],
+   "source": "https://www.cancer.gov/types/lung"
+  },
+  {
+   "id": "small-cell-lung-cancer",
+   "group": "cancer",
+   "title": [
+    "Carcinoma microcítico pulmonar",
+    "Small cell lung cancer"
+   ],
+   "desc": [
+    "Neoplasia neuroendocrina agresiva con estrategias terapéuticas propias.",
+    "Aggressive neuroendocrine malignancy with distinct treatment strategies."
+   ],
+   "source": "https://www.cancer.gov/types/lung"
+  },
+  {
+   "id": "bronchial-carcinoid-tumor",
+   "group": "cancer",
+   "title": [
+    "Tumor carcinoide bronquial",
+    "Bronchial carcinoid tumor"
+   ],
+   "desc": [
+    "Neoplasia neuroendocrina pulmonar cuya clasificación distingue formas típicas y atípicas.",
+    "Pulmonary neuroendocrine neoplasm classified into typical and atypical forms."
+   ],
+   "source": "https://www.cancer.gov/types/lung"
+  },
+  {
+   "id": "pleural-mesothelioma",
+   "group": "cancer",
+   "title": [
+    "Mesotelioma pleural",
+    "Pleural mesothelioma"
+   ],
+   "desc": [
+    "Neoplasia del mesotelio pleural, con frecuencia asociada a exposición a amianto.",
+    "Pleural mesothelial malignancy often associated with asbestos exposure."
+   ],
+   "source": "https://www.cancer.gov/types/lung"
+  },
+  {
+   "id": "pulmonary-metastases",
+   "group": "cancer",
+   "title": [
+    "Metástasis pulmonares",
+    "Pulmonary metastases"
+   ],
+   "desc": [
+    "Afectación pulmonar de un tumor originado en otro órgano; no equivale a cáncer primario de pulmón.",
+    "Lung involvement from a cancer arising elsewhere; distinct from primary lung cancer."
+   ],
+   "source": "https://www.cancer.gov/types/lung"
+  },
+  {
+   "id": "silicosis",
+   "group": "occupational",
+   "title": [
+    "Silicosis",
+    "Silicosis"
+   ],
+   "desc": [
+    "Neumoconiosis por inhalación de sílice cristalina respirable.",
+    "Pneumoconiosis from inhaled respirable crystalline silica."
+   ],
+   "source": "https://www.cdc.gov/niosh/respiratory/"
+  },
+  {
+   "id": "asbestosis",
+   "group": "occupational",
+   "title": [
+    "Asbestosis",
+    "Asbestosis"
+   ],
+   "desc": [
+    "Fibrosis pulmonar causada por exposición a amianto.",
+    "Pulmonary fibrosis caused by asbestos exposure."
+   ],
+   "source": "https://www.cdc.gov/niosh/respiratory/"
+  },
+  {
+   "id": "coal-workers-pneumoconiosis",
+   "group": "occupational",
+   "title": [
+    "Neumoconiosis del trabajador del carbón",
+    "Coal workers pneumoconiosis"
+   ],
+   "desc": [
+    "Enfermedad pulmonar por exposición al polvo de carbón.",
+    "Lung disease caused by coal dust exposure."
+   ],
+   "source": "https://www.cdc.gov/niosh/respiratory/"
+  },
+  {
+   "id": "chronic-beryllium-disease",
+   "group": "occupational",
+   "title": [
+    "Beriliosis crónica",
+    "Chronic beryllium disease"
+   ],
+   "desc": [
+    "Enfermedad granulomatosa relacionada con sensibilización al berilio.",
+    "Granulomatous disease related to beryllium sensitization."
+   ],
+   "source": "https://www.cdc.gov/niosh/respiratory/"
+  },
+  {
+   "id": "smoke-inhalation-injury",
+   "group": "occupational",
+   "title": [
+    "Lesión pulmonar por inhalación de humo",
+    "Smoke inhalation injury"
+   ],
+   "desc": [
+    "Lesión térmica o química asociada a humo y gases; requiere evaluar toxicidad sistémica.",
+    "Thermal or chemical injury from smoke and gases, requiring assessment for systemic toxicity."
+   ],
+   "source": "https://www.cdc.gov/niosh/respiratory/"
+  },
+  {
+   "id": "vaping-associated-lung-injury",
+   "group": "occupational",
+   "title": [
+    "Lesión pulmonar asociada a vapeo",
+    "Vaping-associated lung injury"
+   ],
+   "desc": [
+    "Síndrome de lesión pulmonar relacionado con productos de vapeo tras excluir otras causas.",
+    "Lung injury syndrome associated with vaping products after excluding alternatives."
+   ],
+   "source": "https://www.cdc.gov/niosh/respiratory/"
+  },
+  {
+   "id": "infant-bronchiolitis",
+   "group": "pediatric",
+   "title": [
+    "Bronquiolitis aguda del lactante",
+    "Infant bronchiolitis"
+   ],
+   "desc": [
+    "Infección de pequeñas vías aéreas en lactantes, habitualmente vírica.",
+    "Usually viral infection of small airways in infants."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia"
+  },
+  {
+   "id": "bronchopulmonary-dysplasia",
+   "group": "pediatric",
+   "title": [
+    "Displasia broncopulmonar",
+    "Bronchopulmonary dysplasia"
+   ],
+   "desc": [
+    "Enfermedad pulmonar del desarrollo asociada especialmente a prematuridad.",
+    "Developmental lung disease particularly associated with prematurity."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia"
+  },
+  {
+   "id": "neonatal-respiratory-distress-syndrome",
+   "group": "pediatric",
+   "title": [
+    "Síndrome de dificultad respiratoria neonatal",
+    "Neonatal respiratory distress syndrome"
+   ],
+   "desc": [
+    "Enfermedad del recién nacido relacionada con déficit de surfactante, especialmente en prematuros.",
+    "Newborn disease related to surfactant deficiency, especially in preterm infants."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia"
+  },
+  {
+   "id": "congenital-pulmonary-airway-malformation",
+   "group": "pediatric",
+   "title": [
+    "Malformación congénita de la vía aérea pulmonar",
+    "Congenital pulmonary airway malformation"
+   ],
+   "desc": [
+    "Anomalía del desarrollo pulmonar con lesiones quísticas o sólidas.",
+    "A developmental lung anomaly with cystic or solid lesions."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia"
+  },
+  {
+   "id": "pulmonary-sequestration",
+   "group": "pediatric",
+   "title": [
+    "Secuestro pulmonar",
+    "Pulmonary sequestration"
+   ],
+   "desc": [
+    "Tejido pulmonar anómalo con irrigación arterial sistémica.",
+    "Abnormal lung tissue supplied by systemic arteries."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia"
+  },
+  {
+   "id": "laryngomalacia",
+   "group": "pediatric",
+   "title": [
+    "Laringomalacia",
+    "Laryngomalacia"
+   ],
+   "desc": [
+    "Colapso dinámico supraglótico del lactante, de gravedad variable.",
+    "Dynamic supraglottic collapse in infants with variable severity."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia"
+  },
+  {
+   "id": "allergic-rhinitis",
+   "group": "upper",
+   "title": [
+    "Rinitis alérgica",
+    "Allergic rhinitis"
+   ],
+   "desc": [
+    "Inflamación nasal mediada por alergia, que puede coexistir con asma.",
+    "Allergy-mediated nasal inflammation that may coexist with asthma."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "chronic-rhinosinusitis",
+   "group": "upper",
+   "title": [
+    "Rinosinusitis crónica",
+    "Chronic rhinosinusitis"
+   ],
+   "desc": [
+    "Inflamación persistente de nariz y senos paranasales, con o sin pólipos.",
+    "Persistent nasal and sinus inflammation, with or without polyps."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "inducible-laryngeal-obstruction",
+   "group": "upper",
+   "title": [
+    "Obstrucción laríngea inducible",
+    "Inducible laryngeal obstruction"
+   ],
+   "desc": [
+    "Estrechamiento laríngeo transitorio que puede simular asma.",
+    "Transient laryngeal narrowing that can mimic asthma."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "tracheal-stenosis",
+   "group": "upper",
+   "title": [
+    "Estenosis traqueal",
+    "Tracheal stenosis"
+   ],
+   "desc": [
+    "Estrechamiento fijo de la tráquea por causas congénitas o adquiridas.",
+    "Fixed tracheal narrowing from congenital or acquired causes."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "acute-respiratory-distress-syndrome",
+   "group": "failure",
+   "title": [
+    "Síndrome de distrés respiratorio agudo",
+    "Acute respiratory distress syndrome"
+   ],
+   "desc": [
+    "Lesión pulmonar inflamatoria aguda con hipoxemia y opacidades bilaterales en un contexto definido.",
+    "Acute inflammatory lung injury with hypoxemia and bilateral opacities in a defined context."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/respiratory-failure"
+  },
+  {
+   "id": "hypoxemic-respiratory-failure",
+   "group": "failure",
+   "title": [
+    "Insuficiencia respiratoria hipoxémica",
+    "Hypoxemic respiratory failure"
+   ],
+   "desc": [
+    "Síndrome con oxigenación insuficiente que exige identificar la causa.",
+    "A syndrome of inadequate oxygenation requiring cause identification."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/respiratory-failure"
+  },
+  {
+   "id": "hypercapnic-respiratory-failure",
+   "group": "failure",
+   "title": [
+    "Insuficiencia respiratoria hipercápnica",
+    "Hypercapnic respiratory failure"
+   ],
+   "desc": [
+    "Fracaso ventilatorio con elevación de CO₂; puede ser agudo o crónico.",
+    "Ventilatory failure with elevated CO₂; may be acute or chronic."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/respiratory-failure"
+  },
+  {
+   "id": "diaphragmatic-paralysis",
+   "group": "failure",
+   "title": [
+    "Parálisis diafragmática",
+    "Diaphragmatic paralysis"
+   ],
+   "desc": [
+    "Pérdida de función de uno o ambos hemidiafragmas con repercusión variable.",
+    "Loss of function of one or both hemidiaphragms with variable impact."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/respiratory-failure"
+  },
+  {
+   "id": "neuromuscular-hypoventilation",
+   "group": "failure",
+   "title": [
+    "Hipoventilación por enfermedad neuromuscular",
+    "Neuromuscular hypoventilation"
+   ],
+   "desc": [
+    "Ventilación insuficiente por debilidad de músculos respiratorios.",
+    "Inadequate ventilation from respiratory muscle weakness."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/respiratory-failure"
+  },
+  {
+   "id": "alpha-1-antitrypsin-deficiency",
+   "group": "rare",
+   "title": [
+    "Déficit de alfa-1 antitripsina",
+    "Alpha-1 antitrypsin deficiency"
+   ],
+   "desc": [
+    "Trastorno hereditario que puede causar enfisema y enfermedad hepática.",
+    "Inherited disorder that may cause emphysema and liver disease."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "lymphangioleiomyomatosis",
+   "group": "rare",
+   "title": [
+    "Linfangioleiomiomatosis",
+    "Lymphangioleiomyomatosis"
+   ],
+   "desc": [
+    "Enfermedad quística pulmonar rara que afecta sobre todo a mujeres.",
+    "Rare cystic lung disease predominantly affecting women."
+   ],
+   "source": "https://www.nhlbi.nih.gov/health/lam"
+  },
+  {
+   "id": "pulmonary-langerhans-cell-histiocytosis",
+   "group": "rare",
+   "title": [
+    "Histiocitosis pulmonar de células de Langerhans",
+    "Pulmonary Langerhans cell histiocytosis"
+   ],
+   "desc": [
+    "Enfermedad nodular y quística pulmonar fuertemente asociada al tabaco en adultos.",
+    "Nodular and cystic lung disease strongly linked to smoking in adults."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "pulmonary-alveolar-proteinosis",
+   "group": "rare",
+   "title": [
+    "Proteinosis alveolar pulmonar",
+    "Pulmonary alveolar proteinosis"
+   ],
+   "desc": [
+    "Acumulación de material surfactante en alvéolos por mecanismos diferentes.",
+    "Alveolar surfactant material accumulation through different mechanisms."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "birt-hogg-dube-syndrome",
+   "group": "rare",
+   "title": [
+    "Síndrome de Birt-Hogg-Dubé",
+    "Birt-Hogg-Dube syndrome"
+   ],
+   "desc": [
+    "Trastorno hereditario con quistes pulmonares y riesgo de neumotórax, además de otras manifestaciones.",
+    "Inherited disorder with lung cysts and pneumothorax risk, plus other manifestations."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "allergic-bronchopulmonary-aspergillosis",
+   "group": "rare",
+   "title": [
+    "Aspergilosis broncopulmonar alérgica",
+    "Allergic bronchopulmonary aspergillosis"
+   ],
+   "desc": [
+    "Respuesta de hipersensibilidad a hongos, relevante en asma y bronquiectasias.",
+    "Fungal hypersensitivity response relevant in asthma and bronchiectasis."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "granulomatosis-with-polyangiitis",
+   "group": "rare",
+   "title": [
+    "Granulomatosis con poliangeítis",
+    "Granulomatosis with polyangiitis"
+   ],
+   "desc": [
+    "Vasculitis sistémica que puede afectar pulmón, vía aérea y riñón.",
+    "Systemic vasculitis affecting lungs, airways and kidneys."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "eosinophilic-granulomatosis-with-polyangiitis",
+   "group": "rare",
+   "title": [
+    "Granulomatosis eosinofílica con poliangeítis",
+    "Eosinophilic granulomatosis with polyangiitis"
+   ],
+   "desc": [
+    "Enfermedad sistémica asociada a asma, eosinofilia y vasculitis.",
+    "Systemic disease associated with asthma, eosinophilia and vasculitis."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  {
+   "id": "diffuse-alveolar-hemorrhage",
+   "group": "rare",
+   "title": [
+    "Hemorragia alveolar difusa",
+    "Diffuse alveolar hemorrhage"
+   ],
+   "desc": [
+    "Síndrome de sangrado alveolar por causas inmunes u otras; puede ser grave sin hemoptisis visible.",
+    "Alveolar bleeding syndrome from immune or other causes; may be severe without visible hemoptysis."
+   ],
+   "source": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  }
+ ],
+ "profiles": {
+  "airways": {
+   "title": [
+    "Asma y obstrucción bronquial",
+    "Asthma and airflow obstruction"
+   ],
+   "dx": [
+    "Historia de síntomas y exposiciones, espirometría de calidad y valoración de variabilidad o respuesta broncodilatadora según sospecha. FeNO y eosinófilos pueden aportar información, pero no sustituyen la evaluación clínica.",
+    "Symptom and exposure history, quality spirometry and assessment of variability or bronchodilator response as appropriate. FeNO and eosinophils can add information but do not replace clinical evaluation."
+   ],
+   "tx": [
+    "Evitar exposiciones, revisar técnica inhalatoria y adherencia. En asma, estrategias que incluyan corticoide inhalado; en EPOC, broncodilatación y otras medidas según síntomas y exacerbaciones. Los biológicos se reservan para indicaciones específicas.",
+    "Reduce exposures and review inhaler technique and adherence. Asthma care uses inhaled corticosteroid-containing strategies; COPD care uses bronchodilation and other measures according to symptoms and exacerbations. Biologics have specific indications."
+   ],
+   "pr": [
+    "El control de síntomas, las exacerbaciones y la función pulmonar importan más que una etiqueta aislada. Asma y EPOC no son diagnósticos intercambiables.",
+    "Symptom control, exacerbations and lung function matter more than a label alone. Asthma and COPD are not interchangeable diagnoses."
+   ],
+   "src": "https://www.nhlbi.nih.gov/health/asthma"
+  },
+  "bronchiectasis": {
+   "title": [
+    "Bronquiectasias y aclaramiento mucociliar",
+    "Bronchiectasis and mucociliary clearance"
+   ],
+   "dx": [
+    "TC para confirmar dilatación bronquial, cultivos y búsqueda dirigida de causas. Evaluar inmunidad, fibrosis quística o disfunción ciliar cuando el contexto lo indique.",
+    "CT to confirm bronchial dilation, cultures and a directed search for causes. Assess immunity, cystic fibrosis or ciliary dysfunction when indicated."
+   ],
+   "tx": [
+    "Fisioterapia de aclaramiento de secreciones, ejercicio, vacunas y tratamiento de infecciones guiado por contexto y microbiología. Antibióticos preventivos o inhalados solo en pacientes seleccionados y bajo seguimiento.",
+    "Airway clearance, exercise, vaccination and infection treatment guided by context and microbiology. Preventive or inhaled antibiotics are for selected patients under supervision."
+   ],
+   "pr": [
+    "La frecuencia de exacerbaciones, la microbiología y la función pulmonar condicionan la evolución. Identificar la causa puede modificar el tratamiento.",
+    "Exacerbation frequency, microbiology and lung function influence the course. Identifying the cause can change treatment."
+   ],
+   "src": "https://www.nhlbi.nih.gov/health/bronchiectasis"
+  },
+  "infection": {
+   "title": [
+    "Infecciones respiratorias",
+    "Respiratory infections"
+   ],
+   "dx": [
+    "Evaluación de gravedad, exploración y, según sospecha, radiografía, pruebas moleculares, antígenos o cultivos. Distinguir infección de colonización y valorar inmunosupresión.",
+    "Assess severity, examine and use radiography, molecular tests, antigens or cultures as indicated. Distinguish infection from colonization and consider immunosuppression."
+   ],
+   "tx": [
+    "El tratamiento depende del microorganismo, gravedad y factores del paciente. No toda infección requiere antibióticos; antivirales o antifúngicos tienen indicaciones concretas. El soporte respiratorio y el control de transmisión pueden ser esenciales.",
+    "Treatment depends on organism, severity and patient factors. Not every infection requires antibiotics; antivirals and antifungals have defined uses. Respiratory support and transmission control may be essential."
+   ],
+   "pr": [
+    "Edad, comorbilidad, inmunidad y oxigenación modifican el riesgo. La evolución o el empeoramiento guían la necesidad de reevaluación.",
+    "Age, comorbidity, immunity and oxygenation affect risk. Progress or deterioration guides reassessment."
+   ],
+   "src": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  "tb": {
+   "title": [
+    "Tuberculosis y micobacterias",
+    "Tuberculosis and mycobacteria"
+   ],
+   "dx": [
+    "Muestras respiratorias con pruebas moleculares y cultivos, estudio de sensibilidad e imagen según el caso. Las pruebas de infección no distinguen por sí solas enfermedad activa de infección latente.",
+    "Respiratory molecular testing and cultures, susceptibility testing and imaging as appropriate. Infection tests alone do not distinguish active disease from latent infection."
+   ],
+   "tx": [
+    "Combinaciones de antimicrobianos durante períodos definidos según microorganismo, sensibilidad y situación clínica. Seguimiento especializado; en tuberculosis, estudio de contactos y medidas de salud pública cuando procedan.",
+    "Combination antimicrobials for defined periods according to organism, susceptibility and clinical setting. Specialist follow-up; tuberculosis may require contact investigation and public health measures."
+   ],
+   "pr": [
+    "La adherencia, resistencia, extensión y estado inmunitario importan. Una micobacteria aislada no siempre implica enfermedad que deba tratarse.",
+    "Adherence, resistance, extent and immune status matter. An isolated mycobacterium does not always imply disease requiring treatment."
+   ],
+   "src": "https://www.who.int/health-topics/tuberculosis"
+  },
+  "interstitial": {
+   "title": [
+    "Intersticio y fibrosis",
+    "Interstitial disease and fibrosis"
+   ],
+   "dx": [
+    "TC de alta resolución, función pulmonar y difusión, exposiciones y estudio autoinmune dirigido. Discusión multidisciplinar; broncoscopia o biopsia solo cuando puedan aportar beneficio diagnóstico.",
+    "High-resolution CT, lung function and diffusion testing, exposure history and directed autoimmune assessment. Multidisciplinary discussion; bronchoscopy or biopsy only when diagnostically useful."
+   ],
+   "tx": [
+    "Retirar exposiciones causales, tratar la enfermedad de base y seleccionar antiinflamatorios, inmunomoduladores o antifibróticos según entidad. Rehabilitación, oxígeno si está indicado y valoración de trasplante en casos apropiados.",
+    "Remove causal exposures, treat underlying disease and select anti-inflammatory, immunomodulatory or antifibrotic treatment by entity. Rehabilitation, oxygen when indicated and transplant assessment for appropriate cases."
+   ],
+   "pr": [
+    "No toda enfermedad intersticial progresa igual ni toda fibrosis es idiopática. La función, la imagen y su evolución temporal orientan seguimiento y pronóstico.",
+    "Interstitial diseases do not all progress alike and not all fibrosis is idiopathic. Function, imaging and change over time guide follow-up and prognosis."
+   ],
+   "src": "https://www.nhlbi.nih.gov/health/interstitial-lung-diseases"
+  },
+  "pleura": {
+   "title": [
+    "Pleura y pared torácica",
+    "Pleura and chest wall"
+   ],
+   "dx": [
+    "Radiografía, ecografía o TC según escenario. En derrames, análisis del líquido cuando esté indicado; en neumotórax, valorar tamaño, síntomas y estabilidad.",
+    "Radiography, ultrasound or CT according to context. Pleural fluid analysis when indicated; pneumothorax assessment considers size, symptoms and stability."
+   ],
+   "tx": [
+    "Desde observación seleccionada hasta evacuación, drenaje o cirugía, según causa y repercusión. El empiema requiere control de infección y drenaje cuando proceda; el neumotórax a tensión exige atención inmediata.",
+    "Options range from selected observation to aspiration, drainage or surgery according to cause and impact. Empyema requires infection control and drainage as appropriate; tension pneumothorax needs immediate care."
+   ],
+   "pr": [
+    "Depende de la causa, la enfermedad de base y el riesgo de recurrencia. Derrame pleural es un hallazgo con múltiples causas, no un diagnóstico etiológico único.",
+    "Depends on cause, underlying disease and recurrence risk. Pleural effusion is a finding with multiple causes, not a single etiologic diagnosis."
+   ],
+   "src": "https://www.nhlbi.nih.gov/health/pleural-disorders"
+  },
+  "vascular": {
+   "title": [
+    "Circulación pulmonar",
+    "Pulmonary circulation"
+   ],
+   "dx": [
+    "La sospecha de embolia se evalúa con probabilidad clínica y pruebas apropiadas; la hipertensión pulmonar requiere clasificar su causa. Ecocardiografía orientativa y cateterismo derecho en escenarios indicados.",
+    "Suspected embolism is assessed through clinical probability and appropriate tests; pulmonary hypertension requires cause classification. Echocardiography guides evaluation and right heart catheterization is used when indicated."
+   ],
+   "tx": [
+    "Embolia: anticoagulación o reperfusión según riesgo y contraindicaciones. Hipertensión pulmonar: tratar la causa y seleccionar terapias por grupo; los vasodilatadores específicos no sirven para todas las formas.",
+    "Embolism: anticoagulation or reperfusion by risk and contraindications. Pulmonary hypertension: treat the cause and select group-specific therapy; specific vasodilators are not suitable for every form."
+   ],
+   "pr": [
+    "La estabilidad hemodinámica, función del ventrículo derecho y causa son decisivas. La disnea súbita con dolor torácico o síncope requiere atención urgente.",
+    "Hemodynamic stability, right ventricular function and cause are central. Sudden breathlessness with chest pain or syncope needs urgent assessment."
+   ],
+   "src": "https://www.nhlbi.nih.gov/health/pulmonary-hypertension"
+  },
+  "sleep": {
+   "title": [
+    "Sueño y control ventilatorio",
+    "Sleep and ventilatory control"
+   ],
+   "dx": [
+    "Historia de sueño, somnolencia y comorbilidades; poligrafía o polisomnografía según indicación. Gasometría o evaluación de CO₂ cuando se sospecha hipoventilación.",
+    "Sleep history, sleepiness and comorbidities; respiratory polygraphy or polysomnography as indicated. Blood gases or CO₂ assessment when hypoventilation is suspected."
+   ],
+   "tx": [
+    "Medidas de hábitos y peso cuando procedan; CPAP, dispositivos orales o ventilación según diagnóstico y perfil. La apnea central y la hipoventilación requieren un abordaje diferente de la obstrucción simple.",
+    "Lifestyle and weight measures when relevant; CPAP, oral devices or ventilation by diagnosis and profile. Central apnea and hypoventilation need a different approach from simple obstruction."
+   ],
+   "pr": [
+    "La repercusión diurna, desaturaciones y comorbilidad importan junto al índice de eventos. No conducir si existe somnolencia incapacitante.",
+    "Daytime impact, desaturations and comorbidities matter alongside event indices. Do not drive with disabling sleepiness."
+   ],
+   "src": "https://www.nhlbi.nih.gov/health/sleep-apnea"
+  },
+  "cancer": {
+   "title": [
+    "Tumores torácicos",
+    "Thoracic tumors"
+   ],
+   "dx": [
+    "Imagen y diagnóstico tisular cuando corresponde; clasificación histológica, estadio y biomarcadores según tipo. Un nódulo no equivale automáticamente a cáncer.",
+    "Imaging and tissue diagnosis where appropriate; histologic classification, stage and biomarkers by type. A nodule does not automatically mean cancer."
+   ],
+   "tx": [
+    "Comité multidisciplinar: cirugía, radioterapia y tratamientos sistémicos según histología, extensión, biomarcadores y estado general. Integrar control de síntomas y apoyo desde el diagnóstico.",
+    "Multidisciplinary care: surgery, radiation and systemic therapy by histology, extent, biomarkers and fitness. Integrate symptom control and support from diagnosis."
+   ],
+   "pr": [
+    "El estadio y la biología tumoral condicionan la evolución. Las estadísticas de población no predicen el resultado individual.",
+    "Stage and tumor biology affect the course. Population statistics do not predict an individual outcome."
+   ],
+   "src": "https://www.cancer.gov/types/lung"
+  },
+  "occupational": {
+   "title": [
+    "Exposición, trabajo y ambiente",
+    "Occupational and environmental disease"
+   ],
+   "dx": [
+    "Historia detallada de ocupaciones, materiales, humo, polvo y relación temporal con síntomas. Función e imagen según patrón; valorar vigilancia de salud laboral.",
+    "Detailed occupational, material, smoke and dust history and symptom timing. Function and imaging by pattern; consider occupational health assessment."
+   ],
+   "tx": [
+    "Interrumpir o reducir exposición de forma segura, protección y control ambiental. Tratar el patrón inflamatorio, obstructivo o fibrótico según entidad; algunas lesiones pueden progresar pese al cese.",
+    "Safely stop or reduce exposure and improve protection and environmental control. Treat the inflammatory, obstructive or fibrotic pattern by entity; some injuries progress after exposure stops."
+   ],
+   "pr": [
+    "La intensidad y duración de exposición, susceptibilidad y daño establecido modifican evolución. La prevención es parte central del cuidado.",
+    "Exposure intensity and duration, susceptibility and established damage affect the course. Prevention is central to care."
+   ],
+   "src": "https://www.cdc.gov/niosh/respiratory/"
+  },
+  "pediatric": {
+   "title": [
+    "Infancia y desarrollo",
+    "Childhood and development"
+   ],
+   "dx": [
+    "Evaluación adaptada a edad y desarrollo, antecedentes perinatales y crecimiento. Imagen, microbiología, función o genética según sospecha; no extrapolar criterios de adultos.",
+    "Age- and development-specific assessment, perinatal history and growth. Imaging, microbiology, lung function or genetics as indicated; do not extrapolate adult criteria."
+   ],
+   "tx": [
+    "Manejo pediátrico según entidad: soporte, prevención, tratamiento específico y seguimiento del crecimiento y función. Las dosis y dispositivos se adaptan a edad y peso.",
+    "Entity-specific pediatric care: support, prevention, specific therapy and growth/function follow-up. Doses and devices depend on age and weight."
+   ],
+   "pr": [
+    "La edad, la prematuridad, las anomalías asociadas y la evolución del crecimiento influyen. Dificultad respiratoria o mala alimentación en un lactante requieren valoración rápida.",
+    "Age, prematurity, associated anomalies and growth affect outcome. Breathing difficulty or poor feeding in an infant needs prompt assessment."
+   ],
+   "src": "https://www.nhlbi.nih.gov/health/bronchopulmonary-dysplasia"
+  },
+  "upper": {
+   "title": [
+    "Vías superiores y laringe",
+    "Upper airways and larynx"
+   ],
+   "dx": [
+    "Exploración, relación con alérgenos o irritantes y valoración ORL cuando proceda. Endoscopia o pruebas funcionales específicas en sospecha de obstrucción laríngea.",
+    "Examination, allergen/irritant relationships and ENT assessment where appropriate. Endoscopy or specific functional testing for suspected laryngeal obstruction."
+   ],
+   "tx": [
+    "Tratamiento dirigido a inflamación, alergia, infección u obstrucción según causa. La rehabilitación respiratoria y de voz puede ayudar en obstrucción laríngea inducible. No tratar toda tos como asma.",
+    "Treat inflammation, allergy, infection or obstruction according to cause. Breathing/voice rehabilitation may help inducible laryngeal obstruction. Do not treat every cough as asthma."
+   ],
+   "pr": [
+    "El patrón y los desencadenantes permiten orientar seguimiento. Estridor con dificultad respiratoria puede ser una urgencia.",
+    "Pattern and triggers inform follow-up. Stridor with respiratory difficulty may be an emergency."
+   ],
+   "src": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  },
+  "failure": {
+   "title": [
+    "Insuficiencia y mecánica respiratoria",
+    "Respiratory failure and mechanics"
+   ],
+   "dx": [
+    "Evaluar oxigenación y ventilación, habitualmente con gasometría cuando esté indicada; identificar causa aguda o crónica. La saturación no mide directamente el CO₂.",
+    "Assess oxygenation and ventilation, using blood gases when indicated; identify acute or chronic causes. Oxygen saturation does not directly measure CO₂."
+   ],
+   "tx": [
+    "Soporte de oxígeno o ventilatorio individualizado y tratamiento de la causa. El oxígeno no es un tratamiento universal de la disnea y precisa indicación y objetivos.",
+    "Individualized oxygen or ventilatory support and treatment of the cause. Oxygen is not a universal breathlessness treatment and needs an indication and targets."
+   ],
+   "pr": [
+    "Depende de la reversibilidad de la causa, gravedad y reserva funcional. El deterioro agudo requiere atención urgente.",
+    "Depends on reversibility, severity and functional reserve. Acute deterioration needs urgent care."
+   ],
+   "src": "https://www.nhlbi.nih.gov/health/respiratory-failure"
+  },
+  "rare": {
+   "title": [
+    "Enfermedades raras y sistémicas",
+    "Rare and systemic diseases"
+   ],
+   "dx": [
+    "Integrar clínica, TC, función y pruebas dirigidas: inmunología, genética, microbiología o tejido cuando esté justificado. La revisión experta reduce errores de clasificación.",
+    "Integrate symptoms, CT, function and directed testing: immunology, genetics, microbiology or tissue when justified. Expert review reduces classification errors."
+   ],
+   "tx": [
+    "Tratamiento específico de la entidad en unidades con experiencia; algunas requieren fármacos dirigidos, inmunomodulación, lavados, procedimientos o trasplante. No comparten un único tratamiento.",
+    "Entity-specific treatment in experienced centers; some need targeted drugs, immunomodulation, lavage, procedures or transplantation. They do not share one treatment."
+   ],
+   "pr": [
+    "La historia natural varía mucho entre entidades. El seguimiento puede incluir otros órganos y consejo genético cuando corresponda.",
+    "Natural history varies widely. Follow-up may include other organs and genetic counselling when appropriate."
+   ],
+   "src": "https://europeanlung.org/en/information-hub/lung-conditions/"
+  }
+ },
+ "anatomy": [
+  [
+   [
+    "Vías aéreas",
+    "Airways"
+   ],
+   [
+    "Del aire inspirado al alvéolo",
+    "From inhaled air to the alveolus"
+   ],
+   [
+    "Nariz, faringe y laringe acondicionan el aire. Tráquea, bronquios y bronquiolos lo conducen hacia el pulmón. El calibre, el moco y la inflamación influyen en la resistencia al flujo.",
+    "Nose, pharynx and larynx condition the air. Trachea, bronchi and bronchioles conduct it into the lungs. Caliber, mucus and inflammation affect airflow resistance."
+   ]
+  ],
+  [
+   [
+    "Alvéolos e intercambio gaseoso",
+    "Alveoli and gas exchange"
+   ],
+   [
+    "Ventilación, difusión y perfusión",
+    "Ventilation, diffusion and perfusion"
+   ],
+   [
+    "El oxígeno pasa del alvéolo a la sangre y el CO₂ sigue el camino inverso. Importan la ventilación, el flujo capilar y la integridad de la membrana. La DLCO aporta información sobre transferencia gaseosa; no identifica por sí sola una causa.",
+    "Oxygen passes from alveolus to blood and CO₂ travels in the opposite direction. Ventilation, capillary flow and membrane integrity matter. DLCO informs gas transfer but does not identify a cause by itself."
+   ]
+  ],
+  [
+   [
+    "Pleura y músculos respiratorios",
+    "Pleura and breathing muscles"
+   ],
+   [
+    "La mecánica de respirar",
+    "The mechanics of breathing"
+   ],
+   [
+    "La pleura facilita el deslizamiento del pulmón. El diafragma y otros músculos generan cambios de presión que movilizan aire. Las alteraciones pleurales, de pared o neuromusculares pueden limitar la ventilación.",
+    "The pleura allows the lung to slide. Diaphragm and other muscles generate pressure changes that move air. Pleural, chest wall and neuromuscular disorders can limit ventilation."
+   ]
+  ],
+  [
+   [
+    "Defensa y control respiratorio",
+    "Defense and respiratory control"
+   ],
+   [
+    "Cilios, inmunidad y cerebro",
+    "Cilia, immunity and brain"
+   ],
+   [
+    "Moco, cilios y células inmunitarias ayudan a proteger el pulmón. El sistema nervioso regula la respiración, incluido el sueño. Ventilar y oxigenar son funciones relacionadas, pero diferentes.",
+    "Mucus, cilia and immune cells help protect the lung. The nervous system regulates breathing, including during sleep. Ventilation and oxygenation are related but different functions."
+   ]
+  ]
+ ],
+ "tests": [
+  [
+   [
+    "Espirometría",
+    "Spirometry"
+   ],
+   [
+    "Mide flujos y volúmenes espirados. La calidad de la maniobra y el contexto son esenciales; la respuesta broncodilatadora puede aportar información sobre variabilidad. Una FVC baja no confirma restricción sin medir volúmenes.",
+    "Measures expired flows and volumes. Maneuver quality and context are essential; bronchodilator response can inform variability. Low FVC does not confirm restriction without volume testing."
+   ]
+  ],
+  [
+   [
+    "Volúmenes y difusión (DLCO)",
+    "Lung volumes and DLCO"
+   ],
+   [
+    "Los volúmenes permiten estudiar restricción e hiperinsuflación. La DLCO evalúa transferencia de gas y se interpreta con hemoglobina, función, imagen y clínica.",
+    "Volumes help assess restriction and hyperinflation. DLCO measures gas transfer and is interpreted with hemoglobin, function, imaging and symptoms."
+   ]
+  ],
+  [
+   [
+    "Imagen torácica",
+    "Chest imaging"
+   ],
+   [
+    "Radiografía, ecografía y TC responden a preguntas diferentes. La TC de alta resolución es importante en enfermedad intersticial; la angio-TC se utiliza en escenarios vasculares seleccionados.",
+    "Radiography, ultrasound and CT answer different questions. High-resolution CT is important in interstitial disease; CT angiography is used in selected vascular settings."
+   ]
+  ],
+  [
+   [
+    "Oximetría y gasometría",
+    "Oximetry and blood gases"
+   ],
+   [
+    "El pulsioxímetro estima saturación y puede fallar por múltiples factores. No mide directamente el CO₂ ni sustituye una valoración clínica. La gasometría informa sobre gases y equilibrio ácido-base.",
+    "Pulse oximetry estimates saturation and can be affected by multiple factors. It does not directly measure CO₂ or replace clinical assessment. Blood gases inform gas levels and acid-base balance."
+   ]
+  ],
+  [
+   [
+    "Broncoscopia y EBUS",
+    "Bronchoscopy and EBUS"
+   ],
+   [
+    "Permiten examinar vías aéreas y obtener muestras. La ecobroncoscopia ayuda a estudiar ganglios y lesiones seleccionadas. Indicación, preparación y riesgos se valoran individualmente.",
+    "Examine airways and obtain samples. Endobronchial ultrasound helps assess selected lymph nodes and lesions. Indication, preparation and risks are individualized."
+   ]
+  ],
+  [
+   [
+    "Microbiología y pruebas moleculares",
+    "Microbiology and molecular tests"
+   ],
+   [
+    "Cultivo, PCR y antígenos se eligen según sospecha y calidad de la muestra. Un microorganismo detectado puede representar infección o colonización.",
+    "Culture, PCR and antigens are selected by suspicion and sample quality. A detected organism may represent infection or colonization."
+   ]
+  ],
+  [
+   [
+    "Estudio del sueño",
+    "Sleep studies"
+   ],
+   [
+    "Poligrafía respiratoria y polisomnografía evalúan trastornos del sueño. No son equivalentes; la elección depende de sospecha, comorbilidad y resultados previos.",
+    "Respiratory polygraphy and polysomnography assess sleep disorders. They are not equivalent; selection depends on suspicion, comorbidity and earlier results."
+   ]
+  ],
+  [
+   [
+    "Pruebas de esfuerzo",
+    "Exercise tests"
+   ],
+   [
+    "La marcha de seis minutos y la prueba cardiopulmonar de esfuerzo estudian limitación funcional con objetivos distintos. Deben aplicarse e interpretarse mediante protocolos.",
+    "Six-minute walk and cardiopulmonary exercise testing assess functional limitations with different aims. They need standardized protocols and interpretation."
+   ]
+  ]
+ ],
+ "treatments": [
+  [
+   [
+    "Tratamiento inhalado",
+    "Inhaled treatment"
+   ],
+   [
+    "Broncodilatadores y corticoides inhalados según enfermedad e indicación. La técnica, el dispositivo y la adherencia forman parte del tratamiento.",
+    "Bronchodilators and inhaled corticosteroids according to disease and indication. Technique, device and adherence are part of treatment."
+   ]
+  ],
+  [
+   [
+    "Antiinfecciosos",
+    "Anti-infective treatment"
+   ],
+   [
+    "Antibióticos, antivirales y antifúngicos cuando están indicados. La selección depende de gravedad, microbiología, resistencias y características de la persona.",
+    "Antibiotics, antivirals and antifungals when indicated. Selection depends on severity, microbiology, resistance and patient factors."
+   ]
+  ],
+  [
+   [
+    "Biológicos e inmunomoduladores",
+    "Biologics and immunomodulators"
+   ],
+   [
+    "Opciones para perfiles concretos de asma y enfermedades inflamatorias. Exigen selección, vigilancia y valoración de beneficios y riesgos.",
+    "Options for specific asthma profiles and inflammatory diseases. Require selection, monitoring and benefit-risk assessment."
+   ]
+  ],
+  [
+   [
+    "Antifibróticos",
+    "Antifibrotics"
+   ],
+   [
+    "Se emplean en determinadas enfermedades fibrosantes. Pueden frenar deterioro en indicaciones concretas; no eliminan la fibrosis ya establecida.",
+    "Used in selected fibrosing diseases. May slow decline in defined indications; they do not remove established fibrosis."
+   ]
+  ],
+  [
+   [
+    "Oxígeno, CPAP y ventilación",
+    "Oxygen, CPAP and ventilation"
+   ],
+   [
+    "Son tratamientos diferentes. Oxígeno para hipoxemia indicada; CPAP para perfiles concretos de apnea; soporte ventilatorio para insuficiencia ventilatoria según contexto.",
+    "Different treatments: oxygen for indicated hypoxemia, CPAP for selected apnea profiles and ventilatory support for ventilatory failure according to context."
+   ]
+  ],
+  [
+   [
+    "Rehabilitación y fisioterapia",
+    "Rehabilitation and physiotherapy"
+   ],
+   [
+    "Ejercicio adaptado, educación y apoyo nutricional; aclaramiento de secreciones cuando corresponde. Mejoran capacidad y manejo de síntomas en enfermedades seleccionadas.",
+    "Adapted exercise, education and nutritional support; airway clearance where appropriate. Improve function and symptom management in selected diseases."
+   ]
+  ],
+  [
+   [
+    "Intervencionismo y cirugía",
+    "Procedures and surgery"
+   ],
+   [
+    "Drenaje pleural, broncoscopia terapéutica, resección y otras técnicas con indicaciones definidas. La valoración multidisciplinar ayuda a seleccionar candidatos.",
+    "Pleural drainage, therapeutic bronchoscopy, resection and other techniques have defined indications. Multidisciplinary assessment helps select candidates."
+   ]
+  ],
+  [
+   [
+    "Trasplante y cuidados de soporte",
+    "Transplantation and supportive care"
+   ],
+   [
+    "El trasplante se considera en enfermedad avanzada seleccionada. El alivio de síntomas y los cuidados paliativos pueden acompañar a los tratamientos activos.",
+    "Transplantation is considered for selected advanced disease. Symptom relief and palliative care can accompany active treatment."
+   ]
+  ]
+ ],
+ "drugs": [
+  [
+   [
+    "Agonistas beta-2",
+    "Beta-2 agonists"
+   ],
+   "salbutamol · formoterol",
+   [
+    "Broncodilatación; uso y combinación dependen de diagnóstico y pauta.",
+    "Bronchodilation; use and combinations depend on diagnosis and regimen."
+   ]
+  ],
+  [
+   [
+    "Antimuscarínicos",
+    "Antimuscarinics"
+   ],
+   "ipratropio / ipratropium · tiotropio / tiotropium",
+   [
+    "Broncodilatadores con indicaciones según enfermedad y duración de acción.",
+    "Bronchodilators with indications based on disease and duration of action."
+   ]
+  ],
+  [
+   [
+    "Corticoides inhalados",
+    "Inhaled corticosteroids"
+   ],
+   "budesonida / budesonide · beclometasona / beclometasone",
+   [
+    "Antiinflamatorios centrales en asma; en EPOC requieren selección específica.",
+    "Central anti-inflammatory agents in asthma; COPD requires specific selection."
+   ]
+  ],
+  [
+   [
+    "Antileucotrienos",
+    "Leukotriene modifiers"
+   ],
+   "montelukast",
+   [
+    "Opción en situaciones seleccionadas; revisar advertencias, incluidas las neuropsiquiátricas.",
+    "An option in selected settings; review warnings, including neuropsychiatric effects."
+   ]
+  ],
+  [
+   [
+    "Biológicos",
+    "Biologics"
+   ],
+   "omalizumab · mepolizumab · dupilumab",
+   [
+    "Dianas diferentes para indicaciones concretas; no son intercambiables.",
+    "Different targets and defined indications; not interchangeable."
+   ]
+  ],
+  [
+   [
+    "Antifibróticos",
+    "Antifibrotics"
+   ],
+   "pirfenidona / pirfenidone · nintedanib",
+   [
+    "Enfermedad fibrosante seleccionada, con vigilancia de tolerancia y seguridad.",
+    "Selected fibrosing disease, with tolerability and safety monitoring."
+   ]
+  ],
+  [
+   [
+    "Moduladores CFTR",
+    "CFTR modulators"
+   ],
+   "ivacaftor · elexacaftor/tezacaftor/ivacaftor",
+   [
+    "Fibrosis quística: elegibilidad según variantes, edad y autorización vigente.",
+    "Cystic fibrosis: eligibility by variants, age and current authorization."
+   ]
+  ],
+  [
+   [
+    "Anticoagulantes",
+    "Anticoagulants"
+   ],
+   "apixabán / apixaban · heparinas / heparins",
+   [
+    "Tromboembolia en indicaciones concretas; valorar sangrado y contraindicaciones.",
+    "Thromboembolism in defined indications; assess bleeding and contraindications."
+   ]
+  ]
+ ],
+ "history": [
+  [
+   "1816",
+   "René Laennec",
+   [
+    "El estetoscopio cambió la forma de escuchar y describir el tórax; su tratado apareció en 1819.",
+    "The stethoscope changed how clinicians listened to and described the chest; his treatise appeared in 1819."
+   ],
+   "https://wellcomecollection.org/works/ceprrg8g"
+  ],
+  [
+   "1846",
+   "John Hutchinson",
+   [
+    "Relacionó la capacidad vital y la medición espirométrica con la evaluación respiratoria.",
+    "Linked vital capacity and spirometric measurement to respiratory assessment."
+   ],
+   "https://pubmed.ncbi.nlm.nih.gov/?term=Hutchinson+1846+spirometer"
+  ],
+  [
+   "1882",
+   "Robert Koch",
+   [
+    "Identificó el bacilo de la tuberculosis; recibió el Nobel de Medicina en 1905 por sus investigaciones sobre esta enfermedad.",
+    "Identified the tuberculosis bacillus; received the 1905 Nobel Prize in Medicine for work on the disease."
+   ],
+   "https://www.nobelprize.org/prizes/medicine/1905/koch/facts/"
+  ],
+  [
+   "1921",
+   "Albert Calmette · Camille Guérin",
+   [
+    "La primera administración humana de BCG abrió una etapa en la prevención de la tuberculosis.",
+    "The first human administration of BCG opened a chapter in tuberculosis prevention."
+   ],
+   "https://www.pasteur.fr/en/institut-pasteur/history"
+  ],
+  [
+   "1950",
+   "Richard Doll · Austin Bradford Hill",
+   [
+    "Su investigación epidemiológica contribuyó a establecer la relación entre tabaco y cáncer de pulmón.",
+    "Their epidemiological research helped establish the link between smoking and lung cancer."
+   ],
+   "https://doi.org/10.1136/bmj.2.4682.739"
+  ],
+  [
+   "1959",
+   "Mary Ellen Avery · Jere Mead",
+   [
+    "Sus trabajos relacionaron la enfermedad de membrana hialina neonatal con alteraciones del surfactante.",
+    "Their work linked neonatal hyaline membrane disease with surfactant abnormalities."
+   ],
+   "https://pubmed.ncbi.nlm.nih.gov/?term=Avery+Mead+1959+surface+properties+hyaline+membrane"
+  ]
+ ],
+ "blog": [
+  {
+   "id": "spirometry",
+   "tag": [
+    "Entender las pruebas",
+    "Understanding tests"
+   ],
+   "title": [
+    "Qué puede decirte una espirometría",
+    "What spirometry can tell you"
+   ],
+   "desc": [
+    "FEV₁, FVC y calidad: leer el resultado sin sacar conclusiones precipitadas.",
+    "FEV₁, FVC and quality: reading results without jumping to conclusions."
+   ],
+   "body": [
+    [
+     "La espirometría mide cuánto aire puedes expulsar y con qué rapidez tras una inspiración completa. El FEV₁ es el volumen espirado en el primer segundo; la FVC es el volumen total de una espiración forzada. Su relación ayuda a identificar obstrucción, pero se interpreta junto a valores de referencia, calidad y contexto clínico.",
+     "Antes de comparar números hay que comprobar que las maniobras fueron aceptables y reproducibles. Un esfuerzo incompleto o una espiración insuficiente pueden cambiar el resultado. La prueba después de un broncodilatador responde a una pregunta adicional; no sustituye la historia de síntomas y exposiciones.",
+     "Una FVC reducida no confirma por sí sola restricción: puede requerir medir volúmenes pulmonares. Del mismo modo, una espirometría normal no excluye todas las enfermedades respiratorias ni todos los casos de asma.",
+     "Para comentar el informe, pregunta si la prueba fue de buena calidad, qué patrón describe, cómo se relaciona con tus síntomas y si hace falta alguna prueba complementaria. No ajustes inhaladores solo por un número aislado."
+    ],
+    [
+     "Spirometry measures how much air you can expel and how quickly after a full breath in. FEV₁ is the volume exhaled in the first second; FVC is total forced expired volume. Their ratio helps identify obstruction but is interpreted alongside reference values, quality and clinical context.",
+     "Before comparing numbers, check whether maneuvers were acceptable and reproducible. Incomplete effort or an insufficient expiration can change results. Post-bronchodilator testing answers an additional question; it does not replace symptom and exposure history.",
+     "Low FVC does not establish restriction by itself: lung volume testing may be needed. Likewise, normal spirometry does not exclude every respiratory disease or every case of asthma.",
+     "Ask whether the test was good quality, what pattern it describes, how it relates to symptoms and whether further tests are needed. Do not adjust inhalers on a single number alone."
+    ]
+   ],
+   "refs": [
+    "https://www.nhlbi.nih.gov/health/lung-tests"
+   ]
+  },
+  {
+   "id": "inhalers",
+   "tag": [
+    "Vivir con una enfermedad",
+    "Living with a condition"
+   ],
+   "title": [
+    "El inhalador correcto también necesita una buena técnica",
+    "The right inhaler still needs good technique"
+   ],
+   "desc": [
+    "Dispositivo, coordinación y revisión: tres piezas del tratamiento.",
+    "Device, coordination and review: three parts of treatment."
+   ],
+   "body": [
+    [
+     "Un medicamento inhalado debe alcanzar las vías respiratorias. Para ello no basta con reconocer el nombre del fármaco: cada dispositivo tiene instrucciones propias y exige habilidades diferentes. Los aerosoles presurizados y los inhaladores de polvo seco no se utilizan exactamente igual.",
+     "La elección considera coordinación, fuerza inspiratoria, destreza manual, preferencias y capacidad para seguir la secuencia. Una cámara espaciadora puede ayudar con ciertos aerosoles, pero no se añade a todos los dispositivos. La preparación, la inspiración y los pasos posteriores deben seguir el prospecto y la enseñanza profesional.",
+     "Una revisión útil consiste en demostrar cómo lo utilizas, en lugar de limitarte a decir que conoces la técnica. Los errores pueden aparecer con el tiempo o al cambiar de modelo. Antes de intensificar un tratamiento suele ser importante revisar uso y adherencia.",
+     "No todos los inhaladores son de rescate ni todos sirven para cualquier enfermedad. Conserva un plan escrito y comprueba dosis, contador y limpieza. Consulta la ficha técnica y las instrucciones del producto concreto; este artículo no sustituye esa demostración."
+    ],
+    [
+     "An inhaled medicine must reach the airways. Knowing its name is not enough: devices have specific instructions and require different skills. Pressurized aerosols and dry powder inhalers are not used in exactly the same way.",
+     "Selection considers coordination, inspiratory ability, manual dexterity, preferences and the ability to follow the sequence. A spacer may help with certain aerosols but is not added to every device. Preparation, inhalation and aftercare should follow the leaflet and professional teaching.",
+     "A useful review means demonstrating how you use the device rather than just saying you know the technique. Errors can develop over time or after a device change. Reviewing technique and adherence is often important before increasing treatment.",
+     "Not every inhaler is a reliever and no device suits every disease. Keep a written plan and check doses, counter and cleaning. Consult product information and instructions for the specific device; this article does not replace a demonstration."
+    ]
+   ],
+   "refs": [
+    "https://ginasthma.org/",
+    "https://cima.aemps.es/cima/publico/home.html"
+   ]
+  },
+  {
+   "id": "breathlessness",
+   "tag": [
+    "Síntomas con contexto",
+    "Symptoms in context"
+   ],
+   "title": [
+    "Falta de aire: un síntoma, muchas causas",
+    "Breathlessness: one symptom, many causes"
+   ],
+   "desc": [
+    "Por qué la historia y la exploración importan tanto como una prueba.",
+    "Why history and examination matter as much as a test."
+   ],
+   "body": [
+    [
+     "La disnea es una experiencia de dificultad o incomodidad respiratoria. Puede relacionarse con pulmón, corazón, anemia, condición física y otras causas. La ansiedad puede acompañarla, pero no debe asumirse como explicación sin una valoración adecuada.",
+     "El inicio, la velocidad de progresión, la relación con esfuerzo o postura y los síntomas acompañantes orientan el estudio. No es lo mismo una limitación progresiva de meses que una falta de aire súbita. Tos, fiebre, dolor, palpitaciones o edema aportan contexto.",
+     "La saturación es solo una pieza: un pulsioxímetro no mide directamente ventilación ni CO₂, y un valor aparentemente normal no excluye todas las causas importantes. La exploración y las pruebas se seleccionan según la sospecha.",
+     "Busca atención urgente ante dificultad respiratoria intensa o súbita, dolor torácico, confusión, desmayo o coloración azulada. En España y la Unión Europea, llama al 112 ante una emergencia. Si el síntoma es persistente, solicita valoración para estudiar la causa, sin automedicarte con oxígeno o inhaladores."
+    ],
+    [
+     "Breathlessness is an experience of breathing discomfort. Causes may involve lungs, heart, anemia, fitness and other conditions. Anxiety can accompany it but should not be assumed to explain it without assessment.",
+     "Onset, progression, exertional or positional relationships and associated symptoms guide evaluation. Months of progressive limitation differ from sudden breathlessness. Cough, fever, pain, palpitations or swelling add context.",
+     "Saturation is only one piece: a pulse oximeter does not directly measure ventilation or CO₂, and an apparently normal value does not exclude all important causes. Examination and tests are selected according to suspicion.",
+     "Seek urgent care for severe or sudden breathing difficulty, chest pain, confusion, fainting or blue discoloration. In Spain and the EU call 112 for an emergency, or use your local number elsewhere. Persistent symptoms need assessment of their cause; do not self-prescribe oxygen or inhalers."
+    ]
+   ],
+   "refs": [
+    "https://www.nhlbi.nih.gov/health/respiratory-failure",
+    "https://www.nhlbi.nih.gov/health/lung-tests"
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "NHLBI · Health Topics",
+   "https://www.nhlbi.nih.gov/health",
+   [
+    "Información sobre enfermedades, pruebas y tratamientos.",
+    "Disease, testing and treatment information."
+   ]
+  ],
+  [
+   "European Lung Foundation",
+   "https://europeanlung.org/en/information-hub/lung-conditions/",
+   [
+    "Recursos para pacientes y explicaciones de guías respiratorias.",
+    "Patient resources and explanations of respiratory guidelines."
+   ]
+  ],
+  [
+   "ERS · Clinical Practice Guidelines",
+   "https://www.ersnet.org/guidelines/",
+   [
+    "Guías de la European Respiratory Society; consultar versión y alcance.",
+    "European Respiratory Society guidelines; check version and scope."
+   ]
+  ],
+  [
+   "ATS · Guidelines",
+   "https://www.thoracic.org/statements/",
+   [
+    "Documentos y recomendaciones de la American Thoracic Society.",
+    "American Thoracic Society documents and recommendations."
+   ]
+  ],
+  [
+   "SEPAR",
+   "https://www.separ.es/",
+   [
+    "Sociedad Española de Neumología y Cirugía Torácica.",
+    "Spanish Society of Pulmonology and Thoracic Surgery."
+   ]
+  ],
+  [
+   "GINA",
+   "https://ginasthma.org/",
+   [
+    "Estrategia de diagnóstico y manejo del asma; consultar edición vigente.",
+    "Asthma diagnosis and management strategy; consult the current edition."
+   ]
+  ],
+  [
+   "GOLD",
+   "https://goldcopd.org/",
+   [
+    "Estrategia para EPOC; revisar informes y actualizaciones.",
+    "COPD strategy; review reports and updates."
+   ]
+  ],
+  [
+   "WHO · Tuberculosis",
+   "https://www.who.int/health-topics/tuberculosis",
+   [
+    "Prevención, diagnóstico, tratamiento y salud pública.",
+    "Prevention, diagnosis, treatment and public health."
+   ]
+  ],
+  [
+   "CDC · NIOSH",
+   "https://www.cdc.gov/niosh/respiratory/",
+   [
+    "Exposiciones profesionales y salud respiratoria.",
+    "Occupational exposures and respiratory health."
+   ]
+  ],
+  [
+   "NCI · Lung Cancer",
+   "https://www.cancer.gov/types/lung",
+   [
+    "Cáncer pulmonar: clasificación y opciones de tratamiento.",
+    "Lung cancer classification and treatment options."
+   ]
+  ],
+  [
+   "AEMPS · CIMA",
+   "https://cima.aemps.es/cima/publico/home.html",
+   [
+    "Fichas técnicas y prospectos de medicamentos en España.",
+    "Medicine product information and leaflets in Spain."
+   ]
+  ],
+  [
+   "EMA · Medicines",
+   "https://www.ema.europa.eu/en/medicines",
+   [
+    "Autorizaciones, indicaciones y seguridad en la UE.",
+    "EU authorizations, indications and safety."
+   ]
+  ],
+  [
+   "Cochrane Library",
+   "https://www.cochranelibrary.com/",
+   [
+    "Revisiones sistemáticas: comprobar fecha y certeza de evidencia.",
+    "Systematic reviews: check date and evidence certainty."
+   ]
+  ],
+  [
+   "PubMed",
+   "https://pubmed.ncbi.nlm.nih.gov/",
+   [
+    "Literatura biomédica y estudios originales.",
+    "Biomedical literature and original studies."
+   ]
+  ],
+  [
+   "ClinicalTrials.gov",
+   "https://clinicaltrials.gov/",
+   [
+    "Ensayos: diseño, selección, estado y resultados cuando están disponibles.",
+    "Trials: design, eligibility, status and results where available."
+   ]
+  ],
+  [
+   "Orphanet",
+   "https://www.orpha.net/",
+   [
+    "Enfermedades raras y recursos de referencia.",
+    "Rare diseases and reference resources."
+   ]
+  ],
+  [
+   "Wellcome Collection",
+   "https://wellcomecollection.org/",
+   [
+    "Colecciones históricas y fuentes de imagen.",
+    "Historical collections and image sources."
+   ]
+  ],
+  [
+   "Nobel Prize · Robert Koch",
+   "https://www.nobelprize.org/prizes/medicine/1905/koch/facts/",
+   [
+    "Fuente histórica sobre tuberculosis y el Nobel de 1905.",
+    "Historical source on tuberculosis and the 1905 Nobel Prize."
+   ]
+  ]
+ ],
+ "quiz": [
+  [
+   [
+    "¿Qué mide principalmente una espirometría?",
+    "What does spirometry primarily measure?"
+   ],
+   [
+    [
+     "Flujos y volúmenes respiratorios",
+     "Respiratory flows and volumes"
+    ],
+    [
+     "La cantidad de bacterias",
+     "The number of bacteria"
+    ],
+    [
+     "La presión pulmonar directamente",
+     "Pulmonary pressure directly"
+    ]
+   ],
+   0,
+   [
+    "El resultado requiere maniobras de calidad y contexto clínico.",
+    "Results need quality maneuvers and clinical context."
+   ]
+  ],
+  [
+   [
+    "¿Una saturación normal excluye todas las causas de disnea?",
+    "Does normal saturation exclude all causes of breathlessness?"
+   ],
+   [
+    [
+     "Sí, siempre",
+     "Yes, always"
+    ],
+    [
+     "No",
+     "No"
+    ],
+    [
+     "Solo por la noche",
+     "Only at night"
+    ]
+   ],
+   1,
+   [
+    "No mide CO₂ ni descarta todas las enfermedades pulmonares o cardíacas.",
+    "It does not measure CO₂ or exclude all lung or heart disease."
+   ]
+  ],
+  [
+   [
+    "¿Qué opción es correcta sobre asma y EPOC?",
+    "Which statement about asthma and COPD is correct?"
+   ],
+   [
+    [
+     "Son siempre la misma enfermedad",
+     "They are always the same disease"
+    ],
+    [
+     "Se diagnostican solo por tos",
+     "Cough alone establishes the diagnosis"
+    ],
+    [
+     "Necesitan evaluación y estrategias propias",
+     "They need specific assessment and strategies"
+    ]
+   ],
+   2,
+   [
+    "Pueden compartir síntomas, pero no son intercambiables.",
+    "They may share symptoms but are not interchangeable."
+   ]
+  ],
+  [
+   [
+    "¿Qué significa un nódulo pulmonar?",
+    "What does a lung nodule mean?"
+   ],
+   [
+    [
+     "Un hallazgo que debe valorarse según riesgo y características",
+     "A finding assessed by risk and characteristics"
+    ],
+    [
+     "Siempre cáncer",
+     "Always cancer"
+    ],
+    [
+     "Siempre infección",
+     "Always infection"
+    ]
+   ],
+   0,
+   [
+    "Tamaño, apariencia, antecedentes y evolución orientan el estudio.",
+    "Size, appearance, history and change guide evaluation."
+   ]
+  ],
+  [
+   [
+    "¿Todos los dispositivos inhaladores se usan igual?",
+    "Are all inhaler devices used the same way?"
+   ],
+   [
+    [
+     "Sí",
+     "Yes"
+    ],
+    [
+     "No, cada dispositivo tiene instrucciones",
+     "No, each device has instructions"
+    ],
+    [
+     "Solo cambia el color",
+     "Only the color changes"
+    ]
+   ],
+   1,
+   [
+    "La técnica debe comprobarse con el dispositivo concreto.",
+    "Technique should be checked with the specific device."
+   ]
+  ],
+  [
+   [
+    "¿Qué hace la CPAP en apnea obstructiva?",
+    "What does CPAP do in obstructive sleep apnea?"
+   ],
+   [
+    [
+     "Es siempre oxígeno",
+     "It is always oxygen"
+    ],
+    [
+     "Elimina cualquier causa de cansancio",
+     "It eliminates every cause of fatigue"
+    ],
+    [
+     "Mantiene presión para ayudar a evitar el colapso de la vía aérea",
+     "Applies pressure to help prevent airway collapse"
+    ]
+   ],
+   2,
+   [
+    "CPAP, oxígeno y ventilación no son tratamientos equivalentes.",
+    "CPAP, oxygen and ventilation are not equivalent treatments."
+   ]
+  ],
+  [
+   [
+    "¿Toda fibrosis pulmonar es idiopática?",
+    "Is all pulmonary fibrosis idiopathic?"
+   ],
+   [
+    [
+     "No: hay causas y entidades diferentes",
+     "No: causes and entities differ"
+    ],
+    [
+     "Sí",
+     "Yes"
+    ],
+    [
+     "Solo si aparece en TC",
+     "Only if seen on CT"
+    ]
+   ],
+   0,
+   [
+    "Se investigan exposiciones, autoinmunidad y otras causas según contexto.",
+    "Exposures, autoimmunity and other causes are assessed in context."
+   ]
+  ],
+  [
+   [
+    "¿La bronquitis aguda requiere siempre antibiótico?",
+    "Does acute bronchitis always need antibiotics?"
+   ],
+   [
+    [
+     "Sí",
+     "Yes"
+    ],
+    [
+     "No; con frecuencia es vírica",
+     "No; it is often viral"
+    ],
+    [
+     "Solo si la tos es molesta",
+     "Only if the cough is bothersome"
+    ]
+   ],
+   1,
+   [
+    "La indicación depende del diagnóstico, gravedad y situación clínica.",
+    "Indication depends on diagnosis, severity and clinical context."
+   ]
+  ],
+  [
+   [
+    "¿Qué describe una bronquiectasia?",
+    "What does bronchiectasis describe?"
+   ],
+   [
+    [
+     "Un tumor",
+     "A tumor"
+    ],
+    [
+     "Un vaso dilatado",
+     "An enlarged blood vessel"
+    ],
+    [
+     "Dilatación bronquial permanente",
+     "Permanent bronchial dilation"
+    ]
+   ],
+   2,
+   [
+    "La TC y el estudio de causas ayudan a orientar manejo.",
+    "CT and cause assessment help guide management."
+   ]
+  ],
+  [
+   [
+    "¿Quién introdujo el estetoscopio en 1816?",
+    "Who introduced the stethoscope in 1816?"
+   ],
+   [
+    [
+     "René Laennec",
+     "René Laennec"
+    ],
+    [
+     "Robert Koch",
+     "Robert Koch"
+    ],
+    [
+     "Mary Ellen Avery",
+     "Mary Ellen Avery"
+    ]
+   ],
+   0,
+   [
+    "Fue una herramienta decisiva para la auscultación mediata.",
+    "It became a decisive tool for mediate auscultation."
+   ]
+  ]
+ ]
+}

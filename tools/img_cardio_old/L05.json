@@ -1,0 +1,9 @@
+{
+  "amiloidosis": {"files": ["Amyloidosis with severe cardiac involvement E00107 (CardioNetworks ECHOpedia).jpg", "Cardiac amyloidosis high mag.jpg", "Kardiale Amyloidose in der Szintigrafie 72M - NM - 001.jpg"], "wiki": "Cardiac amyloidosis", "q": "cardiac amyloidosis echocardiogram"},
+  "takotsubo": {"files": ["Takotsubo ventriculography.gif", "Takotsubo left ventriculogram.jpg", "TakoTsubo scheme.png"], "wiki": "Takotsubo cardiomyopathy", "q": "takotsubo cardiomyopathy ventriculogram"},
+  "miocarditis": {"files": ["Histopathology of lymphocytic myocarditis with myocyte necrosis, annotated.jpg", "Histopathology of myocarditis with myocyte necrosis.jpg", "Viral myocarditis (1).JPG"], "wiki": "Myocarditis", "q": "myocarditis histology"},
+  "pericarditis": {"files": ["Pericarditis10.JPG", "Cardiovascular system - Pericarditis -- Smart-Servier.png", "Acute pericarditis -- high mag.jpg"], "wiki": "Pericarditis", "q": "pericarditis ECG ST elevation"},
+  "aneurisma-aorta": {"files": ["Abdominal Aortic Aneurysm Location.png", "Cardiovascular system - Abdominal aortic aneurysm 1 -- Smart-Servier.png", "Contrast-enhanced CT scan demonstrating abdominal aortic aneurysm.jpg"], "wiki": "Abdominal aortic aneurysm", "q": "abdominal aortic aneurysm illustration"},
+  "diseccion": {"files": ["Aortic dissection types.jpg", "Aortic dissection of DeBakey type I.png", "AoDissekt scheme StanfordB.png"], "wiki": "Aortic dissection", "q": "aortic dissection Stanford DeBakey diagram"},
+  "eap": {"files": ["Blausen 0726 PeripheralArteryDisease.png", "Peripheral artery disease.svg", "Occluded artery in peripheral vascular disease, HE 1.JPG"], "wiki": "Peripheral artery disease", "q": "peripheral artery disease illustration"}
+}

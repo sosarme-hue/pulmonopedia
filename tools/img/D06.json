@@ -1,0 +1,8 @@
+{
+  "polisomnografia": {"files": [], "wiki": "Polysomnography", "q": "polysomnography sleep study patient sensors"},
+  "esputo": {"files": ["Pseudomonas aeruginosa on blood agar.jpg", "Agar plate with colonies.jpg", "Mycobacterium tuberculosis Ziehl-Neelsen stain 02.jpg"], "wiki": "Sputum culture", "q": "sputum culture agar plate"},
+  "mantoux": {"files": ["Mantoux tuberculin skin test.jpg", "Mantoux test.jpg"], "wiki": "Mantoux test", "q": "Mantoux tuberculin skin test forearm"},
+  "prick": {"files": ["Allergy skin testing.JPG"], "wiki": "Skin allergy test", "q": "skin prick test allergy forearm"},
+  "genetica": {"files": ["DNA double helix horizontal.png", "DNA Overview.png", "DNA animation.gif"], "wiki": "Genetic testing", "q": "DNA double helix illustration"},
+  "analitica": {"files": ["Blood donation (test tubes).JPG", "Complete blood count and differential.jpg"], "wiki": "Blood test", "q": "blood test tubes laboratory"}
+}

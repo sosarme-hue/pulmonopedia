@@ -1,0 +1,9 @@
+{
+  "espasmo": {"files": ["Coronary Angiography.jpg", "Angiography coronary stenosis 01.jpg", "Coronary catheterization 2.png"], "wiki": "Coronary vasospasm", "q": "coronary angiography"},
+  "parada": {"files": ["Street-defibrillator.jpg", "Street-defibrillator (cropped).jpg", "CPR-groups.png"], "wiki": "Cardiac arrest", "q": "automated external defibrillator public"},
+  "insuficiencia-cardiaca": {"files": ["Depiction of a person suffering from heart failure.png", "XBio illustration – Congestive Heart Failure.png", "Right side heart failure.jpg"], "wiki": "Heart failure", "q": "heart failure illustration"},
+  "edema-pulmon": {"files": ["PulmEdema.PNG", "16-01-Lungenoedem.png"], "wiki": "Pulmonary edema", "q": "pulmonary edema chest x-ray"},
+  "fibrilacion": {"files": ["ECG Atrial Fibrillation 98 bpm.jpg", "Atrial fibrillation 01.jpg", "Atrial Fibrillation.svg"], "wiki": "Atrial fibrillation", "q": "atrial fibrillation ECG"},
+  "flutter": {"files": ["Atrial Flutter Unlabeled.jpg", "ECG Atrial Flutter 294 bpm.jpg", "Atrial flutter34.svg"], "wiki": "Atrial flutter", "q": "atrial flutter ECG sawtooth"},
+  "wpw": {"files": ["Wolff-Parkinson-White syndrome 12 lead EKG.png", "DeltaWave09.JPG", "WPW EKG leadV2.png"], "wiki": "Wolff–Parkinson–White syndrome", "q": "Wolff-Parkinson-White ECG delta wave"}
+}

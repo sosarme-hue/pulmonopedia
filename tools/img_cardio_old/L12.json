@@ -1,0 +1,18 @@
+{
+  "corazon": {"files": ["Diagram of the human heart (cropped).svg", "Heart anterior exterior view.jpg", "Blausen 0451 Heart Anterior.png"], "wiki": "Heart", "q": "human heart anatomy illustration"},
+  "cavidades": {"files": ["Heart diagram-en.svg", "Diagram of the human heart (cropped).svg", "2101 Blood Flow Through the Heart.jpg"], "wiki": "Heart valve", "q": "heart chambers valves diagram"},
+  "coronarias": {"files": ["Blausen 0256 CoronaryArteries 02.png", "Coronary arteries.svg"], "wiki": "Coronary arteries", "q": "coronary arteries illustration"},
+  "miocardio": {"files": ["Cardiac muscle histology 400x.jpg", "Glanzstreifen.jpg", "Muscle Tissue Intercalated Discs in Cardiac Muscle (27061943807).jpg"], "wiki": "Cardiac muscle", "q": "cardiac muscle histology"},
+  "pericardio": {"files": ["Blausen 0724 PericardialSac.png", "Blausen 0470 HeartWall.png", "Gray489.png"], "wiki": "Pericardium", "q": "pericardium illustration"},
+  "conduccion": {"files": ["Electrical conduction system of the heart.svg", "Conductionsystemoftheheart.png"], "wiki": "Electrical conduction system of the heart", "q": "cardiac conduction system diagram"},
+  "ciclo": {"files": ["Wiggers Diagram 2.svg", "Wiggers Diagram.svg"], "wiki": "Cardiac cycle", "q": "Wiggers diagram cardiac cycle"},
+  "fonendo": {"files": ["Stethoscope-2.png", "Stethoscope-2.jpg", "2023 Stetoskop.jpg"], "wiki": "Heart sounds", "q": "stethoscope auscultation heart"},
+  "gasto": {"files": ["2101 Blood Flow Through the Heart.jpg", "Blausen 0451 Heart Anterior.png"], "wiki": "Cardiac output", "q": "blood flow through the heart diagram"},
+  "circulacion": {"files": ["Circulatory System en.svg", "Grafik blutkreislauf.jpg"], "wiki": "Circulatory system", "q": "systemic pulmonary circulation diagram"},
+  "vasos": {"files": ["2102 Comparison of Artery and Vein.jpg", "Illu capillary.jpg", "Blausen 0055 ArteryWallStructure.png"], "wiki": "Blood vessel", "q": "artery vein capillary structure"},
+  "regulacion": {"files": ["2116 Baroreceptor Reflex Flow Art.jpg", "Renin-angiotensin system in man shadow.svg"], "wiki": "Blood pressure", "q": "baroreceptor reflex blood pressure regulation"},
+  "endotelio": {"files": ["Cardiology and phlebology - Endothelium 1 -- Smart-Servier.png", "Blausen 0055 ArteryWallStructure.png"], "wiki": "Endothelium", "q": "endothelium blood vessel illustration"},
+  "feto": {"files": ["2916 Fetal Circulatory System-02.jpg", "Fetal circulation.png"], "wiki": "Fetal circulation", "q": "fetal circulation diagram"},
+  "deportista": {"files": ["Marathon runners on Parliament Street - geograph.org.uk - 7312496.jpg", "Runners in the Bath Half Marathon 2013 in Charles Street - geograph.org.uk - 3733551.jpg"], "wiki": "Athletic heart syndrome", "q": "marathon runners"},
+  "envejecimiento": {"files": ["Elderly woman walking towards the camera on a snowy walkway, Promenadeplatz, Munich, Germany julesvernex2.jpg", "Elderly woman wearing a black coat walking through Praça de Londres, Lisbon, Portugal julesvernex2.jpg"], "wiki": "Ageing", "q": "elderly person walking outdoors"}
+}

@@ -1,0 +1,8 @@
+{
+  "mesotelioma": {"files": ["Diagram showing mesothelioma of the pleura CRUK 271.svg", "Mesothelioma, CT.jpg"], "wiki": "Mesothelioma", "q": "pleural mesothelioma CT scan"},
+  "mediastino": {"files": ["Encapsulated thymoma.jpg", "Thymoma CT.jpg"], "wiki": "Thymoma", "q": "mediastinal mass chest x-ray thymoma"},
+  "tep": {"files": ["Pulmonary embolism CTPA.JPEG", "Pulmonary-embolism.png", "SaddlePE.PNG"], "wiki": "Pulmonary embolism", "q": "pulmonary embolism CT pulmonary angiography"},
+  "hipertension-pulmonar": {"files": ["Pulmonary Hypertension.png"], "wiki": "Pulmonary hypertension", "q": "pulmonary hypertension right ventricle illustration"},
+  "hptec": {"files": ["Pulmonary Hypertension.png", "Pulmonary embolism CTPA.JPEG"], "wiki": "Chronic thromboembolic pulmonary hypertension", "q": "pulmonary angiography chronic thromboembolic"},
+  "derrame": {"files": ["Pleural effusion.jpg", "Diagram showing a build up of fluid in the lining of the lungs (pleural effusion) CRUK 054.svg"], "wiki": "Pleural effusion", "q": "pleural effusion chest x-ray"}
+}

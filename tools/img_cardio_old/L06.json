@@ -1,0 +1,8 @@
+{
+  "carotida": {"files": ["Carotid artery stenosis by hariadhi.svg", "Carotid Plaque.jpg", "70PerBlockedRtCarotidA.png"], "wiki": "Carotid artery stenosis", "q": "carotid artery stenosis plaque illustration"},
+  "tvp": {"files": ["Blausen 0290 DeepVeinThrombosis.png", "Deep vein thrombosis of the right leg.jpg"], "wiki": "Deep vein thrombosis", "q": "deep vein thrombosis leg illustration"},
+  "tep": {"files": ["Pulmonary embolism CTPA.JPEG", "CTA Chest With Massive Pulmonary Embolism and Complete Occlusion.jpg"], "wiki": "Pulmonary embolism", "q": "pulmonary embolism CT angiography"},
+  "hipertension-pulmonar": {"files": ["Pulmonary Hypertension.png", "Heart - cor pulmonale- right ventricular hypertrophy (4351912426).jpg"], "wiki": "Pulmonary hypertension", "q": "pulmonary hypertension heart illustration"},
+  "varices": {"files": ["Varicose veins.jpg", "Varicose veins affecting the lower leg Wellcome L0061800.jpg"], "wiki": "Varicose veins", "q": "varicose veins legs"},
+  "congenitas": {"files": ["Ventricular septal defect.svg", "Tetralogy of Fallot.svg"], "wiki": "Congenital heart defect", "q": "congenital heart defect illustration"}
+}

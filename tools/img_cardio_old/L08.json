@@ -1,0 +1,19 @@
+{
+  "estetoscopio": {"files": ["Physician auscultating.JPG", "Physical Exam - Stethoscope.jpg", "Stethoscope-2.jpg"], "wiki": "Physical examination", "q": "doctor auscultation stethoscope chest"},
+  "ecg": {"files": ["12 lead ECG.jpg", "Normal 12 lead EKG.jpg"], "wiki": "Electrocardiography", "q": "12 lead electrocardiogram"},
+  "holter": {"files": ["3-Lead Holter monitor placement.jpg", "HolterAFT1000.jpg", "Holter monitor NIH.jpg"], "wiki": "Holter monitor", "q": "Holter monitor patient"},
+  "holter-implantable": {"files": ["Eventrecorder Medtronic Reveal LINQ MR-tauglich 86W - CR pa und seitlich - 001.jpg", "Event Recorder relativ weit kranial 81W - CR - 001.jpg"], "wiki": "Implantable loop recorder", "q": "implantable loop recorder insertable cardiac monitor"},
+  "mesa-basculante": {"files": ["Tilt table test showing POTS.webp", "Tilt table Gerst.jpg"], "wiki": "Tilt table test", "q": "tilt table test"},
+  "eco": {"files": ["Echocardiogram 4chambers.jpg", "2D Echocardiogram showing Mitral Regurgitation in PLAX view - Navi Mumbai.jpg"], "wiki": "Echocardiography", "q": "echocardiogram four chamber view"},
+  "ete": {"files": ["Transesophageal Echocardiogram.png", "Transesophageal echo.jpg", "TEE-Sonde.png"], "wiki": "Transesophageal echocardiogram", "q": "transesophageal echocardiography probe"},
+  "ergometria": {"files": ["Stress test DC.JPG", "Stress test NIH.jpg"], "wiki": "Cardiac stress test", "q": "treadmill exercise stress test ECG"},
+  "spect": {"files": ["Nuclear medicine myocardial perfusion scan of normal heart muscle.jpg", "Perfusion miocardica normal.JPG", "Isquemia lateral.jpg"], "wiki": "Myocardial perfusion imaging", "q": "myocardial perfusion SPECT"},
+  "tc-coronaria": {"files": ["Coronary CT Angiography Scan.jpg", "CT Coronary Artery Imaging.jpg", "CCTA Agatston-Score.png"], "wiki": "Coronary CT calcium scan", "q": "coronary CT angiography"},
+  "rm-cardiaca": {"files": ["4CH IR infarct.jpg", "Cardiac mri slice bionerd.jpg", "Cardiac Mri.jpg"], "wiki": "Cardiac magnetic resonance imaging", "q": "cardiac MRI four chamber"},
+  "coronariografia": {"files": ["Coronary Angiography.jpg", "Angiography coronary stenosis 01.jpg", "HmhCathLab.JPG"], "wiki": "Coronary catheterization", "q": "coronary angiography"},
+  "analisis": {"files": ["Blood collection renal function test tube.jpg", "Blood donation (test tubes).JPG"], "wiki": "Troponin", "q": "blood test tubes laboratory"},
+  "lipidos": {"files": ["Lipemic sérum ex1.jpg", "Blood collection renal function test tube.jpg"], "wiki": "Lipid profile", "q": "cholesterol blood test lipid panel"},
+  "tensiometro": {"files": ["Sphygmomanometer, automatic blood pressure monitor. Oscillometric measurements, millimeter of mercury (mmHg) unit.jpg", "Blood pressure monitoring.jpg", "2020 Sfigmomanometr elektroniczny.jpg"], "wiki": "Ambulatory blood pressure", "q": "automatic upper arm blood pressure monitor"},
+  "doppler": {"files": ["US CAROTID DOPPLER 0001.jpg", "Left common carotid artery without and with doppler box.jpg", "Pad abi.jpg"], "wiki": "Ankle–brachial pressure index", "q": "carotid doppler ultrasound"},
+  "score": {"files": ["SCORE Risk Charts Europe map.png", "SCORE2007.png"], "wiki": "Framingham Risk Score", "q": "cardiovascular risk chart SCORE"}
+}

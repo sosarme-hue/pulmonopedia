@@ -1,0 +1,7 @@
+{
+  "epoc": {"files": ["Copd versus healthy lung.jpg", "Copd 2010Side.JPG"], "wiki": "Chronic obstructive pulmonary disease", "q": "COPD lungs illustration"},
+  "exacerbacion": {"files": ["X-ray of COPD exacerbation - anteroposterior view.jpg", "X-ray of COPD exacerbation - lateral view.jpg"], "wiki": "Acute exacerbation of chronic obstructive pulmonary disease", "q": "COPD exacerbation chest X-ray"},
+  "enfisema": {"files": ["Blausen 0343 Emphysema.png", "Centrilobular emphysema 865 lores.jpg", "Emphysema CT.JPG"], "wiki": "Emphysema", "q": "emphysema alveoli illustration"},
+  "bronquiectasias": {"files": ["Massive Bronchiektasen - CT LF axial 001.jpg", "Bronchiektasen links basal 51M - CT coronar - 001.jpg", "Bronquiectasia.jpeg"], "wiki": "Bronchiectasis", "q": "bronchiectasis CT scan"},
+  "fibrosis-quistica": {"files": ["Blausen 0286 CysticFibrosis.png", "Sweat Test Infant.png"], "wiki": "Cystic fibrosis", "q": "cystic fibrosis illustration"}
+}
