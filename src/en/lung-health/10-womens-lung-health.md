@@ -36,7 +36,7 @@ That is why up to **two in three pregnant women** notice some **physiological br
 
 ### Asthma in pregnancy
 
-The classic rule (Schatz and colleagues, 1980s) says that in pregnancy asthma **improves in a third** of women, **gets worse in a third** and stays the same in the rest. Attacks are more common between weeks 24 and 36 and when inhalers are stopped. Uncontrolled asthma is associated with **pre-eclampsia, preterm birth and low birth weight**. The GINA 2025 report is clear: the benefits of actively treating asthma in pregnancy **far outweigh** any potential risks of the usual medicines.
+The classic rule (Schatz and colleagues, 1980s) says that in pregnancy asthma **improves in a third** of women, **gets worse in a third** and stays the same in the rest. Attacks are more common between weeks 24 and 36 and when inhalers are stopped. Uncontrolled asthma is associated with **pre-eclampsia, preterm birth and low birth weight**. The GINA 2026 report is clear: the benefits of actively treating asthma in pregnancy **far outweigh** any potential risks of the usual medicines.
 
 - [Inhaled corticosteroids](../../farmacos/corticoides-inhalados/) (budesonide has the most data), bronchodilators such as salbutamol (albuterol in the US) and, when needed, oral corticosteroids can be used.
 - **Do not stop your treatment** when you find out you are pregnant; review it with your doctor or midwife.
@@ -94,7 +94,7 @@ Most inhalers, common antihistamines and many antibiotics are compatible with br
 
 ## Sources
 
-1. Global Initiative for Asthma. *Global strategy for asthma management and prevention, 2025 update*. GINA; 2025.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 2. Soriano JB, et al. Prevalencia y determinantes de la EPOC en España: EPISCAN II. *Arch Bronconeumol*. 2021;57:61-9.
 3. Schatz M, et al. The course of asthma during pregnancy, post partum, and with successive pregnancies: a prospective analysis. *J Allergy Clin Immunol*. 1988.
 4. Humbert M, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. *Eur Respir J*. 2023;61:2200879.
@@ -102,7 +102,7 @@ Most inhalers, common antihistamines and many antibiotics are compatible with br
 6. Royal College of Obstetricians and Gynaecologists. *Reducing the risk of venous thromboembolism during pregnancy and the puerperium*. Green-top Guideline No. 37a. RCOG; 2015.
 7. MBRRACE-UK. *Saving Lives, Improving Mothers' Care*. Annual surveillance reports, 2023-2024.
 8. Sociedad Española de Oncología Médica. *Las cifras del cáncer en España 2025*. SEOM; 2025.
-9. Global Initiative for Chronic Obstructive Lung Disease. *GOLD 2025 report*. GOLD; 2025.
+9. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 10. MedlinePlus. [Asthma](https://medlineplus.gov/asthma.html).
 
 *Sources reviewed in November 2026.*

@@ -59,7 +59,7 @@ More tips in [travelling with a lung condition](../../cuidar-los-pulmones/viajar
 ## Sources
 
 1. Coker RK, et al. British Thoracic Society Clinical Statement on air travel. *Thorax*. 2022.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2025 report.
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 3. NICE. *Chronic obstructive pulmonary disease in over 16s: diagnosis and management* (NG115). 2018, updated 2019.
 4. Ahmedzai S, et al. Managing passengers with stable respiratory disease planning air travel: British Thoracic Society recommendations. *Thorax*. 2011;66(Suppl 1):i1-i30.
 5. International Air Transport Association (IATA). *Medical Manual*. Current edition.

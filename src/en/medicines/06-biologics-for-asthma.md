@@ -37,7 +37,7 @@ Brand examples, purely as examples: Xolair® (omalizumab), Nucala® (mepolizumab
 
 ## Who they are for
 
-Before considering a biologic, **GINA 2025**, the Spanish **GEMA 5.4 (2024)** and **BTS/NICE/SIGN 2024** stress confirming that the asthma is **truly severe** and not **difficult to treat** for other reasons:
+Before considering a biologic, **GINA 2026**, the Spanish **GEMA 5.5 (2025)** and **BTS/NICE/SIGN 2024** stress confirming that the asthma is **truly severe** and not **difficult to treat** for other reasons:
 
 1. Confirm the diagnosis of [asthma](../../enfermedades/asma/) with [spirometry](../../diagnostico/espirometria/) and other tests.
 2. Check **inhaler technique** and **adherence** (often this is where the problem lies).
@@ -75,7 +75,7 @@ Omalizumab, the first to arrive (approved in the European Union in 2005), reduce
 
 ## The goal of remission
 
-Biologics have brought a new goal: **clinical remission of asthma**, generally defined as, for at least 12 months, **no attacks**, **no oral steroids**, **minimal symptoms** and **stable or optimised lung function**. GEMA 5.4 and GINA include this concept. It is achieved in a proportion of treated patients, more often when treatment starts early and lung function is preserved.
+Biologics have brought a new goal: **clinical remission of asthma**, generally defined as, for at least 12 months, **no attacks**, **no oral steroids**, **minimal symptoms** and **stable or optimised lung function**. GEMA 5.5 (2025) adds clinical remission as a treatment goal, and GINA also includes this concept. It is achieved in a proportion of treated patients, more often when treatment starts early and lung function is preserved.
 
 ## How response is assessed
 
@@ -115,8 +115,8 @@ They are generally **well tolerated**, with adverse event rates similar to place
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). [Difficult-to-treat and severe asthma guide and Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-2. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). [Difficult-to-treat and severe asthma guide and Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/).
 3. British Thoracic Society, NICE and SIGN. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
 4. Ortega HG, et al. Mepolizumab treatment in patients with severe eosinophilic asthma (MENSA). *N Engl J Med*. 2014;371:1198-207.
 5. Bel EH, et al. Oral glucocorticoid-sparing effect of mepolizumab in eosinophilic asthma (SIRIUS). *N Engl J Med*. 2014;371:1189-97.

@@ -35,7 +35,7 @@ Eosinophils are white blood cells involved in allergy and type 2 inflammation. T
 |---|---|
 | Below 100/µL | Low. In COPD, inhaled corticosteroids give **little benefit** (GOLD) |
 | 100-299/µL | Intermediate. In COPD with exacerbations, inhaled corticosteroids give moderate benefit |
-| **150/µL or more** | In asthma, supports a **T2 phenotype** (GINA 2025); threshold for some biologics |
+| **150/µL or more** | In asthma, supports a **T2 phenotype** (GINA 2026); threshold for some biologics |
 | **300/µL or more** | In COPD, predicts **benefit from inhaled corticosteroids** and is the criterion for biologics approved in COPD, such as dupilumab (BOREAS and NOTUS trials). In severe asthma, the usual threshold for mepolizumab and benralizumab |
 | 500-1,500/µL | Eosinophilia; parasites, medicines and other causes must also be considered |
 | **1,500/µL or more** | **Hypereosinophilia**: eosinophilic granulomatosis with polyangiitis, eosinophilic pneumonia, hypereosinophilic syndromes and others must be ruled out. See [eosinophilic lung diseases](../../enfermedades/enfermedades-pulmonares-eosinofilas/) |
@@ -138,8 +138,8 @@ An invented teaching example: Martha, 41, with severe asthma poorly controlled d
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2025 report.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management, and Prevention of COPD*. 2025 report.
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2026 report.
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management, and Prevention of COPD*. 2026 report.
 3. Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. *Eur Heart J*. 2020;41:543-603.
 4. Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. *JAMA*. 2014;311:1117-24.
 5. Agarwal R, Sehgal IS, Muthu V, et al. Revised ISHAM-ABPA working group clinical practice guidelines for diagnosing, classifying and treating allergic bronchopulmonary aspergillosis/mycoses. *Eur Respir J*. 2024;63:2400061.

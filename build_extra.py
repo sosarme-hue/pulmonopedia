@@ -96,7 +96,15 @@ L = {
                w={"fichas": "articles", "art": "articles", "chips": [("historia", "History"), ("glosario", "Glossary"), ("fuentes", "Sources")], "all": "All topics", "more": "More topics:", "rec": "Resource", "open": "Open", "in_es": " · in Spanish"},
                title="Pulmonopedia · An encyclopedia of respiratory medicine: the lungs and their diseases",
                who_btn="About the author", map_e="A map of respiratory medicine", map_h="Six doors into respiratory medicine", map_p="Eleven sections, from the basics to the newest treatments.",
-               p404="Page not found", p404d="The page you are looking for does not exist or has moved.", back="Back to the home page", photo_badge="1781–1826", photo_link="blog/laennec-la-imagen-de-la-portada/"),
+               p404="Page not found", p404d="The page you are looking for does not exist or has moved.", back="Back to the home page", photo_badge="1781–1826", photo_link="blog/laennec-la-imagen-de-la-portada/",
+               hist_title="History of respiratory medicine", hist_desc="A timeline of respiratory medicine, from Hippocrates and Galen to Laennec's stethoscope, Koch's bacillus, X-rays, the spirometer, streptomycin, mechanical ventilation, lung transplantation and biologics.",
+               glos_title="Respiratory medicine glossary", glos_desc="{n} respiratory terms explained briefly and clearly, from acidosis to wheeze.",
+               quiz_title="How much do you know about the lungs?", blog_title="Pulmonopedia blog",
+               blog_desc="Stories, news and plain-language explanations about the lungs and respiratory diseases.",
+               fuentes_title="Sources and respiratory library", fuentes_desc="Institutional resources, scientific societies, current guidelines, medicines agencies, databases, history and patient organisations where you can read more and check what you read.",
+               src_note="Databases help you find the evidence, but they are not evidence in themselves. A reliable source does not replace your healthcare team: if a symptom, a result or a news story worries you, talk to your doctor.",
+               libros_h="Reference library", libros_p="Textbooks and reference works we rely on to write and review our content.",
+               q_daily="Daily quiz", q_all="All"),
 }
 
 
@@ -118,6 +126,8 @@ def build(lang, g, allsec, search):
             meta, body = g["read_md"](os.path.join(bdir, fn))
             meta["slug"] = fn[11:-3]
             meta["date"] = fn[:10]
+            if lang == "en":
+                body = re.sub(r"\]\(\.\./([a-z0-9-]+)/", lambda m: "](../" + g["PAIR"].get(f"blog/{m.group(1)}/", f"blog/{m.group(1)}/")[5:], g["to_en"](body))
             meta["body"] = body
             posts.append(meta)
     for p in posts:
@@ -149,7 +159,10 @@ def build(lang, g, allsec, search):
         m = re.search(r"\d{2,4}", y.replace(".", ""))
         n = int(m.group()) if m else 0
         return -n if "a. C." in y else n
-    eras = [("all", "Todo"), ("e1", "Antes de 1900"), ("e2", "1900-1949"), ("e3", "1950-1999"), ("e4", "2000-hoy")]
+    EN = lang == "en"
+    if EN:
+        tl = [tuple(g["to_en"](v) if isinstance(v, str) and i in (2, 3) else v for i, v in enumerate(x)) for x in tl]
+    eras = [("all", "All"), ("e1", "Before 1900"), ("e2", "1900-1949"), ("e3", "1950-1999"), ("e4", "2000-today")] if EN else [("all", "Todo"), ("e1", "Antes de 1900"), ("e2", "1900-1949"), ("e3", "1950-1999"), ("e4", "2000-hoy")]
 
     def _era(y):
         n = _yr(y)
@@ -160,7 +173,7 @@ def build(lang, g, allsec, search):
         if not fn or not has_img(fn):
             return ""
         return (f'<figure class="tlimg"><img src="{isrc(fn, r)}" alt="{esc(x[1])}" loading="lazy" decoding="async"><figcaption>{credit(fn, lang)}</figcaption></figure>')
-    lis = "".join(f'<li id="h{i}" data-era="{_era(x[0])}">{_thumb(x)}<span class="y">{esc(x[0])}</span><h3>{esc(x[1])}</h3><p class="sum">{x[2]}</p>' + (f'<details class="det"><summary>Leer más</summary><p>{x[3]}</p></details>' if len(x) > 3 and x[3] else '') + '</li>' for i, x in enumerate(tl))
+    lis = "".join(f'<li id="h{i}" data-era="{_era(x[0])}">{_thumb(x)}<span class="y">{esc(x[0])}</span><h3>{esc(x[1])}</h3><p class="sum">{x[2]}</p>' + (f'<details class="det"><summary>{"Read more" if EN else "Leer más"}</summary><p>{x[3]}</p></details>' if len(x) > 3 and x[3] else '') + '</li>' for i, x in enumerate(tl))
     dots = ""
     for i, x in enumerate(tl):
         n = _yr(x[0]); pos = 0 if n < 1800 else (n - 1800) / (2030 - 1800) * 100
@@ -170,7 +183,7 @@ def build(lang, g, allsec, search):
     refs = "".join(f"<li>{x}</li>" for x in data["HISTORIA_FUENTES"])
     js = """<script>(function(){var c=document.querySelectorAll('.tlchips .chip'),li=document.querySelectorAll('ol.tl>li');c.forEach(function(b){b.addEventListener('click',function(){var e=b.getAttribute('data-era');c.forEach(function(x){x.classList.toggle('on',x===b)});li.forEach(function(l){l.style.display=(e==='all'||l.getAttribute('data-era')===e)?'':'none'})})});document.querySelectorAll('.tdot').forEach(function(d){d.addEventListener('click',function(){c[0].click();var t=document.querySelector(d.getAttribute('href'));if(t){var x=t.querySelector('details');if(x)x.open=true}})})})();</script>"""
     out = f"""<header class="phead wrap"><span class="eyebrow">{l['hist_e']}</span><h1>{l['hist_title']}</h1><p class="lead">{l['hist_desc']}</p></header>
-<div class="wrap narrow"><div class="tlbar" aria-label="Cronología visual"><div class="track">{dots}</div><div class="ticks">{ticks}</div></div><p class="meta">Toca un punto para ir al hito, o filtra por época.</p><div class="tlchips">{chips}</div></div>
+<div class="wrap narrow"><div class="tlbar" aria-label="{"Visual timeline" if EN else "Cronología visual"}"><div class="track">{dots}</div><div class="ticks">{ticks}</div></div><p class="meta">{"Tap a dot to jump to a milestone, or filter by period." if EN else "Toca un punto para ir al hito, o filtra por época."}</p><div class="tlchips">{chips}</div></div>
 <div class="wrap narrow prose"><ol class="tl">{lis}</ol><h2>{t['refs']}</h2><ol class="refs">{refs}</ol><p class="meta">{t['by']} · {t['upd']}: {fdate(TODAY, lang)}</p></div>{js}"""
     write(path, page(lang, path, l["hist_title"], l["hist_desc"], out, ldtype="Article", extra_ld={"headline": l["hist_title"]}))
     search.append({"t": l["hist_title"], "d": l["hist_desc"], "u": path[len(lp):], "k": l["hist_e"], "n": " ".join(x[1] for x in tl)})
@@ -189,13 +202,13 @@ def build(lang, g, allsec, search):
             letters.append(L0)
             blocks += f'<h2 id="{L0}">{L0}</h2><dl class="gl-list">'
         if term in gll:
-            d = d + f' <a href="../{gll[term]}">Leer más</a>.'
+            d = d + (f' <a href="{g["to_en"]("../" + gll[term])}">Read more</a>.' if EN else f' <a href="../{gll[term]}">Leer más</a>.')
         blocks += f'<dt id="{slugify(term)}">{esc(term)}</dt><dd>{d}</dd>'
-        search.append({"t": term, "d": re.sub("<[^>]+>", "", d), "u": f"{l['glos']}/#{slugify(term)}", "k": "Glosario"})
+        search.append({"t": term, "d": re.sub("<[^>]+>", "", d), "u": f"{l['glos']}/#{slugify(term)}", "k": "Glossary" if EN else "Glosario"})
     blocks += "</dl>"
     gdesc = l.get("glos_desc", "{n} términos").format(n=len(gl))
     nv = "".join(f'<a href="#{x}">{x}</a>' for x in letters)
-    out = f"""<header class="phead wrap"><span class="eyebrow">Glosario</span><h1>{l['glos_title']}</h1><p class="lead">{gdesc}</p></header>
+    out = f"""<header class="phead wrap"><span class="eyebrow">{"Glossary" if EN else "Glosario"}</span><h1>{l['glos_title']}</h1><p class="lead">{gdesc}</p></header>
 <div class="wrap narrow prose"><p class="glletras" style="display:flex;flex-wrap:wrap;gap:6px 12px;font-weight:600">{nv}</p>{blocks}<p class="meta">{t['by']} · {t['upd']}: {fdate(TODAY, lang)}</p></div>"""
     write(path, page(lang, path, l["glos_title"], gdesc, out, ldtype="DefinedTermSet"))
     search.append({"t": l["glos_title"], "d": gdesc, "u": path[len(lp):], "k": "", "n": ""})
@@ -204,12 +217,12 @@ def build(lang, g, allsec, search):
     qs = [dict(x) for x in data["QUIZ"]]
     temas = data["QUIZ_TEMAS"]
     path = f"{lp}quiz/"
-    qdesc = f"{len(qs)} preguntas con explicación. Juega al quiz diario de 10 preguntas o elige un tema."
+    qdesc = (f"{len(qs)} questions with explanations. Play the daily 10-question quiz or choose a topic." if EN else f"{len(qs)} preguntas con explicación. Juega al quiz diario de 10 preguntas o elige un tema.")
     btns = f'<button class="on" data-m="diario">{l["q_daily"]}</button><button data-m="*">{l["q_all"]}</button>' + "".join(f'<button data-m="{k}">{esc(v)}</button>' for k, v in temas.items())
     out = f"""<header class="phead wrap"><span class="eyebrow">Quiz</span><h1>{l['quiz_title']}</h1><p class="lead">{qdesc}</p></header>
 <div class="wrap narrow"><div class="filters" id="quiz-modes">{btns}</div>
-<div class="quiz" id="bigquiz" data-all="{esc(json.dumps(qs, ensure_ascii=False))}"></div></div>"""
-    write(path, page(lang, path, l["quiz_title"], qdesc, out, alt=("en/quiz/" if lang == "es" else None)))
+<div class="quiz" id="bigquiz" data-all="{esc(json.dumps(qs, ensure_ascii=False))}"></div>{'<p class="note">This quiz is for learning only and does not replace medical advice. In an emergency, call 112 (Europe) or your local emergency number.</p>' if EN else ''}</div>"""
+    write(path, page(lang, path, l["quiz_title"], qdesc, out, alt=("en/quiz/" if lang == "es" else "quiz/")))
     search.append({"t": l["quiz_title"], "d": qdesc, "u": path[len(lp):], "k": "Quiz", "n": ""})
 
     # ---------- proyecto ----------
@@ -228,7 +241,13 @@ def build(lang, g, allsec, search):
     # ---------- portada ----------
     if lang == "es":
         g["POSTS_ES"] = posts
-    home(lang, g, allsec, posts, data)
+        home(lang, g, allsec, posts, data)
+    else:
+        # Portada inglesa: misma estructura que la española, con las entradas del blog en inglés
+        inv = {v: k for k, v in g["PAIR"].items()}
+        eposts = [dict(p, slug=inv.get(f"blog/{p['slug']}/", f"blog/{p['slug']}/")[5:-1]) for p in posts]
+        data_es = runpy.run_path(os.path.join(SRC, "es", "datos.py"))
+        home("es", g, g["ALLSEC_ES"], eposts, data_es, mirror=True, en_posts=True)
 
     # ---------- 404 ----------
     if lang == "es":
@@ -326,13 +345,15 @@ def catalog_block(lang, g, allsec, base, ui):
     return block, drugs
 
 
-def home(lang, g, allsec, posts, data, mirror=False):
+def home(lang, g, allsec, posts, data, mirror=False, en_posts=False):
     """Portada. Con mirror=True genera la portada inglesa con el contenido en español."""
     T, page, write, SECTIONS = g["T"], g["page"], g["write"], g["SECTIONS"]
     card_img, fdate = g["card_img"], g["fdate"]
     ui = "en" if mirror else lang
     l, t = L[ui], T[ui]
-    W = l.get("w", {})
+    W = dict(l.get("w", {}))
+    if en_posts:
+        W["in_es"] = ""
     lp = "en/" if ui == "en" else ""
     r = "./" if ui == "es" else "../"
     base = "../" if mirror else "./"

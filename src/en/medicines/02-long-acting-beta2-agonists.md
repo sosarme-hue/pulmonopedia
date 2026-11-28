@@ -46,9 +46,9 @@ They are delivered by **dry powder inhalers** (for example Accuhaler, Turbohaler
 
 ### COPD
 
-In [COPD](../../enfermedades/epoc/), long-acting bronchodilators are the **backbone of treatment**. According to the **GOLD 2025** report, the Spanish **GesEPOC 2021** guideline (and its updates) and **NICE NG115**:
+In [COPD](../../enfermedades/epoc/), long-acting bronchodilators are the **backbone of treatment**. According to the **GOLD 2026** report, the Spanish **GesEPOC 2025** guideline and **NICE NG115**:
 
-- People with few symptoms and no exacerbations may need only **one long-acting bronchodilator** (LABA or LAMA).
+- People with few symptoms and no exacerbations may need only **one long-acting bronchodilator** (LABA or LAMA). The GOLD 2027 report, presented in November 2026, prefers starting with a **LAMA** in group A.
 - In most symptomatic patients, **dual bronchodilation with LABA + LAMA** in a single inhaler is preferred; it is more effective than either alone (FLAME and other trials).
 - If there are frequent exacerbations and **high blood eosinophils** (for example 300 cells/µL or more), adding an inhaled corticosteroid is considered: **triple therapy**. GOLD no longer recommends LABA + corticosteroid without a LAMA in COPD.
 
@@ -56,7 +56,7 @@ The **TORCH** trial (Calverley and colleagues, *N Engl J Med*, 2007) showed that
 
 ### Asthma
 
-In [asthma](../../enfermedades/asma/), LABAs are added to the inhaled corticosteroid when a low or medium dose is not enough to control the disease (step 3 and above in **GINA 2025** and **GEMA 5.4**). The inhaled corticosteroid + LABA combination is more effective than doubling the corticosteroid dose.
+In [asthma](../../enfermedades/asma/), LABAs are added to the inhaled corticosteroid when a low or medium dose is not enough to control the disease (step 3 and above in **GINA 2026** and **GEMA 5.5**). The inhaled corticosteroid + LABA combination is more effective than doubling the corticosteroid dose.
 
 **Important:** in asthma, **a LABA must never be used on its own**, without an inhaled corticosteroid. The **SMART** study (Nelson and colleagues, *Chest*, 2006) found a small increase in asthma-related deaths in people using salmeterol, especially without a corticosteroid. Large later trials required by the FDA (such as **AUSTRI**, Stempel and colleagues, *N Engl J Med*, 2016) showed that, **in the same inhaler as a corticosteroid**, LABAs do not increase serious events and reduce attacks. That is why in asthma they are always prescribed as a **fixed combination**, so that one cannot be taken without the other.
 
@@ -119,9 +119,9 @@ With **pressurised metered-dose inhalers** the breath in should be **slow**, coo
 
 ## Sources
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-2. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-3. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+2. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+3. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/).
 4. British Thoracic Society, NICE and SIGN. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
 5. NICE. [Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)](https://www.nice.org.uk/guidance/ng115).
 6. Calverley PMA, et al. Salmeterol and fluticasone propionate and survival in chronic obstructive pulmonary disease (TORCH). *N Engl J Med*. 2007;356:775-89.

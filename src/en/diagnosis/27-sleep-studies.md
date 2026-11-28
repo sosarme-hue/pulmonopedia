@@ -36,6 +36,8 @@ Not all sleep studies are the same. They are classified by the number of signals
 
 **Respiratory polygraphy** is now the test most widely used in Spain to diagnose OSA, because it is cheaper, more accessible and can be done at home; in the UK and US the equivalent home sleep apnoea test is also the usual first step. The 2022 International Consensus Document on obstructive sleep apnoea, promoted by the Spanish Sleep Society (SES) and SEPAR, considers it suitable for people with a **moderate or high clinical suspicion** and no complicating illnesses. **Polysomnography** is reserved for when polygraphy is negative but suspicion remains high, when there is significant heart, lung or neuromuscular disease, severe insomnia, suspicion of other sleep disorders or a need to assess sleep quality.
 
+At the end of 2026 this 2022 consensus is still the reference document in Spain, and it agrees with the other current guidelines: the American Academy of Sleep Medicine guideline (AASM, 2017), the European Respiratory Society technical standard on polygraphy (ERS, 2023) and the US VA/DoD guideline of 2025. All accept home testing in well-selected people, and the AASM and VA/DoD guidelines stress that **if polygraphy is negative, inconclusive or technically inadequate and suspicion remains, polysomnography should be done**. Questionnaires alone cannot make the diagnosis.
+
 ## How to prepare
 
 - Keep to your **usual routine**: go to bed at your normal time and take your usual medicines, unless told otherwise.
@@ -73,7 +75,7 @@ One full night; for the study to be valid at least **4-6 hours** of usable recor
 | **Obstructive** apnoea | Breathing effort is present (chest and abdomen move), but no air passes because the throat closes |
 | **Central** apnoea | No effort: the brain stops sending the signal to breathe |
 | **Mixed** apnoea | Begins as central and ends as obstructive |
-| **Hypopnoea** | A fall in airflow of at least **30%** lasting 10 seconds or more, with a **3% desaturation** or an arousal (recommended rule; some systems use 4% without arousal) |
+| **Hypopnoea** | A fall in airflow of at least **30%** lasting 10 seconds or more, with a **3% desaturation** or an arousal (recommended rule; since version 3 of the manual, in 2023, the 4% rule without arousal is only optional, although some systems and insurers still use it) |
 | **Arousal** | An abrupt EEG shift lasting 3 seconds or more; only seen on polysomnography |
 
 ### The main indices
@@ -135,7 +137,7 @@ How would the doctor read it? More than 30 events per hour, almost all obstructi
 - **Night-to-night variability**: the AHI can change considerably from one night to the next, especially in mild cases and with changes in position or alcohol intake.
 - Polygraphy **can be falsely negative** if you sleep little or badly: a normal result with clear symptoms calls for a repeat study or a polysomnography.
 - Different scoring rules (3% versus 4%) give different AHIs: always compare like with like.
-- **Watches and apps** that detect snoring or apnoeas can give a hint, but they are not validated for diagnosis.
+- **Watches and apps** that detect snoring or apnoeas can give a hint, but they do not make a diagnosis. Since 2024 some smartwatches have a possible-sleep-apnoea alert authorised in the United States by the FDA, but as a tool to **estimate risk**, not to diagnose: an alert means you should see a doctor, and the absence of an alert does not rule out sleep apnoea if you have symptoms.
 - A high AHI in an older person without symptoms does not always mean treatment is needed: context matters.
 
 **Important:** if sleepiness makes you nod off at the wheel, do not drive until you have been assessed. Sleepiness from untreated apnoea greatly increases the risk of road accidents. In the UK, people diagnosed with moderate or severe OSA with excessive sleepiness must inform the DVLA.
@@ -159,3 +161,6 @@ How would the doctor read it? More than 30 events per hour, almost all obstructi
 6. Azarbarzin A, et al. The hypoxic burden of sleep apnoea predicts cardiovascular disease-related mortality. *Eur Heart J*. 2019;40:1149-57.
 7. NICE. Obstructive sleep apnoea/hypopnoea syndrome and obesity hypoventilation syndrome in over 16s (NG202). 2021.
 8. MedlinePlus. Polysomnography. U.S. National Library of Medicine.
+9. European Respiratory Society. ERS technical standards for using type III devices (limited channel studies) in the diagnosis of sleep disordered breathing in adults and children. *Eur Respir J*. 2023;61(1):2200422. [Full text](https://publications.ersnet.org/content/erj/61/1/2200422).
+10. U.S. Department of Veterans Affairs and Department of Defense. [VA/DoD Clinical Practice Guideline for the Management of Chronic Insomnia and Obstructive Sleep Apnea](https://www.healthquality.va.gov/guidelines/CD/insomnia/). 2025.
+11. American Academy of Sleep Medicine. [Samsung Galaxy Watch sleep apnea feature receives FDA authorization](https://aasm.org/samsung-galaxy-watch-sleep-apnea-feature-receives-fda-authorization/). 2024.

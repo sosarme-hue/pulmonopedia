@@ -217,5 +217,6 @@ Complicaciones posibles: **insuficiencia respiratoria crónica**, **hipertensió
 
 7. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205(9):e18-e47.
 8. Barnes H, et al. Hypersensitivity pneumonitis: current concepts in pathogenesis, diagnosis, and treatment. *Allergy*. 2022.
+9. Koschel D, et al. Diagnosis and treatment of hypersensitivity pneumonitis: S2k guideline of the German Respiratory Society and the German Society for Allergology and Clinical Immunology. *Respiration*. 2025;104(7):485-528. doi:10.1159/000543675.
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

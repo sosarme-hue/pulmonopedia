@@ -95,7 +95,7 @@ Behind these barriers lies the immune system:
 1. Bustamante-Marin XM, Ostrowski LE. Cilia and mucociliary clearance. *Cold Spring Harb Perspect Biol*. 2017.
 2. Whitsett JA, Alenghat T. Respiratory epithelial cells orchestrate pulmonary innate immunity. *Nat Immunol*. 2015.
 3. Dickson RP, Erb-Downward JR, Martinez FJ, Huffnagle GB. The microbiome and the respiratory tract. *Annu Rev Physiol*. 2016.
-4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. 2025 report.
+4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 5. Spanish Ministry of Health. Vaccination recommendations for influenza, COVID-19 and RSV, 2024-2025 season.
 6. Morice AH, et al. ERS guidelines on the diagnosis and treatment of chronic cough in adults and children. *Eur Respir J*. 2020.
 7. World Health Organization. WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide. 2021.

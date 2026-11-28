@@ -122,6 +122,25 @@ HISTORIA_FUENTES = [
 ]
 
 FUENTES = [
+    ("Guías vigentes 2024-2026", [
+        ("GOLD 2027 · Report and Pocket Guide", "https://goldcopd.org/2027-gold-report-and-pocket-guide/", "Edición vigente de la estrategia mundial para la EPOC, publicada el 15 de noviembre de 2026."),
+        ("GOLD 2026 · Report and Pocket Guide", "https://goldcopd.org/2026-gold-report-and-pocket-guide/", "Edición de noviembre de 2025, sustituida por GOLD 2027: capítulo de exacerbaciones revisado por completo y estabilidad de la enfermedad como objetivo."),
+        ("GINA 2026 · Global Strategy for Asthma Management and Prevention", "https://ginasthma.org/2026-gina-strategy-report/", "Informe anual de la Iniciativa Global para el Asma, edición vigente publicada el 5 de mayo de 2026."),
+        ("GEMA 5.5 (2025) · Guía Española para el Manejo del Asma", "https://www.gemasma.com/", "Guía española del asma: incorpora la remisión clínica como objetivo del tratamiento."),
+        ("BTS/NICE/SIGN 2024 · Asma (NG245)", "https://www.nice.org.uk/guidance/ng245", "Guía británica conjunta de diagnóstico, seguimiento y tratamiento del asma crónica, de noviembre de 2024."),
+        ("ERS/ATS 2022 · Interpretación de las pruebas de función pulmonar", "https://doi.org/10.1183/13993003.01499-2021", "Stanojevic y cols. Eur Respir J 2022. Norma técnica vigente: uso del LIN y del z-score para clasificar la espirometría."),
+        ("BTS 2023 · Guía de la enfermedad pleural", "https://doi.org/10.1136/thorax-2023-220304", "Roberts y cols. Thorax 2023. Neumotórax, derrame pleural no diagnosticado, infección pleural y derrame maligno."),
+        ("ESC/ERS 2022 · Hipertensión pulmonar", "https://doi.org/10.1093/eurheartj/ehac237", "Humbert y cols. Eur Heart J 2022. Guía vigente: umbral de presión pulmonar media por encima de 20 mmHg."),
+        ("ERS 2026 · Actualización del tratamiento de la hipertensión arterial pulmonar", "https://doi.org/10.1183/13993003.01178-2026", "Actualización de la ERS que completa la guía de 2022 e incorpora el sotatercept al tratamiento."),
+        ("ATS/ERS/JRS/ALAT 2022 · Fibrosis pulmonar idiopática y progresiva", "https://doi.org/10.1164/rccm.202202-0399ST", "Raghu y cols. Am J Respir Crit Care Med 2022. Guía vigente que define la fibrosis pulmonar progresiva."),
+        ("ERS 2025 · Guía de bronquiectasias en el adulto", "https://doi.org/10.1183/13993003.01126-2025", "Eur Respir J 2025. Sustituye a la guía de 2017: fisioterapia respiratoria para todos, antibióticos inhalados y búsqueda de micobacterias."),
+        ("OMS · Guías consolidadas sobre tuberculosis, módulo 4: tratamiento y atención (2.ª ed., 2025)", "https://www.who.int/publications/i/item/9789240125124", "Reúne todas las recomendaciones de tratamiento de la tuberculosis sensible y resistente, con las pautas cortas BPaLM y BDLLfxC."),
+        ("OMS · Plataforma de conocimiento sobre tuberculosis", "https://tbksp.who.int/", "Todos los módulos vigentes de las guías consolidadas de la OMS sobre prevención, diagnóstico y tratamiento de la tuberculosis."),
+        ("ATS 2025 · Neumonía adquirida en la comunidad", "https://doi.org/10.1164/rccm.202507-1692ST", "Jones y cols. Am J Respir Crit Care Med 2025. Actualiza cuatro preguntas de la guía de 2019; la IDSA no la respaldó."),
+        ("ATS/IDSA 2019 · Neumonía adquirida en la comunidad", "https://doi.org/10.1164/rccm.201908-1581ST", "Metlay y cols. Am J Respir Crit Care Med 2019. Sigue vigente en lo que no cambia la actualización de 2025."),
+        ("Documento internacional de consenso sobre apnea obstructiva del sueño (2022)", "https://doi.org/10.1016/j.arbres.2021.03.017", "Mediano y cols. Arch Bronconeumol 2022. Consenso español vigente de 17 sociedades científicas, coordinado por SEPAR."),
+        ("AASM 2025 · Apnea obstructiva del sueño en adultos hospitalizados", "https://aasm.org/wp-content/uploads/2026/02/inpatient-sleep-apnea-guideline-AASM-2025.pdf", "Mehra y cols. J Clin Sleep Med 2025. Guía más reciente de la Academia Americana de Medicina del Sueño sobre la apnea obstructiva."),
+    ]),
     ("Información para pacientes", [
         ("MedlinePlus · Pulmones y respiración", "https://medlineplus.gov/spanish/lungsandbreathing.html", "Biblioteca Nacional de Medicina de EE. UU. Información en español sobre enfermedades respiratorias, pruebas y tratamientos."),
         ("European Lung Foundation", "https://europeanlung.org/", "Fundación de la European Respiratory Society, con información para pacientes en varios idiomas y explicaciones de las guías."),
@@ -143,20 +162,8 @@ FUENTES = [
         ("ALAT · Asociación Latinoamericana de Tórax", "https://alatorax.org/", "Sociedad respiratoria latinoamericana: guías y formación en castellano y portugués."),
         ("NICE · Respiratory conditions", "https://www.nice.org.uk/guidance/conditions-and-diseases/respiratory-conditions", "Guías del instituto británico de excelencia clínica sobre enfermedades respiratorias."),
     ]),
-    ("Guías y documentos recientes (2024-2026)", [
-        ("GINA 2026 · Global Strategy for Asthma Management and Prevention", "https://ginasthma.org/2026-gina-strategy-report/", "Informe anual de la Iniciativa Global para el Asma, edición 2026."),
-        ("GINA 2025", "https://ginasthma.org/2025-gina-strategy-report/", "Edición publicada en mayo de 2025, con una actualización menor en noviembre de 2025."),
-        ("GOLD 2026 · Report and Pocket Guide", "https://goldcopd.org/2026-gold-report-and-pocket-guide/", "Informe GOLD 2026 sobre la EPOC, con los capítulos de exacerbaciones y multimorbilidad revisados por completo."),
-        ("GEMA 5.5 (2025)", "https://www.gemasma.com/", "Guía española del asma: incorpora la remisión clínica como objetivo del tratamiento."),
-        ("BTS/NICE/SIGN 2024 · Asma (NG245)", "https://www.nice.org.uk/guidance/ng245", "Guía británica conjunta de diagnóstico, seguimiento y tratamiento del asma crónica, de noviembre de 2024."),
-        ("OMS · Plataforma de conocimiento sobre tuberculosis", "https://tbksp.who.int/", "Guías consolidadas de la OMS sobre prevención, diagnóstico y tratamiento de la tuberculosis, con sus actualizaciones."),
-        ("OMS · Global Tuberculosis Report", "https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports", "Informe anual de la OMS sobre la situación mundial de la tuberculosis."),
-    ]),
     ("Documentos técnicos de referencia", [
-        ("ERS/ATS 2022 · Interpretación de las pruebas de función pulmonar", "https://doi.org/10.1183/13993003.01499-2021", "Stanojevic y cols. Eur Respir J 2022. Uso del LIN y del z-score para clasificar la espirometría."),
         ("GLI Global 2023 · Ecuaciones de referencia de la espirometría", "https://doi.org/10.1164/rccm.202205-0963OC", "Bowerman y cols. Am J Respir Crit Care Med 2023. Ecuaciones que no distinguen por origen étnico."),
-        ("ATS/ERS/JRS/ALAT 2022 · Fibrosis pulmonar idiopática y progresiva", "https://doi.org/10.1164/rccm.202202-0399ST", "Raghu y cols. Am J Respir Crit Care Med 2022. Define la fibrosis pulmonar progresiva."),
-        ("ESC/ERS 2022 · Hipertensión pulmonar", "https://doi.org/10.1093/eurheartj/ehac237", "Humbert y cols. Eur Heart J 2022. Nuevo umbral de presión pulmonar media por encima de 20 mmHg."),
     ]),
     ("Medicamentos y ensayos", [
         ("CIMA · AEMPS", "https://cima.aemps.es/", "Fichas técnicas y prospectos de los medicamentos autorizados en España."),
@@ -166,6 +173,7 @@ FUENTES = [
         ("Registro Español de Estudios Clínicos", "https://reec.aemps.es/", "Ensayos clínicos que se hacen en España."),
     ]),
     ("Salud pública y bases de datos", [
+        ("OMS · Global Tuberculosis Report", "https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports", "Informe anual de la OMS sobre la situación mundial de la tuberculosis."),
         ("OMS · Tuberculosis", "https://www.who.int/es/health-topics/tuberculosis", "Prevención, diagnóstico, tratamiento y situación mundial de la tuberculosis."),
         ("OMS · Enfermedad pulmonar obstructiva crónica", "https://www.who.int/es/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)", "Nota descriptiva de la Organización Mundial de la Salud sobre la EPOC."),
         ("OMS · Asma", "https://www.who.int/es/news-room/fact-sheets/detail/asthma", "Nota descriptiva de la Organización Mundial de la Salud sobre el asma."),

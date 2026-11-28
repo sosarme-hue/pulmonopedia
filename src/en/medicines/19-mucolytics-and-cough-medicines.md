@@ -97,8 +97,8 @@ When a cough has lasted more than 8 weeks and its causes have been treated (asth
 ## Sources
 
 1. Morice AH, et al. ERS guidelines on the diagnosis and treatment of chronic cough in adults and children. *Eur Respir J*. 2020;55:1901136.
-2. Global Initiative for Chronic Obstructive Lung Disease. *Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2025 Report*. GOLD; 2024.
-3. Miravitlles M, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
+2. Global Initiative for Chronic Obstructive Lung Disease. *Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report*. GOLD; 2026.
+3. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61:766-82.
 4. Poole P, et al. Mucolytic agents versus placebo for chronic bronchitis or chronic obstructive pulmonary disease. *Cochrane Database Syst Rev*. 2019.
 5. Zheng JP, et al. Twice daily N-acetylcysteine 600 mg for exacerbations of chronic obstructive pulmonary disease (PANTHEON). *Lancet Respir Med*. 2014;2:187-94.
 6. Polverino E, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.

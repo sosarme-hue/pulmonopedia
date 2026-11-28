@@ -50,14 +50,14 @@ Brand names vary between countries and not every product is marketed everywhere.
 
 ### Maintenance corticosteroid + LABA
 
-When asthma is not controlled on a low-dose inhaled corticosteroid, **GINA 2025**, the Spanish **GEMA 5.4 (2024)** and **BTS/NICE/SIGN 2024** recommend **adding a LABA** in the same inhaler rather than doubling the corticosteroid dose. If control is still poor, the dose is increased to medium and then a LAMA is added (triple therapy) before [biologics](../biologicos-del-asma/) are considered.
+When asthma is not controlled on a low-dose inhaled corticosteroid, **GINA 2026**, the Spanish **GEMA 5.5 (2025)** and **BTS/NICE/SIGN 2024** recommend **adding a LABA** in the same inhaler rather than doubling the corticosteroid dose. If control is still poor, the dose is increased to medium and then a LAMA is added (triple therapy) before [biologics](../biologicos-del-asma/) are considered.
 
 ### MART: one inhaler for maintenance and relief
 
 **MART** (maintenance and reliever therapy) uses a low-dose **budesonide/formoterol** or **beclometasone/formoterol** inhaler **every day** and also **whenever symptoms occur**, instead of salbutamol. It works because **formoterol** acts within 1-3 minutes and, every time symptoms are relieved, a dose of corticosteroid is also delivered just when inflammation is worsening.
 
 - It reduces **severe attacks** compared with fixed regimens with salbutamol as reliever, with a similar or lower total corticosteroid dose (meta-analysis by Sobieraj and colleagues, *JAMA*, 2018).
-- It is the **preferred** option at steps 3 to 5 of GINA's "track 1" for adolescents and adults, one of the preferred options in GEMA 5.4, and BTS/NICE/SIGN 2024 recommends MART for people whose asthma is not controlled on low-dose ICS.
+- It is the **preferred** option at steps 3 to 5 of GINA's "track 1" for adolescents and adults, one of the preferred options in GEMA 5.5, and BTS/NICE/SIGN 2024 recommends MART for people whose asthma is not controlled on low-dose ICS.
 - A maximum of **8 inhalations a day** in total is usually advised; with budesonide/formoterol 200/6 µg up to 12 are allowed temporarily. If you need them, **seek advice**.
 - It is not used with salmeterol or vilanterol, which are not fast-acting.
 
@@ -78,7 +78,7 @@ In the UK, BTS/NICE/SIGN 2024 also recommends as-needed AIR for newly diagnosed 
 
 ### Dual bronchodilation (LABA + LAMA)
 
-According to **GOLD 2025**, the Spanish **GesEPOC** and **NICE NG115**, LABA + LAMA is the **recommended initial treatment** for most people with symptomatic [COPD](../../enfermedades/epoc/) (GOLD groups B and E). It improves FEV₁, breathlessness and quality of life more than either medicine alone. In the **FLAME** trial (Wedzicha and colleagues, *N Engl J Med*, 2016), indacaterol/glycopyrronium reduced exacerbations by **11%** compared with salmeterol/fluticasone, with **fewer pneumonias**.
+According to **GOLD 2026**, the Spanish **GesEPOC** and **NICE NG115**, LABA + LAMA is the **recommended initial treatment** for most people with symptomatic [COPD](../../enfermedades/epoc/) (GOLD groups B and E). It improves FEV₁, breathlessness and quality of life more than either medicine alone. In the **FLAME** trial (Wedzicha and colleagues, *N Engl J Med*, 2016), indacaterol/glycopyrronium reduced exacerbations by **11%** compared with salmeterol/fluticasone, with **fewer pneumonias**.
 
 GOLD **no longer recommends LABA + corticosteroid** in COPD: if a corticosteroid is indicated, triple therapy is preferred.
 
@@ -131,10 +131,10 @@ Rinse your mouth after each use if your inhaler contains a corticosteroid.
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-2. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/).
 3. British Thoracic Society, NICE and SIGN. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
-4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
+4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
 5. NICE. [Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)](https://www.nice.org.uk/guidance/ng115).
 6. O'Byrne PM, et al. Inhaled combined budesonide-formoterol as needed in mild asthma (SYGMA 1). *N Engl J Med*. 2018;378:1865-76.
 7. Bateman ED, et al. As-needed budesonide-formoterol versus maintenance budesonide in mild asthma (SYGMA 2). *N Engl J Med*. 2018;378:1877-87.

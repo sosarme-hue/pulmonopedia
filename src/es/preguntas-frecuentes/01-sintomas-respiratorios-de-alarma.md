@@ -41,7 +41,7 @@ rel: enfermedades/disnea, enfermedades/insuficiencia-respiratoria, guias-de-actu
 | Habla | Frases completas | Solo palabras sueltas |
 | Pico flujo en asma | Tu mejor marca | Menos del 50 % de tu mejor marca |
 
-Los umbrales de frecuencia respiratoria proceden de la escala NEWS2 del Royal College of Physicians (2017), que puntúa como de máximo riesgo una frecuencia de 25 o más. En asma, GINA 2025 considera grave la crisis en la que la persona habla solo con palabras sueltas, está agitada o tiene un pico flujo igual o inferior al 50 % de su mejor valor. Ver [valores de pico flujo](../../valores-normales/valores-de-pico-flujo/).
+Los umbrales de frecuencia respiratoria proceden de la escala NEWS2 del Royal College of Physicians (2017), que puntúa como de máximo riesgo una frecuencia de 25 o más. En asma, GINA 2026 considera grave la crisis en la que la persona habla solo con palabras sueltas, está agitada o tiene un pico flujo igual o inferior al 50 % de su mejor valor. Ver [valores de pico flujo](../../valores-normales/valores-de-pico-flujo/).
 
 ## En niños y bebés
 
@@ -67,8 +67,8 @@ La ansiedad puede provocar sensación de falta de aire, hormigueo y respiración
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2025.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informe 2025.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 3. Royal College of Physicians. *National Early Warning Score (NEWS) 2*. Londres: RCP; 2017.
 4. O'Driscoll BR, et al. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
 5. Organización Mundial de la Salud. *Integrated Management of Childhood Illness (IMCI): chart booklet*. Ginebra: OMS; 2014.

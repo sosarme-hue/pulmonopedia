@@ -192,6 +192,6 @@ Most chronic coughs with an identifiable cause **improve a great deal or disappe
 **Recent guidelines and documents (2022-2026)**
 
 9. Parker SM, Smith JA, Birring SS, et al. British Thoracic Society clinical statement on chronic cough in adults. *Thorax*. 2023;78(Suppl 6):s3-s19.
-10. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/reports/).
+10. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026](https://ginasthma.org/reports/).
 
 *Sources reviewed and updated in November 2026.*

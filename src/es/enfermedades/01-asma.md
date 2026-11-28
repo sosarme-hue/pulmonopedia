@@ -32,7 +32,7 @@ El asma **no se cura**, pero en la gran mayoría de las personas **se controla**
 ## En cifras
 
 - Según la **Organización Mundial de la Salud**, en **2019** había en el mundo unos **262 millones de personas con asma**, y la enfermedad causó **455.000 muertes**, la mayoría evitables y en países de renta baja y media.
-- En **España**, la guía **GEMA 5.4 (2024)** sitúa la prevalencia del asma en adultos en torno al **5 %**, con diferencias entre regiones (más alta en zonas costeras y húmedas). En niños y adolescentes, el estudio internacional **ISAAC** encontró en España prevalencias de síntomas de asma en torno al **10 %**.
+- En **España**, la guía **GEMA 5.5 (2025)** sitúa la prevalencia del asma en adultos en torno al **5 %**, con diferencias entre regiones (más alta en zonas costeras y húmedas). En niños y adolescentes, el estudio internacional **ISAAC** encontró en España prevalencias de síntomas de asma en torno al **10 %**.
 - Una parte importante de las personas con asma **no está bien controlada**: en las encuestas europeas, cerca de la mitad tiene síntomas o crisis que podrían evitarse.
 - El estudio internacional **SABINA** (Nwaru y colaboradores, *Eur Respir J*, 2020) mostró que usar **3 o más cartuchos al año de broncodilatador de rescate** (salbutamol) se asocia a **más crisis graves** y a mayor mortalidad. Es una señal de mal control.
 - Es la **enfermedad crónica más frecuente en la infancia** (ver [asma infantil](../asma-infantil/)).
@@ -113,13 +113,13 @@ Los objetivos son **controlar los síntomas**, **evitar las crisis**, preservar 
 
 ### El gran cambio de la última década
 
-Desde **2019**, la **GINA** ya **no recomienda tratar a adultos y adolescentes solo con salbutamol** a demanda, porque no trata la inflamación y aumenta el riesgo de crisis graves y muerte. En su lugar, propone un inhalador que combina **corticoide inhalado y formoterol** (un broncodilatador rápido y de acción larga), que se usa a demanda en el asma leve y como **mantenimiento y rescate** (estrategia **MART**) en escalones superiores. La GEMA 5.4 y la guía **BTS/NICE/SIGN 2024** incorporan este enfoque.
+Desde **2019**, la **GINA** ya **no recomienda tratar a adultos y adolescentes solo con salbutamol** a demanda, porque no trata la inflamación y aumenta el riesgo de crisis graves y muerte. En su lugar, propone un inhalador que combina **corticoide inhalado y formoterol** (un broncodilatador rápido y de acción larga), que se usa a demanda en el asma leve y como **mantenimiento y rescate** (estrategia **MART**) en escalones superiores. La GEMA 5.5 (2025) y la guía **BTS/NICE/SIGN 2024** incorporan este enfoque, y la GEMA 5.5 añade la **remisión** del asma como objetivo del tratamiento. En su informe de **2026**, la GINA extiende esta recomendación a los **niños de 6 a 11 años**: ya no aconseja el salbutamol solo en ninguna edad, salvo en una pequeña parte de los niños de 5 años o menos.
 
-### Escalones de tratamiento en adultos y adolescentes (GINA 2024-2025, vía preferente)
+### Escalones de tratamiento en adultos y adolescentes (GINA 2026, vía preferente)
 
 | Escalón | Tratamiento preferente | Alternativa |
 |---|---|---|
-| **1-2** (síntomas leves) | Budesonida-formoterol **a demanda** en dosis baja | Corticoide inhalado diario en dosis baja + salbutamol a demanda |
+| **1-2** (síntomas leves) | Budesonida-formoterol **a demanda** en dosis baja | Corticoide inhalado diario en dosis baja + salbutamol a demanda, o una combinación de corticoide inhalado y salbutamol a demanda (donde esté disponible) |
 | **3** | **MART** con budesonida-formoterol (o beclometasona-formoterol) en dosis baja | Corticoide inhalado + LABA en dosis baja + rescate |
 | **4** | MART en dosis media | Corticoide inhalado + LABA en dosis media o alta |
 | **5** | Añadir **LAMA** (tiotropio), derivar para estudio de fenotipo y valorar **biológicos** | Azitromicina en casos seleccionados; corticoide oral solo como último recurso |
@@ -187,9 +187,9 @@ Con tratamiento adecuado, el pronóstico es **muy bueno**. Las principales compl
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2024. [ginasthma.org](https://ginasthma.org/reports/)
-2. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2025. [ginasthma.org](https://ginasthma.org/reports/)
-3. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/)
+1. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2026 (publicado el 5 de mayo de 2026). [ginasthma.org](https://ginasthma.org/reports/)
+2. Global Initiative for Asthma. 2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes. *Eur Respir J*. 2026 (publicado en línea en octubre de 2026).
+3. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/)
 4. National Institute for Health and Care Excellence, British Thoracic Society, SIGN. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024. [nice.org.uk](https://www.nice.org.uk/guidance/ng245)
 5. Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
 6. Nwaru BI, et al. Overuse of short-acting β2-agonists in asthma is associated with increased risk of exacerbation and mortality: a nationwide cohort study of the global SABINA programme. *Eur Respir J*. 2020;55:1901872.

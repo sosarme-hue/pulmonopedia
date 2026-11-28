@@ -149,8 +149,8 @@ A blood gas is a **snapshot of a moment**: in unstable situations it is repeated
 ## Sources
 
 1. O'Driscoll BR, Howard LS, Earis J, Mak V; BTS Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. 2025 report. [goldcopd.org](https://goldcopd.org).
-3. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2025 report. [ginasthma.org](https://ginasthma.org).
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. 2026 report. [goldcopd.org](https://goldcopd.org).
+3. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2026 report. [ginasthma.org](https://ginasthma.org).
 4. Matthay MA, Arabi Y, Arroliga AC, et al. A new global definition of acute respiratory distress syndrome. *Am J Respir Crit Care Med*. 2024;209:37-47.
 5. Hardinge M, Annandale J, Bourne S, et al. British Thoracic Society guidelines for home oxygen use in adults. *Thorax*. 2015;70(Suppl 1):i1-i43.
 6. Spanish Society of Pulmonology and Thoracic Surgery (SEPAR). Guidelines on arterial blood gas analysis. *Archivos de Bronconeumología*.

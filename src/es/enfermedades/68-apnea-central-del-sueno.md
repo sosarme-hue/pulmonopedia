@@ -174,7 +174,7 @@ En la mayoría de los casos se resuelve en **semanas** con la misma CPAP. Si per
 7. Bradley TD, et al. Continuous positive airway pressure for central sleep apnea and heart failure (CANPAP). *N Engl J Med*. 2005;353:2025-33.
 8. Costanzo MR, et al. Transvenous neurostimulation for central sleep apnoea: a randomised controlled trial. *Lancet*. 2016;388:974-82.
 9. Donovan LM, Kapur VK. Prevalence and characteristics of central compared to obstructive sleep apnea: analyses from the Sleep Heart Health Study cohort. *Sleep*. 2016;39:1353-9.
-10. McDonagh TA, et al. 2023 Focused Update of the 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. *Eur Heart J*. 2023;44:3627-39.
+10. Køber L, Adamo M, et al. 2026 ESC Guidelines for the management of heart failure. *Eur Heart J*. 2026. [doi:10.1093/eurheartj/ehag100](https://doi.org/10.1093/eurheartj/ehag100).
 11. MedlinePlus. [Apnea del sueño](https://medlineplus.gov/spanish/sleepapnea.html).
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

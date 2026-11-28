@@ -117,8 +117,8 @@ Therapeutic bronchoscopy is more complex than diagnostic bronchoscopy. Risks dep
 
 ## Sources
 
-1. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. 2025 report.
-2. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Prevention, Diagnosis and Management of COPD. 2025 report.
+1. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. 2026 report.
+2. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Prevention, Diagnosis and Management of COPD. 2026 report; 2027 report presented in November 2026.
 3. Ernst A, Silvestri GA, Johnstone D. Interventional pulmonary procedures: guidelines from the American College of Chest Physicians. *Chest*. 2003;123:1693-717.
 4. Du Rand IA, et al. British Thoracic Society guideline for diagnostic flexible bronchoscopy in adults. *Thorax*. 2013;68(Suppl 1):i1-i44.
 5. Castro M, et al. Effectiveness and safety of bronchial thermoplasty in the treatment of severe asthma (AIR2). *Am J Respir Crit Care Med*. 2010;181:116-24.

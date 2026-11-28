@@ -42,7 +42,7 @@ Para pasar de mmol/min/kPa (unidad europea) a mL/min/mmHg (unidad norteamericana
 
 ### Por qué ya no se usa el «80 %»
 
-Durante décadas se consideró normal todo valor por encima del **80 % del teórico**. El problema es que ese corte **sobrediagnostica** alteraciones en personas mayores y bajas, y las **infradiagnostica** en jóvenes altos. La interpretación **ERS/ATS 2022** recomienda usar el **LIN (percentil 5)** y el **z-score**, que indica a cuántas desviaciones estándar está el resultado de la media esperada. Es el mismo criterio que se usa en los [valores de referencia de la espirometría](../valores-de-referencia-de-la-espirometria/).
+Durante décadas se consideró normal todo valor por encima del **80 % del teórico**. El problema es que ese corte **sobrediagnostica** alteraciones en personas mayores y bajas, y las **infradiagnostica** en jóvenes altos. La norma de interpretación **ERS/ATS 2022**, que sigue siendo la versión vigente en 2026, recomienda usar el **LIN (percentil 5)** y el **z-score**, que indica a cuántas desviaciones estándar está el resultado de la media esperada. Es el mismo criterio que se usa en los [valores de referencia de la espirometría](../valores-de-referencia-de-la-espirometria/).
 
 ### Gravedad según el z-score (ERS/ATS 2022)
 
@@ -63,7 +63,7 @@ Para la TLC, un z-score **por encima de +1,645** indica **hiperinsuflación**; u
 - **Carboxihemoglobina**: fumar en las horas previas reduce la DLCO; se pide no fumar el día de la prueba.
 - **Altitud**: con menos oxígeno inspirado la DLCO medida sube algo; en laboratorios de altura se aplica una corrección.
 - **Postura y esfuerzo**: tumbado o tras ejercicio aumenta el volumen de sangre capilar y la DLCO.
-- **Ecuaciones de referencia**: las recomendadas son las **GLI 2017** para la DLCO (Stanojevic y cols.) y las **GLI 2021** para volúmenes estáticos (Hall y cols.), basadas en personas de ascendencia europea. Las **GLI Global 2023**, sin ajuste por raza, se aplican de momento a la espirometría.
+- **Ecuaciones de referencia**: las recomendadas son las **GLI 2017** para la DLCO (Stanojevic y cols.) y las **GLI 2021** para volúmenes estáticos (Hall y cols.), basadas en personas de ascendencia europea; la actualización **ERS/ATS de 2023** sobre la medición de volúmenes recomienda expresamente usar las ecuaciones GLI. Las **GLI Global 2023**, sin ajuste por raza, se aplican de momento solo a la espirometría: según la información disponible a finales de 2026, no hay todavía ecuaciones GLI globales equivalentes para la DLCO ni para los volúmenes, y en la práctica las de 2017 y 2021 se aplican a todas las personas, sabiendo que pueden ajustarse peor a poblaciones de otros orígenes. En España, las recomendaciones de SEPAR sobre espirometría se actualizaron en 2026 en buena parte para adaptarse a las ecuaciones GLI.
 
 ## Cómo se interpretan los patrones
 
@@ -118,7 +118,8 @@ Consulta sin esperar a la revisión si notas **ahogo que empeora en semanas**, t
 2. Graham BL, Brusasco V, Burgos F, et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung. *Eur Respir J*. 2017;49:1600016.
 3. Stanojevic S, Graham BL, Cooper BG, et al. Official ERS technical standards: Global Lung Function Initiative reference values for the carbon monoxide transfer factor for Caucasians. *Eur Respir J*. 2017;50:1700010.
 4. Hall GL, Filipow N, Ruppel G, et al. Official ERS technical standard: Global Lung Function Initiative reference values for static lung volumes in individuals of European ancestry. *Eur Respir J*. 2021;57:2000289.
-5. Wanger J, Clausen JL, Coates A, et al. Standardisation of the measurement of lung volumes. *Eur Respir J*. 2005;26:511-22.
+5. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. *Eur Respir J*. 2023;62(4):2201519. doi:10.1183/13993003.01519-2022
 6. Bowerman C, Bhakta NR, Brazzale D, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023;207:768-74.
 7. Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-47.
-8. MedlinePlus. [Pruebas de la función pulmonar](https://medlineplus.gov/spanish/ency/article/003853.htm).
+8. Pulmonary function testing: preguntas y respuestas sobre espirometría, volúmenes pulmonares y capacidad de difusión. *Open Respir Arch*. 2026 (prueba no corregida, publicada en línea el 14 de octubre de 2026).
+9. MedlinePlus. [Pruebas de la función pulmonar](https://medlineplus.gov/spanish/ency/article/003853.htm).

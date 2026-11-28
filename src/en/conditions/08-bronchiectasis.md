@@ -82,7 +82,7 @@ A **[chest X-ray](../../diagnostico/radiografia-de-torax/)** may be normal and i
 
 ### Finding the cause and assessing severity
 
-The ERS (2017), BTS (2019) and SEPAR (2018) guidelines recommend a basic work-up for everyone:
+The ERS (2017, updated in 2025), BTS (2019) and SEPAR (2018) guidelines recommend a basic work-up for everyone:
 
 - **[Blood tests](../../diagnostico/analitica-en-las-enfermedades-respiratorias/)**: full blood count with eosinophils, **immunoglobulins** (IgG, IgA, IgM), **total IgE** and specific IgE or skin prick test to *Aspergillus* (for ABPA).
 - **[Sputum culture](../../diagnostico/analisis-de-esputo-y-microbiologia/)** for bacteria and **mycobacteria**, repeated periodically, to detect chronic infections such as *Pseudomonas aeruginosa*.
@@ -114,7 +114,7 @@ Treatment aims to **break the vicious cycle**: clear mucus, control infection, r
 
 ### Preventing exacerbations
 
-| Situation | Recommended maintenance treatment (ERS 2017, SEPAR 2018) |
+| Situation | Recommended maintenance treatment (ERS 2017 and 2025, SEPAR 2018) |
 |---|---|
 | **First isolation of *Pseudomonas aeruginosa*** | **Eradication** treatment (oral or intravenous antibiotic followed by an inhaled antibiotic) |
 | **≥ 3 exacerbations a year without *Pseudomonas*** | Long-term **macrolides**: **azithromycin** (for example 250 mg daily or 500 mg three times a week) or erythromycin |
@@ -126,7 +126,7 @@ Macrolides reduced exacerbations in the EMBRACE, BAT and BLESS trials (2012-2013
 
 ### A new treatment: brensocatib
 
-**Brensocatib** is an oral medicine that inhibits **dipeptidyl peptidase 1 (DPP-1)**, an enzyme needed to activate elastase and other neutrophil proteases. In the phase 3 **ASPEN** trial (Chalmers and colleagues, *N Engl J Med*, 2025), involving more than 1,700 people with bronchiectasis and frequent exacerbations, it reduced the annual exacerbation rate by about **20%** compared with placebo at both doses studied (10 and 25 mg). The **FDA approved it in August 2025** for people aged 12 and over; its status in the European Union, the UK and Spain should be checked with the relevant regulator (in Spain, CIMA). It is the **first medicine approved specifically** for non-cystic fibrosis bronchiectasis. More details in [brensocatib and bronchiectasis](../../novedades/brensocatib-y-bronquiectasias/).
+**Brensocatib** is an oral medicine that inhibits **dipeptidyl peptidase 1 (DPP-1)**, an enzyme needed to activate elastase and other neutrophil proteases. In the phase 3 **ASPEN** trial (Chalmers and colleagues, *N Engl J Med*, 2025), involving more than 1,700 people with bronchiectasis and frequent exacerbations, it reduced the annual exacerbation rate by about **20%** compared with placebo at both doses studied (10 and 25 mg). The **FDA approved it in August 2025** and the **European Commission in November 2025** (Brinsupri) for people aged 12 and over with two or more exacerbations in the past year; availability and funding in the UK and Spain should be checked with the relevant regulator (in Spain, CIMA). It is the **first medicine approved specifically** for non-cystic fibrosis bronchiectasis. More details in [brensocatib and bronchiectasis](../../novedades/brensocatib-y-bronquiectasias/).
 
 ### Treating the cause
 
@@ -190,7 +190,7 @@ Complications:
 
 ## Sources
 
-1. Polverino E, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
+1. Chalmers JD, Aliberti S, et al. The European Respiratory Society clinical practice guideline for the management of adult bronchiectasis. *Eur Respir J*. 2025;66(6):2501126.
 2. Martínez-García MA, et al. Spanish guidelines on the diagnosis and treatment of bronchiectasis in adults (SEPAR). *Arch Bronconeumol*. 2018;54:79-87.
 3. Aliberti S, et al. Criteria and definitions for the radiological and clinical diagnosis of bronchiectasis in adults for use in clinical trials: international consensus recommendations. *Lancet Respir Med*. 2022;10:298-306.
 4. Chalmers JD, et al. Bronchiectasis in Europe: data on disease characteristics from the European Bronchiectasis registry (EMBARC). *Lancet Respir Med*. 2023;11:637-49.
@@ -202,5 +202,7 @@ Complications:
 10. Wong C, et al. Azithromycin for prevention of exacerbations in non-cystic fibrosis bronchiectasis (EMBRACE). *Lancet*. 2012;380:660-7.
 11. Finch S, et al. A comprehensive analysis of the impact of *Pseudomonas aeruginosa* colonization on prognosis in adult bronchiectasis. *Ann Am Thorac Soc*. 2015;12:1602-11.
 12. MedlinePlus. [Bronchiectasis](https://medlineplus.gov/bronchiectasis.html).
+13. Polverino E, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629 (previous version, superseded in 2025).
+14. European Medicines Agency. [Brinsupri (brensocatib): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/brinsupri). EU marketing authorisation 18 November 2025.
 
 *Sources reviewed and updated in November 2026.*

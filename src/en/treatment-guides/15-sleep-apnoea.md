@@ -119,7 +119,7 @@ These are explained in [mandibular advancement devices, surgery and other altern
 Until recently there was no medicine for OSA. The **SURMOUNT-OSA** trials (Malhotra and colleagues, *N Engl J Med*, 2024), in adults with obesity and moderate-severe OSA, showed that **tirzepatide** lowered the AHI by about **25-29 events per hour** at 52 weeks, compared with about 5 with placebo, alongside 18-20% weight loss.
 
 - **FDA (United States)**: approved in **December 2024** for moderate-severe OSA in adults with obesity.
-- **EMA (Europe)**: in **December 2025** the CHMP **did not recommend a separate OSA indication**, but added the trial data to the product information and listed OSA as an example of a weight-related comorbidity in the weight-management indication. Availability and funding vary by country (in the UK check NICE and the BNF; in Spain, CIMA).
+- **EMA (Europe)**: in **December 2024** the CHMP **did not recommend a separate OSA indication**, because use in people with obesity is already covered by the weight-management indication, and added the trial data to the product information; in **December 2025** it added OSA to the list of weight-related conditions in that indication. Availability and funding vary by country (in the UK check NICE and the BNF; in Spain, CIMA).
 
 It does not replace CPAP when CPAP is indicated and well tolerated; it helps people whose OSA is driven by obesity. More in [tirzepatide and sleep apnoea](../../novedades/tirzepatida-y-apnea-del-sueno/).
 
@@ -193,4 +193,4 @@ If you are worried about snoring, [I snore a lot: do I have sleep apnoea?](../..
 8. Benjafield AV, Ayas NT, Eastwood PR, et al. Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis. *Lancet Respir Med*. 2019;7(8):687-698.
 9. McEvoy RD, Antic NA, Heeley E, et al. CPAP for prevention of cardiovascular events in obstructive sleep apnea (SAVE). *N Engl J Med*. 2016;375(10):919-931.
 10. Sánchez-de-la-Torre M, Sánchez-de-la-Torre A, Bertran S, et al. Effect of obstructive sleep apnoea and its treatment with CPAP on the prevalence of cardiovascular events in patients with acute coronary syndrome (ISAACC). *Lancet Respir Med*. 2020;8(4):359-367.
-11. European Medicines Agency. Mounjaro: outcome of assessment for use in obstructive sleep apnoea (questions and answers). December 2025. [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro)
+11. European Medicines Agency. Mounjaro: outcome of assessment for use in obstructive sleep apnoea (questions and answers, EMA/576853/2024). December 2024. [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro)

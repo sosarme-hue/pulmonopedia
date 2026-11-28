@@ -174,7 +174,7 @@ CRS is a **chronic** condition with flare-ups that can be **controlled** but is 
 **Recent guidelines and documents (2022-2026)**
 
 7. Fokkens WJ, et al. EPOS/EUFOREA update on indication and evaluation of biologics in chronic rhinosinusitis with nasal polyps 2023. *Rhinology*. 2023;61:194-202.
-8. GEMA 5.4. Spanish Guideline for the Management of Asthma (chapter on rhinitis and rhinosinusitis). 2024. [gemasma.com](https://www.gemasma.com/)
-9. Global Initiative for Asthma (GINA). Difficult-to-treat and severe asthma guide. 2024-2025. [ginasthma.org](https://ginasthma.org/reports/)
+8. GEMA 5.5. Spanish Guideline for the Management of Asthma (chapter on rhinitis and rhinosinusitis). 2025. [gemasma.com](https://www.gemasma.com/)
+9. Global Initiative for Asthma (GINA). Difficult-to-treat and severe asthma guide. 2026. [ginasthma.org](https://ginasthma.org/reports/)
 
 *Sources reviewed and updated in November 2026.*

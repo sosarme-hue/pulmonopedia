@@ -36,7 +36,7 @@ The result is that **air is hard to get out**: the person takes longer to empty 
 
 ## Classification
 
-### By cause (etiotypes, GOLD 2023-2025)
+### By cause (etiotypes, GOLD 2023-2026)
 
 GOLD recognises that COPD is not only "the smoker's disease" and proposes classifying it by its main cause:
 
@@ -50,7 +50,7 @@ GOLD recognises that COPD is not only "the smoker's disease" and proposes classi
 | **COPD-A** | Asthma, especially long-standing |
 | **COPD-U** | Unknown cause |
 
-GOLD also describes two "precursor" states: **pre-COPD** (symptoms or CT abnormalities without obstruction on spirometry) and **PRISm** (low FEV1 and FVC with a normal ratio), both linked to a higher risk of developing COPD.
+GOLD also describes two "precursor" states: **pre-COPD** (symptoms or CT abnormalities without obstruction on spirometry) and **PRISm** (low FEV1 and FVC with a normal ratio), both linked to a higher risk of developing COPD. The **GOLD 2027** report, presented in November 2026, redefines pre-COPD and introduces definitions of **early, mild and young-onset COPD**.
 
 ### By severity of obstruction (GOLD)
 
@@ -66,7 +66,7 @@ In people with a post-bronchodilator FEV1/FVC < 0.70, the FEV1 as a percentage o
 ### By symptoms and exacerbations
 
 - **GOLD (groups A, B and E)**: **A**, few symptoms (mMRC 0-1 or CAT < 10) and at most one moderate exacerbation a year without admission; **B**, more symptoms (mMRC ≥ 2 or CAT ≥ 10) with the same low exacerbation count; **E**, two or more moderate exacerbations or at least one leading to admission in the past year. The scales are explained in [breathlessness scales and questionnaires](../../valores-normales/escalas-de-disnea-y-cuestionarios/).
-- **GesEPOC 2021 (Spanish guideline)**: distinguishes **low risk** (FEV1 ≥ 50%, mMRC 0-1, or 2 on treatment, and at most one moderate exacerbation without admission) from **high risk**. Within high risk it defines **treatable traits** and phenotypes: **non-exacerbator**, **eosinophilic exacerbator** and **non-eosinophilic exacerbator**.
+- **GesEPOC (Spanish guideline; 2021 version, updated in 2025)**: distinguishes **low risk** (FEV1 ≥ 50%, mMRC 0-1, or 2 on treatment, and at most one moderate exacerbation without admission) from **high risk**. Within high risk it defines **treatable traits** and phenotypes: **non-exacerbator**, **eosinophilic exacerbator** and **non-eosinophilic exacerbator**.
 
 ## Causes and risk factors
 
@@ -151,7 +151,7 @@ Key points:
 - **[Roflumilast](../../farmacos/roflumilast-teofilina-y-ensifentrina/)** (oral): for people with FEV1 < 50%, chronic bronchitis and exacerbations despite inhaled treatment. Common side effects: diarrhoea, nausea, weight loss.
 - Maintenance **azithromycin**: reduces exacerbations, especially in former smokers; requires monitoring of the ECG (QT interval), hearing and resistance. See [respiratory antibiotics](../../farmacos/antibioticos-respiratorios/).
 - **Mucolytics** (carbocisteine, high-dose N-acetylcysteine) in some people with chronic bronchitis: see [mucolytics and cough medicines](../../farmacos/mucoliticos-y-antitusivos/).
-- **Biologics**: **dupilumab** was authorised by the European Commission in July 2024 for COPD with raised eosinophils (≥ 300/µL) and exacerbations despite triple therapy, after the BOREAS and NOTUS trials. **Mepolizumab** was approved by the FDA for COPD in 2025. See [biologics in COPD](../../farmacos/biologicos-en-la-epoc/).
+- **Biologics**: **dupilumab** was authorised by the European Commission in July 2024 for COPD with raised eosinophils (≥ 300/µL) and exacerbations despite triple therapy, after the BOREAS and NOTUS trials. **Mepolizumab** was approved by the FDA for COPD in 2025 and by the European Commission in early 2026, as add-on to triple therapy in uncontrolled COPD with raised eosinophils (MATINEE trial). See [biologics in COPD](../../farmacos/biologicos-en-la-epoc/).
 - **Ensifentrine**, a new nebulised bronchodilator, was approved in the US in 2024; check its status in Europe with your national regulator (in Spain, CIMA).
 
 ### Advanced stages
@@ -211,7 +211,7 @@ Complications and associated conditions:
 
 ## Sources
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Prevention, Diagnosis and Management of COPD: 2025 Report](https://goldcopd.org/).
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 2. Miravitlles M, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
 3. Soriano JB, et al. Prevalence and determinants of COPD in Spain: EPISCAN II. *Arch Bronconeumol*. 2021;57:61-9.
 4. Boers E, et al. Global burden of chronic obstructive pulmonary disease through 2050. *JAMA Netw Open*. 2023;6:e2346598.
@@ -224,5 +224,6 @@ Complications and associated conditions:
 11. Bhatt SP, et al. Dupilumab for COPD with blood eosinophil evidence of type 2 inflammation (NOTUS). *N Engl J Med*. 2024;390:2274-83.
 12. NICE. [Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)](https://www.nice.org.uk/guidance/ng115).
 13. MedlinePlus. [COPD](https://medlineplus.gov/copd.html).
+14. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82. doi:10.1016/j.arbres.2025.10.008.
 
 *Sources reviewed and updated in November 2026.*

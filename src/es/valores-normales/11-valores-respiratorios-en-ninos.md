@@ -124,5 +124,5 @@ Pide cita con el pediatra si:
 7. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of spirometry 2019 update. An official ATS and ERS technical statement. *Am J Respir Crit Care Med*. 2019;200:e70-88.
 8. Dweik RA, Boggs PB, Erzurum SC, et al. An official ATS clinical practice guideline: interpretation of exhaled nitric oxide levels (FeNO) for clinical applications. *Am J Respir Crit Care Med*. 2011;184:602-15.
 9. Farrell PM, White TB, Ren CL, et al. Diagnosis of cystic fibrosis: consensus guidelines from the Cystic Fibrosis Foundation. *J Pediatr*. 2017;181S:S4-15.
-10. Global Initiative for Asthma (GINA). [Informe 2025](https://ginasthma.org/).
+10. Global Initiative for Asthma (GINA). [Informe 2026](https://ginasthma.org/).
 11. Madar J, Roehr CC, Ainsworth S, et al. European Resuscitation Council Guidelines 2021: newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2021;161:291-326.

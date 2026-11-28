@@ -43,7 +43,7 @@ In the UK, **NHS 111** (by phone or online) can advise you when it is urgent but
 | Speech | Full sentences | Single words only |
 | Peak flow in asthma | Your personal best | Less than 50% of your best |
 
-The breathing-rate thresholds come from the Royal College of Physicians' NEWS2 score (2017), which gives the highest risk score to a rate of 25 or more. In asthma, GINA 2025 classes an attack as severe when the person talks in single words, is agitated or has a peak flow of 50% or less of their best. See [peak flow values](../../valores-normales/valores-de-pico-flujo/).
+The breathing-rate thresholds come from the Royal College of Physicians' NEWS2 score (2017), which gives the highest risk score to a rate of 25 or more. In asthma, GINA 2026 classes an attack as severe when the person talks in single words, is agitated or has a peak flow of 50% or less of their best. See [peak flow values](../../valores-normales/valores-de-pico-flujo/).
 
 ## In children and babies
 
@@ -69,8 +69,8 @@ Anxiety can cause a feeling of breathlessness, tingling and fast breathing ([dys
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2025 report.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2025 report.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 3. Royal College of Physicians. *National Early Warning Score (NEWS) 2*. London: RCP; 2017.
 4. O'Driscoll BR, et al. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
 5. World Health Organization. *Integrated Management of Childhood Illness (IMCI): chart booklet*. Geneva: WHO; 2014.

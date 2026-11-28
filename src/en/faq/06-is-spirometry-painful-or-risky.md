@@ -84,8 +84,8 @@ Most children from **5-6 years** of age can do it well with a trained technician
 2. Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
 3. Bowerman C, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023;207:768-74.
 4. García-Río F, et al. Spirometry (SEPAR guidelines). *Arch Bronconeumol*. 2013;49:388-401.
-5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2025 report.
-6. Global Initiative for Asthma (GINA). 2025 report.
+5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
+6. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 7. MedlinePlus. Pulmonary function tests (medical encyclopedia).
 
 *Sources reviewed and updated in November 2026.*

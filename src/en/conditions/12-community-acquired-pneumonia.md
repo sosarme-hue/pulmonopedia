@@ -1,6 +1,6 @@
 ---
 title: Community-acquired pneumonia
-desc: An acute lung infection caught outside hospital. Causes (pneumococcus, viruses, atypical bacteria), symptoms, the CURB-65 and PSI scores used to decide on admission, antibiotics according to the 2019 ATS/IDSA guideline, steroids in severe pneumonia, and vaccines.
+desc: An acute lung infection caught outside hospital. Causes (pneumococcus, viruses, atypical bacteria), symptoms, the CURB-65 and PSI scores used to decide on admission, antibiotics according to the 2025 ATS, 2025 NICE and SEPAR guidelines, steroids in severe pneumonia, and vaccines.
 img: neumonia
 img_alt: Chest X-ray showing pneumonia in the lower lobe
 img_pie: In pneumonia, the chest X-ray shows a white area (consolidation) where the air sacs have filled with pus and fluid.
@@ -12,7 +12,7 @@ rel: guias-de-actuacion/neumonia-adquirida-en-la-comunidad, farmacos/antibiotico
 
 - **What it is:** An acute infection of the lung tissue caught outside hospital; the air sacs fill with pus and fluid. The most common germ is the pneumococcus, followed by respiratory viruses.
 - **How it is diagnosed:** From the symptoms (fever, cough, breathlessness, pain on breathing) and examination, confirmed with a chest X-ray or lung ultrasound. Scores such as CURB-65 help decide whether hospital admission is needed.
-- **How it is treated:** Antibiotics (in the UK and Spain, high-dose amoxicillin for most mild cases) for about 5 to 7 days, plus oxygen, fluids or admission in severe cases.
+- **How it is treated:** Antibiotics (in the UK and Spain, high-dose amoxicillin for most mild cases) for about 3 to 7 days depending on progress, plus oxygen, fluids or admission in severe cases.
 - **When to get help:** Call **112 in Europe, or your local emergency number** if there is severe breathlessness, blue lips, confusion, very low blood pressure or an oxygen saturation below 92%.
 
 ## What it is
@@ -83,7 +83,7 @@ In **older people**, pneumonia can be misleading: **without fever**, with **conf
 The diagnosis is based on **compatible symptoms and signs** (the doctor may hear crackles or bronchial breathing with the stethoscope) plus **imaging** showing a **new infiltrate**:
 
 - **[Chest X-ray](../../diagnostico/radiografia-de-torax/)**: the reference test. It shows the consolidation, its extent (one lobe or several) and complications such as [pleural effusion](../derrame-pleural/).
-- **[Lung ultrasound](../../diagnostico/ecografia-toracica/)**: increasingly used at the bedside, in emergency departments and in primary care; in expert hands it is as sensitive as, or more sensitive than, an X-ray.
+- **[Lung ultrasound](../../diagnostico/ecografia-toracica/)**: increasingly used at the bedside, in emergency departments and in primary care; in expert hands it is as sensitive as, or more sensitive than, an X-ray, and the 2025 ATS guideline accepts it as an alternative to the X-ray in centres with the expertise.
 - **[Chest CT](../../diagnostico/tc-de-torax/)**: only in doubtful cases, when there is no improvement or complications are suspected.
 
 In primary care, when an X-ray is not available, the diagnosis can be made clinically, and **C-reactive protein (CRP)** helps decide whether to give antibiotics: according to NICE, they are recommended above **100 mg/L**; below **20 mg/L** bacterial pneumonia is unlikely.
@@ -147,14 +147,14 @@ Because the germ is not known at first, an antibiotic is chosen that covers the 
 
 In **Spain**, pneumococcal resistance to macrolides is around **20-25%**, so the SEPAR guideline advises against using them alone and prefers **high-dose amoxicillin** in primary care. **Fluoroquinolones** are held in reserve because of their side effects (tendon damage, heart rhythm disturbances, aortic aneurysm, neurological effects), about which the European Medicines Agency and the UK MHRA have issued warnings.
 
-**Duration:** current guidelines recommend a **minimum of 5 days**, stopping when the person has been **stable** for 48-72 hours (no fever, heart rate ≤ 100, respiratory rate ≤ 24, saturation ≥ 90%, normal blood pressure, eating and alert). Most CAP is cured with **5-7 days**. Longer treatment does not improve outcomes and increases resistance. Switching from intravenous to oral antibiotics as soon as the person is stable is safe.
+**Duration:** antibiotics are stopped once the person has been **stable** for 48-72 hours (no fever, heart rate ≤ 100, respiratory rate ≤ 24, saturation ≥ 90%, normal blood pressure, eating and alert). The 2025 ATS guideline shortens the course: **3-5 days** for non-severe pneumonia that stabilises (with a minimum of 3 days for otherwise healthy people treated at home) and **at least 5 days** for severe pneumonia; SEPAR (2020) advises a minimum of 5 days. Most CAP is cured with **3-7 days**. Longer treatment does not improve outcomes and increases resistance. Switching from intravenous to oral antibiotics as soon as the person is stable is safe.
 
 ### Other measures
 
 - **Oxygen** if saturation is low (usual target 92-96%, or 88-92% if there is a risk of CO2 retention; see the [oxygen therapy guide](../../guias-de-actuacion/oxigenoterapia/)).
 - **Fluids**, fever control with paracetamol and **early mobilisation**: getting out of bed on the first day shortens the hospital stay.
 - **Antivirals** if influenza is confirmed (oseltamivir) or for COVID-19 when criteria are met (see [antivirals](../../farmacos/antivirales-y-anticuerpos-respiratorios/)).
-- **Corticosteroids** in **severe CAP**: the **CAPE COD** trial (Dequin and colleagues, *N Engl J Med*, 2023) showed that **hydrocortisone** given early in the ICU reduced 28-day mortality **from 11.9% to 6.2%**. The 2023 European guideline on severe CAP (ERS/ESICM/ESCMID/ALAT) suggests them when shock is present. They are **not recommended** in mild or moderate pneumonia unless there is another indication (asthma, COPD).
+- **Corticosteroids** in **severe CAP**: the **CAPE COD** trial (Dequin and colleagues, *N Engl J Med*, 2023) showed that **hydrocortisone** given early in the ICU reduced 28-day mortality **from 11.9% to 6.2%**. The 2023 European guideline on severe CAP (ERS/ESICM/ESCMID/ALAT) suggests them when shock is present, and the 2025 ATS guideline suggests corticosteroids in **severe CAP** (except when influenza is the cause). They are **not recommended** in non-severe pneumonia unless there is another indication (asthma, COPD).
 - **Ventilatory support**: in respiratory failure, high-flow oxygen, [non-invasive ventilation](../../tratamientos/ventilacion-mecanica-no-invasiva/) or [mechanical ventilation](../../tratamientos/ventilacion-mecanica-y-ecmo/). Pneumonia is the most common cause of [ARDS](../sindrome-de-distres-respiratorio-agudo/).
 - **Drainage** of pleural fluid if an empyema forms (see [chest drains](../../tratamientos/drenaje-toracico-y-pleurodesis/)).
 
@@ -195,7 +195,7 @@ If there is **no improvement** within 72 hours, consider a resistant or uncovere
 | Myth | Fact |
 |---|---|
 | "Pneumonia always causes a high fever" | In older people there may be no fever, and it may start with confusion or falls. |
-| "The more days of antibiotics, the better" | In most cases 5-7 days are enough; longer courses do not help and encourage resistance. |
+| "The more days of antibiotics, the better" | In most cases 3-7 days are enough; longer courses do not help and encourage resistance. |
 | "Green phlegm means pneumonia" | Colour does not distinguish viral bronchitis from pneumonia. |
 | "The pneumonia vaccine protects against all pneumonia" | It protects against the pneumococcus, the most common and serious bacterial cause, not against viruses or other bacteria. |
 
@@ -209,14 +209,15 @@ If there is **no improvement** within 72 hours, consider a resistant or uncovere
 
 ## Sources
 
-1. Metlay JP, et al. Diagnosis and treatment of adults with community-acquired pneumonia. An official clinical practice guideline of the American Thoracic Society and Infectious Diseases Society of America. *Am J Respir Crit Care Med*. 2019;200:e45-e67.
+1. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and management of community-acquired pneumonia. An official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2026;212(1):24-44 (published online 18 July 2025). doi:10.1164/rccm.202507-1692ST.
 2. Martin-Loeches I, et al. ERS/ESICM/ESCMID/ALAT guidelines for the management of severe community-acquired pneumonia. *Intensive Care Med*. 2023;49:615-32.
-3. Menéndez R, et al. Community-acquired pneumonia. New guidelines of the Spanish Society of Pulmonology and Thoracic Surgery (SEPAR). *Arch Bronconeumol*. 2010;46:543-58.
-4. National Institute for Health and Care Excellence. Pneumonia in adults: diagnosis and management (CG191), updated 2023; and Pneumonia (community-acquired): antimicrobial prescribing (NG138).
+3. Menéndez R, et al. Community-acquired pneumonia. Spanish Society of Pulmonology and Thoracic Surgery (SEPAR) guidelines. 2020 update. *Arch Bronconeumol*. 2020;56(Suppl 1):1-10.
+4. National Institute for Health and Care Excellence. [Pneumonia: diagnosis and management (NG250)](https://www.nice.org.uk/guidance/ng250). 2 September 2025. Replaces CG191, NG138 and NG139.
 5. Dequin PF, et al. Hydrocortisone in severe community-acquired pneumonia (CAPE COD). *N Engl J Med*. 2023;388:1931-41.
 6. Jain S, et al. Community-acquired pneumonia requiring hospitalization among U.S. adults (EPIC). *N Engl J Med*. 2015;373:415-27.
 7. Lim WS, et al. Defining community acquired pneumonia severity on presentation to hospital: an international derivation and validation study (CURB-65). *Thorax*. 2003;58:377-82.
 8. GBD 2021 Lower Respiratory Infections and Antimicrobial Resistance Collaborators. Global, regional, and national incidence and mortality burden of non-COVID-19 lower respiratory infections and aetiologies, 1990-2021. *Lancet Infect Dis*. 2024.
 9. MedlinePlus. [Pneumonia](https://medlineplus.gov/pneumonia.html).
+10. Metlay JP, et al. Diagnosis and treatment of adults with community-acquired pneumonia. ATS/IDSA guideline. *Am J Respir Crit Care Med*. 2019;200:e45-e67 (severe CAP criteria and antibiotic regimens not revisited in 2025).
 
 *Sources reviewed in November 2026.*

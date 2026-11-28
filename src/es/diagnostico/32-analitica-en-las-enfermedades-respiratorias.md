@@ -35,7 +35,7 @@ Los eosinófilos son glóbulos blancos que participan en la alergia y en la infl
 |---|---|
 | Menos de 100/µL | Bajos. En la EPOC, los corticoides inhalados aportan **poco beneficio** (GOLD) |
 | 100-299/µL | Intermedio. En la EPOC con agudizaciones, el beneficio de los corticoides inhalados es moderado |
-| **150/µL o más** | En el asma, apoya un **fenotipo T2** (GINA 2025); umbral de algunos biológicos |
+| **150/µL o más** | En el asma, apoya un **fenotipo T2** (GINA 2026); umbral de algunos biológicos |
 | **300/µL o más** | En la EPOC, predice **beneficio de los corticoides inhalados** y es el criterio para los biológicos aprobados en EPOC, como dupilumab (ensayos BOREAS y NOTUS). En el asma grave, umbral habitual para mepolizumab y benralizumab |
 | 500-1.500/µL | Eosinofilia; hay que pensar también en parásitos, fármacos y otras causas |
 | **1.500/µL o más** | **Hipereosinofilia**: obliga a descartar granulomatosis eosinofílica con poliangitis, neumonía eosinofílica, síndromes hipereosinofílicos y otros. Ver [enfermedades pulmonares eosinófilas](../../enfermedades/enfermedades-pulmonares-eosinofilas/) |
@@ -138,8 +138,8 @@ Ejemplo didáctico inventado: Marta, 41 años, asma grave mal controlada a pesar
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2025.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management, and Prevention of COPD*. Informe 2025.
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2026.
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management, and Prevention of COPD*. Informe 2026.
 3. Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the ERS. *Eur Heart J*. 2020;41:543-603.
 4. Righini M, Van Es J, Den Exter PL, et al. Age-adjusted D-dimer cutoff levels to rule out pulmonary embolism: the ADJUST-PE study. *JAMA*. 2014;311:1117-24.
 5. Agarwal R, Sehgal IS, Muthu V, et al. Revised ISHAM-ABPA working group clinical practice guidelines for diagnosing, classifying and treating allergic bronchopulmonary aspergillosis/mycoses. *Eur Respir J*. 2024;63:2400061.
@@ -147,4 +147,4 @@ Ejemplo didáctico inventado: Marta, 41 años, asma grave mal controlada a pesar
 7. Schuetz P, Christ-Crain M, Thomann R, et al. Effect of procalcitonin-based guidelines vs standard guidelines on antibiotic use in lower respiratory tract infections: the ProHOSP randomized controlled trial. *JAMA*. 2009;302:1059-66.
 8. Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-e47.
 9. McDonagh TA, Metra M, Adamo M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. *Eur Heart J*. 2021;42:3599-726.
-10. GEMA 5.4. *Guía Española para el Manejo del Asma*. 2024.
+10. GEMA 5.5. *Guía Española para el Manejo del Asma*. 2025.

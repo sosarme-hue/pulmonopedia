@@ -25,7 +25,7 @@ Entre el pulmón y la pared del tórax hay dos finas membranas, la **pleura** vi
 
 ## Para qué sirve
 
-- **Derrame pleural de causa desconocida**: es la indicación principal. La guía de enfermedad pleural de la British Thoracic Society (**BTS, 2023**) recomienda puncionar un derrame unilateral salvo que la causa sea clara (por ejemplo, insuficiencia cardiaca típica con derrame bilateral que mejora con diuréticos).
+- **Derrame pleural de causa desconocida**: es la indicación principal. La guía de enfermedad pleural de la British Thoracic Society (**BTS, 2023**) recomienda puncionar un derrame unilateral salvo que la causa sea clara (por ejemplo, insuficiencia cardiaca típica con derrame bilateral que mejora con diuréticos). La guía BTS 2023 sigue siendo, a finales de 2026, la versión vigente. La declaración de la European Respiratory Society (**ERS, 2024**) sobre derrames benignos recuerda que la mayoría de los derrames **no son malignos** (insuficiencia cardiaca, cirrosis, enfermedad renal, cirugía reciente) y propone un estudio ordenado de los trasudados, para no pasar por alto otras causas cuando el cuadro no es típico.
 - **Sospecha de infección pleural** (derrame paraneumónico o [empiema](../../enfermedades/absceso-pulmonar-y-empiema/)) en una persona con [neumonía](../../enfermedades/neumonia-adquirida-en-la-comunidad/): el pH del líquido decide si hace falta un drenaje.
 - **Sospecha de cáncer**: metástasis pleurales (pulmón, mama, linfoma, ovario) o [mesotelioma](../../enfermedades/mesotelioma-pleural/).
 - **Sospecha de [tuberculosis](../../enfermedades/tuberculosis/) pleural**.
@@ -41,7 +41,7 @@ Entre el pulmón y la pared del tórax hay dos finas membranas, la **pleura** vi
 ## Cómo es, paso a paso
 
 1. Te sientas en el borde de la cama, **inclinado hacia delante** y apoyado sobre una mesa con almohadas. Si no puedes sentarte, se hace tumbado de lado.
-2. Con la **ecografía** se localiza el líquido y se marca el punto de punción, habitualmente en la espalda o el costado, **por encima del borde superior de una costilla** (por debajo de cada costilla discurren los vasos y nervios intercostales). La ecografía reduce de forma importante el riesgo de neumotórax y de punción fallida (ver [ecografía torácica](../ecografia-toracica/)).
+2. Con la **ecografía** se localiza el líquido y se marca el punto de punción, habitualmente en la espalda o el costado, **por encima del borde superior de una costilla** (por debajo de cada costilla discurren los vasos y nervios intercostales). La ecografía reduce de forma importante el riesgo de neumotórax y de punción fallida (ver [ecografía torácica](../ecografia-toracica/)), y la declaración de la BTS sobre procedimientos pleurales (2023) la considera la práctica habitual para cualquier punción.
 3. Se desinfecta la piel y se inyecta **anestesia local**: es lo que más se nota, un pinchazo y escozor durante unos segundos.
 4. Se introduce la aguja o un catéter fino hasta el líquido y se extrae con una jeringa o por un sistema de drenaje.
 5. Si es una evacuación, el líquido sale lentamente. **Es normal notar tos o tirantez** en el pecho al final, porque el pulmón se reexpande. Avisa si notas dolor intenso, mucha tos, mareo o falta de aire: la prueba se para.
@@ -112,7 +112,7 @@ La citología del líquido detecta el cáncer en alrededor del **60 %** de los d
 | **Toracoscopia médica** (pleuroscopia) | Con sedación y anestesia local, por una incisión de 1 cm se introduce una cámara | Muy alta (más del **90 %**) | Permite biopsias dirigidas y **pleurodesis con talco** en el mismo acto; ingreso de 1-3 días |
 | **Videotoracoscopia quirúrgica (VATS)** | Con anestesia general, en quirófano | Muy alta | Permite además liberar tabiques (empiemas) o hacer pleurodesis y otras intervenciones |
 
-Tras una toracoscopia se deja un **[drenaje torácico](../../tratamientos/drenaje-toracico-y-pleurodesis/)** durante unos días. En derrames malignos que se reproducen, se puede colocar a la vez un **catéter pleural tunelizado** para drenar el líquido en casa.
+Tras una toracoscopia se deja un **[drenaje torácico](../../tratamientos/drenaje-toracico-y-pleurodesis/)** durante unos días. En derrames malignos que se reproducen, se puede colocar a la vez un **catéter pleural tunelizado** para drenar el líquido en casa. En los derrames **benignos** que se repiten, una declaración internacional de las sociedades de broncoscopia y neumología intervencionista (WABIP/AABIP, 2026) considera la toracoscopia con talco una opción equivalente al talco por drenaje, y prefiere la toracoscopia médica a la cirugía cuando hace falta biopsiar una sospecha de tuberculosis pleural.
 
 ## Riesgos
 
@@ -169,3 +169,6 @@ Qué significa: es un exudado con células tumorales. Se completará con [TC de 
 4. Bertoglio P, Brandolini J, Rabanus L, et al. ERS/EACTS statement on the management of malignant pleural effusions. *Eur Respir J*. 2018;52:1800349.
 5. Feller-Kopman D, Light R. Pleural disease. *N Engl J Med*. 2018;378:740-51.
 6. MedlinePlus. [Toracocentesis](https://medlineplus.gov/spanish/ency/article/003420.htm).
+7. Asciak R, Bedawi EO, Bhatnagar R, et al. British Thoracic Society Clinical Statement on pleural procedures. *Thorax*. 2023;78(Suppl 3):s43-s68.
+8. Sundaralingam A, Grabczak EM, Burra P, et al. ERS statement on benign pleural effusions in adults. *Eur Respir J*. 2024;64(6):2302307. [doi:10.1183/13993003.02307-2023](https://doi.org/10.1183/13993003.02307-2023).
+9. World Association for Bronchology and Interventional Pulmonology, American Association for Bronchology and Interventional Pulmonology. WABIP/AABIP statement on therapeutic indications of medical thoracoscopy for benign pleural disease. *Eur Respir Rev*. 2026;35(180):250327. [doi:10.1183/16000617.0327-2025](https://doi.org/10.1183/16000617.0327-2025).

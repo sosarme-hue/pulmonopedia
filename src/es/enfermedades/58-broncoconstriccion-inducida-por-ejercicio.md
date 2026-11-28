@@ -36,7 +36,7 @@ Por eso el pico de broncoconstricción se produce **después** del esfuerzo, no 
 - En **deportistas de élite** las cifras son mayores: en torno al **30-50 %** en esquí de fondo, natación y otros deportes de resistencia o de invierno, según la revisión de la ERS y la EAACI (Carlsen y colaboradores, *Allergy*, 2008).
 - En los **Juegos Olímpicos** el asma y la BIE son de las enfermedades crónicas más frecuentes entre los atletas, y paradójicamente los deportistas con asma confirmada obtienen una proporción de medallas igual o mayor que el resto.
 - En niños es frecuente que el ejercicio (correr, jugar) sea el **primer desencadenante** que se nota del asma. Ver [asma infantil](../asma-infantil/).
-- En España no hay un estudio poblacional reciente específico de BIE; la **GEMA 5.4** (2024) recoge las cifras internacionales.
+- En España no hay un estudio poblacional reciente específico de BIE; la **GEMA 5.5** (2025) recoge las cifras internacionales.
 
 ## Tipos y situaciones especiales
 
@@ -116,7 +116,7 @@ Para que la prueba sea válida hay que **no usar** ciertos fármacos antes, siem
 
 | Opción | Cómo se usa | Comentarios |
 |---|---|---|
-| **Budesonida-formoterol a demanda** (dosis baja) | Una inhalación antes del ejercicio y cuando haya síntomas | Opción preferente en GINA 2024-2025 para el asma leve, incluida la BIE; aporta corticoide y reduce las crisis. Ver [inhaladores combinados](../../farmacos/terapia-doble-y-triple-inhalada/) |
+| **Budesonida-formoterol a demanda** (dosis baja) | Una inhalación antes del ejercicio y cuando haya síntomas | Opción preferente en GINA 2024-2026 para el asma leve, incluida la BIE; aporta corticoide y reduce las crisis. Ver [inhaladores combinados](../../farmacos/terapia-doble-y-triple-inhalada/) |
 | **Salbutamol o terbutalina** (SABA) | 5-20 minutos antes del ejercicio | Protege 2-4 horas; si se necesita casi a diario, el asma no está controlada. Ver [broncodilatadores de acción corta](../../farmacos/broncodilatadores-de-accion-corta/) |
 | **Corticoide inhalado de mantenimiento** | Diario | Base del tratamiento si hay asma; reduce la BIE tras 2-4 semanas. Ver [corticoides inhalados](../../farmacos/corticoides-inhalados/) |
 | **Montelukast** | Comprimido diario o 2 horas antes | Alternativa; no produce tolerancia, pero tiene advertencia por efectos neuropsiquiátricos (pesadillas, cambios de humor). Ver montelukast y antileucotrienos |
@@ -185,8 +185,8 @@ La BIE es **benigna** si se trata: la gran mayoría de las personas puede hacer 
 
 **Guías y documentos recientes (2022-2026)**
 
-8. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2025. [ginasthma.org](https://ginasthma.org/reports/)
-9. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/)
+8. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Actualización 2026 (mayo de 2026). [ginasthma.org](https://ginasthma.org/reports/)
+9. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/)
 10. World Anti-Doping Agency. The Prohibited List (edición anual vigente). [wada-ama.org](https://www.wada-ama.org/en/prohibited-list)
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

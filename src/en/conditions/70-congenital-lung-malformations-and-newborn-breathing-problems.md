@@ -198,5 +198,6 @@ There is no cure, but with treatment people can lead full lives:
 9. Trang H, et al. Guidelines for diagnosis and management of congenital central hypoventilation syndrome. *Orphanet J Rare Dis*. 2020;15:252.
 10. Spanish Society of Neonatology (SENeo). Neonatology protocols. Current edition.
 11. MedlinePlus. Neonatal respiratory distress syndrome (Medical Encyclopedia).
+12. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1):110766.
 
 *Sources reviewed and updated in November 2026.*

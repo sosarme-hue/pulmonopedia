@@ -137,7 +137,7 @@ Most people can **stop oxygen**, walk, travel and resume many activities; some r
 2. Chambers DC, et al. The International Thoracic Organ Transplant Registry of the ISHLT: thirty-sixth adult lung and heart-lung transplantation report, 2019. *J Heart Lung Transplant*. 2019;38:1042-55.
 3. Humbert M, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. *Eur Heart J*. 2022;43:3618-731.
 4. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-e47.
-5. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Prevention, Diagnosis and Management of COPD. 2025 report.
+5. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Prevention, Diagnosis and Management of COPD. 2026 report; 2027 report presented in November 2026.
 6. Verleden GM, et al. Chronic lung allograft dysfunction: definition, diagnostic criteria, and approaches to treatment. A consensus report from the Pulmonary Council of the ISHLT. *J Heart Lung Transplant*. 2019;38:493-503.
 7. Ramos KJ, et al. Lung transplant referral for individuals with cystic fibrosis: Cystic Fibrosis Foundation consensus guidelines. *J Cyst Fibros*. 2019;18:321-33.
 8. Organización Nacional de Trasplantes (Spanish National Transplant Organisation). Annual lung donation and transplant activity reports. Madrid: ONT.

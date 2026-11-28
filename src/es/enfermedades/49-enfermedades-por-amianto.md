@@ -137,8 +137,8 @@ El cáncer de pulmón y el mesotelioma se tratan según su tipo y estadio, con c
 
 ## Prevención
 
-- **No manipules materiales con amianto** por tu cuenta. En España, la retirada solo pueden hacerla **empresas inscritas en el Registro de Empresas con Riesgo por Amianto (RERA)**, con un plan de trabajo aprobado, según el **Real Decreto 396/2006**.
-- La **Directiva (UE) 2023/2668** rebajó el límite de exposición profesional de 0,1 a **0,01 fibras/cm³**, aplicable desde el 21 de diciembre de 2025, y obliga a medir con microscopía electrónica a partir de 2029.
+- **No manipules materiales con amianto** por tu cuenta. En España, la retirada solo pueden hacerla **empresas inscritas en el Registro de Empresas con Riesgo por Amianto (RERA)**, con un plan de trabajo aprobado, según el **Real Decreto 847/2026**, que en octubre de 2026 sustituyó al Real Decreto 396/2006.
+- La **Directiva (UE) 2023/2668** rebajó el límite de exposición profesional de 0,1 a **0,01 fibras/cm³**, aplicable desde el 21 de diciembre de 2025, y obliga a medir con microscopía electrónica a partir de 2029. España la ha incorporado con el Real Decreto 847/2026, que fija ese mismo límite de 0,01 fibras/cm³.
 - La **Ley 7/2022 de residuos y suelos contaminados** obliga a los ayuntamientos a elaborar un censo de instalaciones y emplazamientos con amianto y un calendario para su retirada, con prioridad para los lugares más sensibles.
 - Si vas a hacer obras en un edificio anterior a 2002, pregunta si hay amianto antes de empezar.
 - **Dejar de fumar** es la medida individual más eficaz para reducir el riesgo de cáncer de pulmón en las personas expuestas.
@@ -180,7 +180,7 @@ El **cribado del cáncer de pulmón con TC de baja dosis** puede ser útil en pe
 4. Directiva (UE) 2023/2668 del Parlamento Europeo y del Consejo, de 22 de noviembre de 2023, sobre la protección de los trabajadores contra los riesgos relacionados con la exposición al amianto durante el trabajo. [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2668/oj).
 5. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-47.
 6. Roberts M, et al. British Thoracic Society guideline for pleural disease. *Thorax*. 2023;78:s1-42.
-7. Real Decreto 396/2006, de 31 de marzo, por el que se establecen las disposiciones mínimas de seguridad y salud aplicables a los trabajos con riesgo de exposición al amianto. BOE.
+7. Real Decreto 847/2026, de 21 de octubre, por el que se establecen las disposiciones mínimas de seguridad y salud aplicables a los trabajos con riesgo de exposición al amianto (deroga el Real Decreto 396/2006). [BOE-A-2026-22081](https://www.boe.es/boe/dias/2026/10/23/pdfs/BOE-A-2026-22081.pdf).
 8. Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular. BOE.
 9. Ley 21/2022, de 19 de octubre, de creación de un fondo de compensación para las víctimas del amianto. BOE.
 10. Hammond EC, Selikoff IJ, Seidman H. Asbestos exposure, cigarette smoking and death rates. *Ann N Y Acad Sci*. 1979;330:473-90.

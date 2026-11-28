@@ -32,7 +32,7 @@ En la tos aguda de personas por lo demás sanas, varios estudios en atención pr
 
 ## Cuándo sí importa el color
 
-- **EPOC**: el cambio a flemas **purulentas** (verdes) es uno de los tres criterios clásicos de Anthonisen (1987), junto con más ahogo y más cantidad de esputo. En un estudio de Stockley y colaboradores (*Chest*, 2000), el esputo verde durante una agudización se asoció claramente a una carga bacteriana alta. La estrategia GOLD 2025 recomienda valorar antibiótico cuando aumenta la purulencia junto con más ahogo o más volumen de esputo. Ver [exacerbaciones de la EPOC](../../enfermedades/exacerbaciones-de-la-epoc/).
+- **EPOC**: el cambio a flemas **purulentas** (verdes) es uno de los tres criterios clásicos de Anthonisen (1987), junto con más ahogo y más cantidad de esputo. En un estudio de Stockley y colaboradores (*Chest*, 2000), el esputo verde durante una agudización se asoció claramente a una carga bacteriana alta. La estrategia GOLD 2026 recomienda valorar antibiótico cuando aumenta la purulencia junto con más ahogo o más volumen de esputo. Ver [exacerbaciones de la EPOC](../../enfermedades/exacerbaciones-de-la-epoc/).
 - **Bronquiectasias y fibrosis quística**: un cambio de color, de cantidad o de olor respecto a lo habitual suele indicar una infección que hay que tratar; la normativa SEPAR y la guía ERS piden recoger una muestra de esputo antes del antibiótico. Ver [fibrosis quística](../../enfermedades/fibrosis-quistica/).
 - **Tuberculosis**: la tos de más de 2-3 semanas con flemas, sobre todo con sangre, fiebre o sudores nocturnos, requiere un [análisis de esputo](../../diagnostico/analisis-de-esputo-y-microbiologia/).
 
@@ -57,10 +57,10 @@ En la tos aguda de personas por lo demás sanas, varios estudios en atención pr
 2. Butler CC, et al. Antibiotic prescribing for discoloured sputum in acute cough/lower respiratory tract infection. *Eur Respir J*. 2011;38:119-25.
 3. Stockley RA, et al. Relationship of sputum color to nature and outpatient management of acute exacerbations of COPD. *Chest*. 2000;117:1638-45.
 4. Anthonisen NR, et al. Antibiotic therapy in exacerbations of chronic obstructive pulmonary disease. *Ann Intern Med*. 1987;106:196-204.
-5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informe 2025.
+5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 6. NICE. *Cough (acute): antimicrobial prescribing* (NG120). Londres: NICE; 2019.
 7. Polverino E, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
 8. Martínez-García MA, et al. Normativa SEPAR: tratamiento de las bronquiectasias en el adulto. *Arch Bronconeumol*. 2018;54:88-98.
-9. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2025.
+9. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

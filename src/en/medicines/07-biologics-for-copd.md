@@ -35,7 +35,7 @@ Brand examples, purely as examples: Dupixent® (dupilumab) and Nucala® (mepoliz
 - **BOREAS** (Bhatt and colleagues, *N Engl J Med*, 2023): 939 people aged 40 to 80 with COPD, former or current smokers, with symptoms of chronic bronchitis, **eosinophils ≥ 300 cells/µL** and exacerbations despite triple therapy. Dupilumab reduced moderate or severe exacerbations by **30%**, improved **FEV₁** by about 80 mL at 12 weeks and improved quality of life and symptoms.
 - **NOTUS** (Bhatt and colleagues, *N Engl J Med*, 2024): with a similar design, it confirmed a **34%** reduction in exacerbations and improved lung function.
 
-It was the **first biologic** approved for COPD anywhere in the world. The **GOLD 2025** report includes it as an option for people with exacerbations despite triple therapy and eosinophils ≥ 300.
+It was the **first biologic** approved for COPD anywhere in the world. The **GOLD 2026** report includes it as an option for people with exacerbations despite triple therapy and eosinophils ≥ 300.
 
 ### Mepolizumab
 
@@ -44,7 +44,7 @@ It was the **first biologic** approved for COPD anywhere in the world. The **GOL
 
 ## Who they are for
 
-Based on the product information and the **GOLD 2025** report, a biologic is considered in people with COPD who meet **all** of the following:
+Based on the product information and the **GOLD 2026** report, a biologic is considered in people with COPD who meet **all** of the following:
 
 1. **Confirmed diagnosis** of COPD with [spirometry](../../diagnostico/espirometria/).
 2. Optimised inhaled treatment, generally **triple therapy** (corticosteroid + LABA + LAMA), or dual bronchodilation if a corticosteroid is unsuitable. See [combination inhalers](../terapia-doble-y-triple-inhalada/).
@@ -103,8 +103,8 @@ Medicines targeting **IL-33** are of interest because they might also help peopl
 
 ## Sources
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-2. Miravitlles M, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+2. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61:766-82.
 3. NICE. [Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)](https://www.nice.org.uk/guidance/ng115).
 4. Bhatt SP, et al. Dupilumab for COPD with type 2 inflammation indicated by eosinophil counts (BOREAS). *N Engl J Med*. 2023;389:205-14.
 5. Bhatt SP, et al. Dupilumab for COPD with blood eosinophil evidence of type 2 inflammation (NOTUS). *N Engl J Med*. 2024;390:2274-83.

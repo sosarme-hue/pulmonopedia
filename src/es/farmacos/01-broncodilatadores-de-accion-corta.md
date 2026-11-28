@@ -45,7 +45,7 @@ En los últimos años ha aparecido otra forma de rescate: el **inhalador combina
 
 Durante décadas el salbutamol fue el primer y a veces único tratamiento del asma leve. Eso ha cambiado:
 
-- Desde 2019, la **GINA** dejó de recomendar el tratamiento del asma con **SABA solo**, incluso en el asma leve. Las guías **GINA 2024 y 2025** y la **GEMA 5.4 (2024)** prefieren como rescate el **corticoide inhalado con formoterol** (pauta AIR o MART) o, si se usa salbutamol, que vaya siempre acompañado de un **corticoide inhalado de mantenimiento** o tomado a la vez.
+- Desde 2019, la **GINA** dejó de recomendar el tratamiento del asma con **SABA solo**, incluso en el asma leve. Las guías **GINA 2026** y la **GEMA 5.5 (2025)** prefieren como rescate el **corticoide inhalado con formoterol** (pauta AIR o MART) o, si se usa salbutamol, que vaya siempre acompañado de un **corticoide inhalado de mantenimiento** o tomado a la vez. Desde la **GINA 2026**, tampoco en los **niños de 6 a 11 años** se recomienda el salbutamol solo: incluso en el escalón 1, el rescate debe ser antiinflamatorio (con corticoide inhalado).
 - El motivo: el uso excesivo de salbutamol se asocia a **más crisis graves y más mortalidad**. En el programa **SABINA**, el estudio sueco de Nwaru y colaboradores (*Eur Respir J*, 2020) encontró que usar **3 o más envases al año** se asociaba a un riesgo claramente mayor de exacerbaciones graves, y **11 o más envases**, a un aumento importante de la mortalidad.
 - El salbutamol sigue siendo un fármaco **imprescindible en las [crisis de asma](../../guias-de-actuacion/crisis-de-asma/)**, en dosis repetidas con [cámara espaciadora](../../tratamientos/camaras-espaciadoras-y-nebulizadores/) o nebulizado, junto con corticoides sistémicos.
 - **Antes del ejercicio**, en la [broncoconstricción inducida por el ejercicio](../../enfermedades/broncoconstriccion-inducida-por-ejercicio/), 5-15 minutos antes.
@@ -54,7 +54,7 @@ El ipratropio tiene un papel menor en el asma: se añade al salbutamol en las **
 
 ### EPOC
 
-En la EPOC los broncodilatadores de acción corta se usan **como rescate** en todas las fases, pero el tratamiento de base son los broncodilatadores de acción larga ([LABA](../agonistas-beta2-de-accion-larga/) y [LAMA](../antimuscarinicos-de-accion-larga/)), según **GOLD 2025** y **GesEPOC**. En las [agudizaciones de la EPOC](../../guias-de-actuacion/agudizacion-de-la-epoc/), el salbutamol con o sin ipratropio es el broncodilatador de primera elección. Si la persona ya toma un LAMA (tiotropio, por ejemplo), se suele evitar el ipratropio de forma regular y se usa salbutamol como rescate.
+En la EPOC los broncodilatadores de acción corta se usan **como rescate** en todas las fases, pero el tratamiento de base son los broncodilatadores de acción larga ([LABA](../agonistas-beta2-de-accion-larga/) y [LAMA](../antimuscarinicos-de-accion-larga/)), según **GOLD 2026** y **GesEPOC**. En las [agudizaciones de la EPOC](../../guias-de-actuacion/agudizacion-de-la-epoc/), el salbutamol con o sin ipratropio es el broncodilatador de primera elección. Si la persona ya toma un LAMA (tiotropio, por ejemplo), se suele evitar el ipratropio de forma regular y se usa salbutamol como rescate.
 
 ### Otros usos
 
@@ -120,10 +120,10 @@ Con **cámara espaciadora** la técnica es más sencilla y llega más fármaco a
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/). 2025.
-2. GEMA 5.4. Guía Española para el Manejo del Asma. SEPAR y otras sociedades. 2024. [gemasma.com](https://www.gemasma.com/).
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-4. Miravitlles M, et al. Guía española de la EPOC (GesEPOC) 2021. Actualización del tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/). 2026.
+2. GEMA 5.5. Guía Española para el Manejo del Asma. SEPAR y otras sociedades. 2025. [gemasma.com](https://www.gemasma.com/).
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+4. Miravitlles M, et al. Actualización 2025 de la Guía Española de la EPOC (GesEPOC): tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2025;61:766-82.
 5. Nwaru BI, et al. Overuse of short-acting β2-agonists in asthma is associated with increased risk of exacerbation and mortality: a nationwide cohort study of the global SABINA programme. *Eur Respir J*. 2020;55:1901872.
 6. Papi A, et al. Albuterol-budesonide fixed-dose combination rescue inhaler for asthma (MANDALA). *N Engl J Med*. 2022;386:2071-83.
 7. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de salbutamol, terbutalina y bromuro de ipratropio](https://cima.aemps.es/).

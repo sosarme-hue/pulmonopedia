@@ -49,7 +49,7 @@ It starts working from the first day, but its full effect on asthma control is j
 
 Guidelines agree: **[inhaled corticosteroids](../corticoides-inhalados/) are the reference anti-inflammatory treatment** and montelukast is a second-line option. In head-to-head trials, inhaled corticosteroids improve lung function and symptoms more and, above all, **prevent more attacks**. The Cochrane review by Chauhan and Ducharme (2012) found that, used alone, leukotriene antagonists carried a **risk of attacks needing oral steroids about 50% higher** than low-dose inhaled corticosteroids.
 
-According to **GINA 2024-2025**, **BTS/NICE/SIGN 2024** and the Spanish **GEMA 5.4 (2024)**, montelukast has these roles:
+According to **GINA 2026**, **BTS/NICE/SIGN 2024** and the Spanish **GEMA 5.5 (2025)**, montelukast has these roles:
 
 - An **alternative** to inhaled corticosteroids at step 2 when someone cannot or will not use inhalers, accepting that it is less effective.
 - An **add-on** to inhaled corticosteroids at steps 3-4, although in adults adding a [long-acting beta-2 agonist](../agonistas-beta2-de-accion-larga/) in a [combination inhaler](../terapia-doble-y-triple-inhalada/) is usually preferred. The 2024 BTS/NICE/SIGN guideline places LTRA as an option after MART in adults.
@@ -126,8 +126,8 @@ Pregnancy registry data show no increase in birth defects. It can be continued i
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2024 and 2025 reports. [ginasthma.org](https://ginasthma.org/reports/).
-2. GEMA 5.4. *Spanish Guideline on the Management of Asthma*. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2026 report. [ginasthma.org](https://ginasthma.org/reports/).
+2. GEMA 5.5. *Spanish Guideline on the Management of Asthma*. 2025. [gemasma.com](https://www.gemasma.com/).
 3. BTS/NICE/SIGN. *Asthma: diagnosis, monitoring and chronic asthma management* (NG245). 2024. [NICE](https://www.nice.org.uk/guidance/ng245).
 4. Chauhan BF, Ducharme FM. Anti-leukotriene agents compared to inhaled corticosteroids in the management of recurrent and/or chronic asthma in adults and children. *Cochrane Database Syst Rev*. 2012;(5):CD002314.
 5. FDA. FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair). March 2020. [fda.gov](https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug).

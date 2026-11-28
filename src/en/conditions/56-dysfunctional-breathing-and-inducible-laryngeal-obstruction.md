@@ -190,8 +190,8 @@ The outlook is **good**: most people improve a great deal with breathing retrain
 
 **Recent guidelines and documents (2022-2026)**
 
-8. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/reports/). Chapter on difficult-to-treat asthma and differential diagnosis.
-9. GEMA 5.4. Guía Española para el Manejo del Asma [Spanish Guideline on the Management of Asthma]. [gemasma.com](https://www.gemasma.com/). 2024.
+8. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026](https://ginasthma.org/reports/). Chapter on difficult-to-treat asthma and differential diagnosis.
+9. GEMA 5.5. Guía Española para el Manejo del Asma [Spanish Guideline on the Management of Asthma]. [gemasma.com](https://www.gemasma.com/). 2025.
 10. BTS, NICE and SIGN. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
 
 *Sources reviewed and updated in November 2026.*

@@ -30,7 +30,7 @@ En personas con [EPOC](../../enfermedades/epoc/) avanzada, [síndrome de obesida
 - **94-98 %** para la mayoría de los pacientes con enfermedad aguda.
 - **88-92 %** para quienes tienen **riesgo de retener dióxido de carbono** (hipercapnia): más oxígeno del necesario puede empeorarles.
 
-La estrategia GOLD 2025 recomienda también una saturación del **88-92 %** durante las agudizaciones de la EPOC. Si tienes [oxigenoterapia domiciliaria](../../tratamientos/oxigenoterapia-domiciliaria/), pregunta a tu neumólogo cuál es **tu** cifra habitual y a partir de cuál debes consultar. En el asma, GINA 2025 fija como objetivo en una crisis el 93-95 % en adultos y el 94-98 % en niños.
+La estrategia GOLD 2026 recomienda también una saturación del **88-92 %** durante las agudizaciones de la EPOC. Si tienes [oxigenoterapia domiciliaria](../../tratamientos/oxigenoterapia-domiciliaria/), pregunta a tu neumólogo cuál es **tu** cifra habitual y a partir de cuál debes consultar. En el asma, GINA 2026 fija como objetivo en una crisis el 93-95 % en adultos y el 94-98 % en niños.
 
 ## Cómo medirla bien
 
@@ -61,8 +61,8 @@ La única forma exacta de medir el oxígeno y el dióxido de carbono en sangre e
 
 1. O'Driscoll BR, et al. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
 2. Sjoding MW, et al. Racial bias in pulse oximetry measurement. *N Engl J Med*. 2020;383:2477-8.
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informe 2025.
-4. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2025.
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
+4. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 5. U.S. Food and Drug Administration. *Pulse oximeters for medical purposes: non-clinical and clinical performance testing, labeling, and premarket submission recommendations*. Borrador de guía, enero de 2025.
 6. NHS England. *COVID Oximetry @home*. 2020-2021.
 7. Department of Health and Social Care. *Equity in medical devices: independent review. Final report*. Londres; 2024.

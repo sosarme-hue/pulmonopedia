@@ -237,4 +237,4 @@ The test is stopped before exhaustion if **chest pain, a fall in blood pressure,
 7. Mehra MR, Canter CE, Hannan MM, et al. The 2016 International Society for Heart Lung Transplantation listing criteria for heart transplantation: a 10-year update. *J Heart Lung Transplant*. 2016;35:1-23.
 8. Older P, Smith R, Courtney P, Hone R. Preoperative evaluation of cardiac failure and ischemia in elderly patients by cardiopulmonary exercise testing. *Chest*. 1993;104:701-4.
 9. Kaminsky LA, Arena R, Myers J. Reference standards for cardiorespiratory fitness measured with cardiopulmonary exercise testing: data from the Fitness Registry and the Importance of Exercise National Database. *Mayo Clin Proc*. 2015;90:1515-23.
-10. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report. [goldcopd.org](https://goldcopd.org/).
+10. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report. [goldcopd.org](https://goldcopd.org/).

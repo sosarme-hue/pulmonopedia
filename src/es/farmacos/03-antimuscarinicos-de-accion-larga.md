@@ -48,9 +48,9 @@ El antimuscarínico de acción corta es el **bromuro de ipratropio**, que se tra
 
 ### EPOC
 
-Los LAMA son, junto con los [LABA](../agonistas-beta2-de-accion-larga/), la **base del tratamiento farmacológico** de la EPOC, según **GOLD 2025** y **GesEPOC 2021**:
+Los LAMA son, junto con los [LABA](../agonistas-beta2-de-accion-larga/), la **base del tratamiento farmacológico** de la EPOC, según **GOLD 2026** y **GesEPOC 2025**:
 
-- En la EPOC con pocos síntomas, un **LAMA en monoterapia** es una buena opción. Previene las agudizaciones algo mejor que un LABA: en el ensayo **POET-COPD** (Vogelmeier y colaboradores, *N Engl J Med*, 2011), el tiotropio retrasó la primera agudización y redujo su número un 17 % frente al salmeterol.
+- En la EPOC con pocos síntomas, un **LAMA en monoterapia** es una buena opción; el informe GOLD 2027, presentado en noviembre de 2026, lo sitúa como tratamiento inicial preferido en el grupo A. Previene las agudizaciones algo mejor que un LABA: en el ensayo **POET-COPD** (Vogelmeier y colaboradores, *N Engl J Med*, 2011), el tiotropio retrasó la primera agudización y redujo su número un 17 % frente al salmeterol.
 - En la mayoría de los pacientes con síntomas importantes se usa la **doble broncodilatación LAMA + LABA**.
 - Si persisten las agudizaciones y hay **eosinófilos altos**, se pasa a **triple terapia**.
 
@@ -58,7 +58,7 @@ El gran ensayo **UPLIFT** (Tashkin y colaboradores, *N Engl J Med*, 2008), con c
 
 ### Asma
 
-En el [asma](../../enfermedades/asma/), el **tiotropio en Respimat** está autorizado como tratamiento añadido en adultos y niños a partir de 6 años con asma no controlada pese al corticoide inhalado y el LABA (escalones 4-5 de **GINA 2025** y escalones 5-6 de **GEMA 5.4**). En los ensayos **PrimoTinA-asthma** (Kerstjens y colaboradores, *N Engl J Med*, 2012), mejoró la función pulmonar y redujo un 21 % el riesgo de crisis grave. También hay inhaladores de **triple terapia** autorizados para el asma (beclometasona/formoterol/glicopirronio y mometasona/indacaterol/glicopirronio). Se valoran antes de los [biológicos](../biologicos-del-asma/) en el [asma grave](../../enfermedades/asma-grave/).
+En el [asma](../../enfermedades/asma/), el **tiotropio en Respimat** está autorizado como tratamiento añadido en adultos y niños a partir de 6 años con asma no controlada pese al corticoide inhalado y el LABA (escalones 4-5 de **GINA 2026** y escalones 5-6 de **GEMA 5.5**). En los ensayos **PrimoTinA-asthma** (Kerstjens y colaboradores, *N Engl J Med*, 2012), mejoró la función pulmonar y redujo un 21 % el riesgo de crisis grave. También hay inhaladores de **triple terapia** autorizados para el asma (beclometasona/formoterol/glicopirronio y mometasona/indacaterol/glicopirronio). Se valoran antes de los [biológicos](../biologicos-del-asma/) en el [asma grave](../../enfermedades/asma-grave/).
 
 ### Otros usos
 
@@ -118,10 +118,10 @@ Revisa tu técnica en la consulta o la farmacia, y consulta [inhaladores y técn
 
 ## Fuentes
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-2. Miravitlles M, et al. Guía española de la EPOC (GesEPOC) 2021. Actualización del tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2022;58:69-81.
-3. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-4. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+2. Miravitlles M, et al. Actualización 2025 de la Guía Española de la EPOC (GesEPOC): tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2025;61:766-82.
+3. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+4. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
 5. Tashkin DP, et al. A 4-year trial of tiotropium in chronic obstructive pulmonary disease (UPLIFT). *N Engl J Med*. 2008;359:1543-54.
 6. Vogelmeier C, et al. Tiotropium versus salmeterol for the prevention of exacerbations of COPD (POET-COPD). *N Engl J Med*. 2011;364:1093-103.
 7. Wise RA, et al. Tiotropium Respimat inhaler and the risk of death in COPD (TIOSPIR). *N Engl J Med*. 2013;369:1491-501.

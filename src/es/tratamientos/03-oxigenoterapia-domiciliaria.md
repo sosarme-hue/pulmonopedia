@@ -34,7 +34,7 @@ La oxigenoterapia domiciliaria es uno de los pocos tratamientos que han demostra
 | **LOTT** (*N Engl J Med*, 2016), 738 personas | Oxígeno frente a no oxígeno en EPOC con **desaturación moderada** (saturación en reposo del 89-93 % o desaturación al esfuerzo) | **Sin beneficio** en supervivencia ni en ingresos |
 | **INOX** (*N Engl J Med*, 2020), 243 personas | Oxígeno nocturno frente a placebo en EPOC con **desaturación solo nocturna** | **Sin beneficio** en supervivencia ni en necesidad de oxígeno continuo |
 
-En resumen: **más horas, más beneficio** en quien tiene hipoxemia grave; **ningún beneficio demostrado** en quien solo tiene desaturación moderada, solo durante el esfuerzo o solo por la noche. Por eso las guías (GOLD 2025, GesEPOC, normativa SEPAR de 2014 y guía BTS de oxigenoterapia domiciliaria de 2015) son estrictas con las indicaciones.
+En resumen: **más horas, más beneficio** en quien tiene hipoxemia grave; **ningún beneficio demostrado** en quien solo tiene desaturación moderada, solo durante el esfuerzo o solo por la noche. Por eso las guías (GOLD 2026-2027, GesEPOC 2025, normativa SEPAR de 2014 y guía BTS de oxigenoterapia domiciliaria de 2015) son estrictas con las indicaciones.
 
 En otras enfermedades (como la [fibrosis pulmonar](../../enfermedades/fibrosis-pulmonar-idiopatica/), la fibrosis quística o la hipertensión pulmonar) las indicaciones se han **extrapolado** de la EPOC, porque no hay ensayos equivalentes. En la fibrosis pulmonar con desaturación al esfuerzo, el ensayo **AmbOx** (Visca y colaboradores, *Lancet Respir Med*, 2018) mostró que el oxígeno portátil mejoraba la calidad de vida y el ahogo durante la actividad.
 
@@ -117,5 +117,5 @@ El equipo se elige según el **flujo necesario** y, sobre todo, según **cuánto
 7. Ortega Ruiz F, Díaz Lobato S, Galdiz Iturri JB, et al. Normativa SEPAR: oxigenoterapia continua domiciliaria. *Arch Bronconeumol*. 2014;50:185-200.
 8. Hardinge M, Annandale J, Bourne S, et al. British Thoracic Society guidelines for home oxygen use in adults. *Thorax*. 2015;70(Suppl 1):i1-43.
 9. Jacobs SS, Krishnan JA, Lederer DJ, et al. Home oxygen therapy for adults with chronic lung disease. An official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2020;202:e121-41.
-10. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Informe 2025. [goldcopd.org](https://goldcopd.org/).
-11. Miravitlles M, Calle M, Molina J, et al. Guía española de la EPOC (GesEPOC) 2021: tratamiento farmacológico actualizado de la EPOC estable. *Arch Bronconeumol*. 2022;58:69-81.
+10. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Informe 2026; informe 2027 presentado en noviembre de 2026. [goldcopd.org](https://goldcopd.org/).
+11. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82.

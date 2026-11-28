@@ -68,7 +68,7 @@ According to the WHO, seasonal flu causes around **a billion cases** worldwide e
 4. Centers for Disease Control and Prevention (CDC). [Similarities and differences between flu and COVID-19](https://www.cdc.gov/flu/symptoms/flu-vs-covid19.html).
 5. European Centre for Disease Prevention and Control (ECDC). *Seasonal influenza* and *COVID-19*: information for professionals.
 6. Spanish Ministry of Health and UK Health Security Agency. Flu and COVID-19 vaccination recommendations, current season.
-7. Global Initiative for Asthma (GINA). 2025 report.
+7. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 8. MedlinePlus. [Flu](https://medlineplus.gov/flu.html).
 
 *Sources reviewed and updated in November 2026.*

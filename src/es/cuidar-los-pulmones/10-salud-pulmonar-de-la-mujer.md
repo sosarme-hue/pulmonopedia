@@ -36,7 +36,7 @@ Por eso hasta **dos de cada tres embarazadas** notan algo de **falta de aire fis
 
 ### El asma en el embarazo
 
-La regla clásica (Schatz y colaboradores, años ochenta) dice que en el embarazo el asma **mejora en un tercio** de las mujeres, **empeora en otro tercio** y no cambia en el resto. Las crisis son más frecuentes entre las semanas 24 y 36 y cuando se dejan los inhaladores. El asma mal controlada se asocia a **preeclampsia, parto prematuro y bajo peso al nacer**. La guía GINA 2025 es clara: los beneficios de tratar el asma activamente en el embarazo **superan con creces** los posibles riesgos de los fármacos habituales.
+La regla clásica (Schatz y colaboradores, años ochenta) dice que en el embarazo el asma **mejora en un tercio** de las mujeres, **empeora en otro tercio** y no cambia en el resto. Las crisis son más frecuentes entre las semanas 24 y 36 y cuando se dejan los inhaladores. El asma mal controlada se asocia a **preeclampsia, parto prematuro y bajo peso al nacer**. La guía GINA 2026 es clara: los beneficios de tratar el asma activamente en el embarazo **superan con creces** los posibles riesgos de los fármacos habituales.
 
 - Los [corticoides inhalados](../../farmacos/corticoides-inhalados/) (la budesonida es la que tiene más datos), los broncodilatadores y, cuando hacen falta, los corticoides orales se pueden usar.
 - **No suspendas el tratamiento** al saber que estás embarazada; revísalo con tu médico o matrona.
@@ -94,7 +94,7 @@ La mayoría de los inhaladores, los antihistamínicos habituales y muchos antibi
 
 ## Fuentes
 
-1. Global Initiative for Asthma. *Global strategy for asthma management and prevention, 2025 update*. GINA; 2025.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 2. Soriano JB, et al. Prevalencia y determinantes de la EPOC en España: EPISCAN II. *Arch Bronconeumol*. 2021;57:61-9.
 3. Schatz M, et al. The course of asthma during pregnancy, post partum, and with successive pregnancies: a prospective analysis. *J Allergy Clin Immunol*. 1988.
 4. Humbert M, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. *Eur Respir J*. 2023;61:2200879.
@@ -102,7 +102,7 @@ La mayoría de los inhaladores, los antihistamínicos habituales y muchos antibi
 6. Royal College of Obstetricians and Gynaecologists. *Reducing the risk of venous thromboembolism during pregnancy and the puerperium*. Green-top Guideline No. 37a. RCOG; 2015.
 7. MBRRACE-UK. *Saving Lives, Improving Mothers' Care*. Informes anuales de vigilancia, 2023-2024.
 8. Sociedad Española de Oncología Médica. *Las cifras del cáncer en España 2025*. SEOM; 2025.
-9. Global Initiative for Chronic Obstructive Lung Disease. *GOLD 2025 report*. GOLD; 2025.
+9. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 10. MedlinePlus. [Asma](https://medlineplus.gov/spanish/asthma.html).
 
 *Fuentes revisadas en noviembre de 2026.*

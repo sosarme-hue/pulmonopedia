@@ -129,8 +129,8 @@ In **[alpha-1 antitrypsin deficiency](../../enfermedades/enfisema-y-deficit-de-a
 
 ## Sources
 
-1. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Prevention, Diagnosis and Management of COPD. 2025 report.
-2. Miravitlles M, et al. Guía española de la EPOC (GesEPOC). Actualización 2021. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Prevention, Diagnosis and Management of COPD. 2026 report; 2027 report presented in November 2026.
+2. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82.
 3. Slebos DJ, et al. Endobronchial valves for endoscopic lung volume reduction: best practice recommendations from expert panel on endoscopic lung volume reduction. *Respiration*. 2017;93:138-50.
 4. National Emphysema Treatment Trial Research Group. A randomized trial comparing lung-volume-reduction surgery with medical therapy for severe emphysema. *N Engl J Med*. 2003;348:2059-73.
 5. National Emphysema Treatment Trial Research Group. Patients at high risk of death after lung-volume-reduction surgery. *N Engl J Med*. 2001;345:1075-83.

@@ -32,7 +32,7 @@ En el [asma](../../enfermedades/asma/), los corticoides inhalados han cambiado l
 
 ## Principios activos y dosis
 
-Los corticoides inhalados se clasifican por **dosis diaria baja, media o alta**. La equivalencia depende del fármaco y del dispositivo. Esta tabla resume las dosis diarias para **adultos y adolescentes** según la **GINA 2025** (orientativas):
+Los corticoides inhalados se clasifican por **dosis diaria baja, media o alta**. La equivalencia depende del fármaco y del dispositivo. Esta tabla resume las dosis diarias para **adultos y adolescentes** según la **GINA 2026** (orientativas):
 
 | Corticoide inhalado | Dosis baja (µg/día) | Dosis media (µg/día) | Dosis alta (µg/día) |
 |---|---|---|---|
@@ -44,7 +44,7 @@ Los corticoides inhalados se clasifican por **dosis diaria baja, media o alta**.
 | Propionato de fluticasona (polvo seco o cartucho) | 100-250 | >250-500 | >500 |
 | Furoato de mometasona (polvo seco) | 200 | — | 400 |
 
-Los niños usan dosis menores; la [GEMA 5.4](../../guias-de-actuacion/asma-en-el-nino/) y la GINA tienen tablas pediátricas propias. La mayor parte del beneficio se obtiene con **dosis bajas o medias**: subir a dosis altas aporta poco más eficacia y más efectos adversos.
+Los niños usan dosis menores; la [GEMA 5.5](../../guias-de-actuacion/asma-en-el-nino/) y la GINA tienen tablas pediátricas propias. La mayor parte del beneficio se obtiene con **dosis bajas o medias**: subir a dosis altas aporta poco más eficacia y más efectos adversos.
 
 Ejemplos de marcas en España, solo como ejemplo: Pulmicort® (budesonida), Becotide® o Qvar® (beclometasona), Flixotide® (propionato de fluticasona), Alvesco® (ciclesonida). Muchos se usan en **inhaladores combinados** con un LABA o en triple terapia: ver [inhaladores combinados](../terapia-doble-y-triple-inhalada/). La **budesonida** y la **fluticasona** existen también en **suspensión para nebulizar**, útil en niños pequeños.
 
@@ -54,8 +54,8 @@ Ejemplos de marcas en España, solo como ejemplo: Pulmicort® (budesonida), Beco
 
 Son el **pilar del tratamiento del asma** en todas sus fases:
 
-- Según la **GINA 2025**, **todas las personas adolescentes y adultas con asma** deben recibir un tratamiento que contenga corticoide inhalado, y no solo salbutamol. En el asma leve, la opción preferida es la **budesonida/formoterol a demanda** (pauta AIR); en el resto, corticoide inhalado diario, con o sin LABA.
-- La **GEMA 5.4 (2024)** recomienda corticoide inhalado a dosis bajas desde el asma intermitente con factores de riesgo y el asma persistente leve, solo o en combinación con formoterol a demanda.
+- Según la **GINA 2026**, **todas las personas adolescentes y adultas con asma** deben recibir un tratamiento que contenga corticoide inhalado, y no solo salbutamol. En el asma leve, la opción preferida es la **budesonida/formoterol a demanda** (pauta AIR); en el resto, corticoide inhalado diario, con o sin LABA.
+- La **GEMA 5.5 (2025)** recomienda corticoide inhalado a dosis bajas desde el asma intermitente con factores de riesgo y el asma persistente leve, solo o en combinación con formoterol a demanda.
 - En el asma no controlada se añade un [LABA](../agonistas-beta2-de-accion-larga/) antes de subir la dosis de corticoide.
 - En el [asma grave](../../enfermedades/asma-grave/), dosis altas con LABA y LAMA y, si no basta, [biológicos](../biologicos-del-asma/).
 
@@ -63,7 +63,7 @@ Ver la [guía de actuación del asma en el adulto](../../guias-de-actuacion/asma
 
 ### EPOC
 
-En la [EPOC](../../enfermedades/epoc/), el corticoide inhalado **no es el tratamiento de base**. Según **GOLD 2025** y **GesEPOC**, se añade a la doble broncodilatación (triple terapia) cuando hay:
+En la [EPOC](../../enfermedades/epoc/), el corticoide inhalado **no es el tratamiento de base**. Según **GOLD 2026** y **GesEPOC**, se añade a la doble broncodilatación (triple terapia) cuando hay:
 
 - **agudizaciones** frecuentes (2 o más moderadas, o 1 que requirió ingreso, en el último año) **y eosinófilos en sangre ≥ 300 células/µL**; se considera también con 100-300 si hay agudizaciones;
 - **asma asociada** a la EPOC.
@@ -126,10 +126,10 @@ A dosis bajas y medias, los corticoides inhalados son **mucho más seguros** que
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-2. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/).
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-4. Miravitlles M, et al. Guía española de la EPOC (GesEPOC) 2021. Actualización del tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+4. Miravitlles M, et al. Actualización 2025 de la Guía Española de la EPOC (GesEPOC): tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2025;61:766-82.
 5. Suissa S, et al. Low-dose inhaled corticosteroids and the prevention of death from asthma. *N Engl J Med*. 2000;343:332-6.
 6. Kelly HW, et al. Effect of inhaled glucocorticoids in childhood on adult height (CAMP). *N Engl J Med*. 2012;367:904-12.
 7. Agusti A, et al. Inhaled corticosteroids in COPD: friend or foe? *Eur Respir J*. 2018;52:1801219.

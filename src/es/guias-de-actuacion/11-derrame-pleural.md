@@ -1,6 +1,6 @@
 ---
 title: Guía de actuación: derrame pleural
-desc: Resumen práctico de la guía BTS 2023 y la normativa SEPAR sobre derrame pleural: cuándo puncionar, cómo interpretar el líquido (criterios de Light, pH, ADA), qué hacer ante una infección pleural o un derrame maligno, y cuándo ingresar o derivar.
+desc: Resumen práctico de la guía BTS 2023 (vigente) y la declaración ERS 2024 sobre derrame pleural: cuándo puncionar, cómo interpretar el líquido (Light, pH, ADA), infección pleural, derrame maligno y cuándo ingresar o derivar.
 img: guia-derrame
 img_alt: Radiografía de tórax con un derrame pleural
 img_pie: El derrame pleural es la acumulación de líquido entre el pulmón y la pared torácica; la ecografía guía hoy casi todos los procedimientos.
@@ -10,7 +10,7 @@ rel: enfermedades/derrame-pleural, diagnostico/toracocentesis-y-biopsia-pleural,
 ---
 **En resumen**
 
-- **Guía de referencia:** Guía de la British Thoracic Society (BTS) sobre enfermedad pleural de 2023; en España, la normativa SEPAR sobre diagnóstico y tratamiento del derrame pleural (2014), y la declaración ERS/ESTS de 2023 sobre infección pleural.
+- **Guía de referencia:** Guía de la British Thoracic Society (BTS) sobre enfermedad pleural de 2023, que sigue siendo la versión vigente en 2026; la declaración ERS/ESTS de 2023 sobre infección pleural, la declaración ERS de 2024 sobre derrames pleurales benignos y, en España, la normativa SEPAR sobre derrame pleural (2014).
 - **Primer paso:** Confirmar el derrame con ecografía, buscar la causa por el contexto clínico y, salvo que sea claramente un trasudado por insuficiencia cardiaca, hacer una toracocentesis diagnóstica guiada por ecografía.
 - **Cuándo escalar:** Si el líquido es purulento o tiene un pH menor de 7,2 (drenaje torácico), si el derrame maligno se reproduce (catéter tunelizado o pleurodesis con talco) o si sigue sin diagnóstico tras dos análisis del líquido (biopsia pleural).
 - **Cuándo derivar o ir a urgencias:** Llama al **112** si hay falta de aire intensa, fiebre con mal estado general o dolor torácico con mareo; deriva a una unidad de pleura todo derrame sin causa clara, sospechoso de cáncer o que no mejora.
@@ -24,7 +24,8 @@ rel: enfermedades/derrame-pleural, diagnostico/toracocentesis-y-biopsia-pleural,
 | **BTS Guideline for Pleural Disease** (Roberts y colaboradores, *Thorax*) | British Thoracic Society | 2023 | Guía de referencia actual: derrame unilateral sin diagnóstico, infección pleural, derrame maligno y neumotórax |
 | **BTS Clinical Statement on Pleural Procedures** | British Thoracic Society | 2023 | Seguridad de toracocentesis, drenajes, biopsias y toracoscopia |
 | **ERS/ESTS statement on the management of pleural infection in adults** | European Respiratory Society y European Society of Thoracic Surgeons | 2023 | Infección pleural y empiema |
-| **ERS/EACTS statement on the management of malignant pleural effusions** | ERS y European Association for Cardio-Thoracic Surgery | 2018 | Derrame pleural maligno |
+| **ERS/EACTS statement on the management of malignant pleural effusions** | ERS y European Association for Cardio-Thoracic Surgery | 2018 | Derrame pleural maligno (sigue siendo la versión vigente) |
+| **ERS statement on benign pleural effusions in adults** (Sundaralingam y colaboradores, *Eur Respir J*) | European Respiratory Society | 2024 | Trasudados, insuficiencia cardiaca, hidrotórax hepático, insuficiencia renal, derrame benigno por amianto, derrame tras cirugía y pleuritis inespecífica |
 | **Normativa SEPAR: diagnóstico y tratamiento del derrame pleural** (Villena Garrido y colaboradores, *Arch Bronconeumol*) | SEPAR | 2014 | Referencia española, con especial atención a la tuberculosis pleural y a la adenosina desaminasa (ADA) |
 
 Para entender la enfermedad en sí (qué es, causas, síntomas) consulta la ficha de [derrame pleural](../../enfermedades/derrame-pleural/).
@@ -89,6 +90,8 @@ Los criterios de Light son muy sensibles para exudado, pero **clasifican como ex
 
 Se trata **la causa**: diuréticos en la insuficiencia cardiaca, tratamiento de la cirrosis o del síndrome nefrótico. La toracocentesis evacuadora se reserva para aliviar la disnea. En el hidrotórax hepático refractario se valoran la derivación portosistémica (TIPS) o el trasplante; el drenaje permanente se usa con mucha cautela por el riesgo de infección y de pérdida de proteínas.
 
+La **declaración ERS de 2024 sobre derrames pleurales benignos** recuerda que estos derrames son al menos **tres veces más frecuentes** que los malignos y que muchos no tienen un curso «benigno»: su mortalidad puede igualar o superar a la del derrame maligno, porque reflejan una enfermedad de base avanzada (cardiaca, hepática o renal). Por eso conviene tratarlos de forma activa y coordinada con el especialista de la enfermedad de base.
+
 ### Infección pleural (paraneumónico complicado y empiema)
 
 | Escalón | Cuándo | Qué se hace |
@@ -146,13 +149,14 @@ Muchos hospitales españoles disponen de **unidades de pleura** y de circuitos d
 
 ## Qué ha cambiado en la última edición
 
-La guía BTS 2023 sustituye a la de 2010 y supone varios cambios prácticos:
+La guía BTS 2023 sustituye a la de 2010 y, a noviembre de 2026, sigue siendo la versión vigente. Supuso varios cambios prácticos:
 
 - **Ecografía obligatoria** para cualquier intervención pleural, y valor de la ecografía para orientar el diagnóstico.
 - En el derrame maligno, **catéter tunelizado y talco quedan al mismo nivel** como opciones de primera línea, y se da peso a las **preferencias de la persona** (estancia hospitalaria, número de procedimientos, vida con un catéter).
 - Se incorpora la **puntuación RAPID** para estratificar el riesgo de la infección pleural y se consolida la combinación **alteplasa más dornasa**.
 - Se insiste en enviar **volúmenes adecuados** de líquido para citología y en no repetir indefinidamente las punciones si no dan diagnóstico.
 - Se refuerzan los **circuitos ambulatorios**, que evitan ingresos.
+- En 2024, la **ERS** publicó la primera declaración dedicada a los **derrames benignos** (insuficiencia cardiaca, hígado, riñón, cirugía, amianto), un grupo frecuente que hasta entonces apenas tenía guías propias.
 
 ## Errores frecuentes
 
@@ -170,8 +174,9 @@ La guía BTS 2023 sustituye a la de 2010 y supone varios cambios prácticos:
 2. Asciak R, Bedawi EO, Bhatnagar R, et al. British Thoracic Society Clinical Statement on pleural procedures. *Thorax*. 2023.
 3. Bedawi EO, Ricciardi S, Hassan M, et al. ERS/ESTS statement on the management of pleural infection in adults. *Eur Respir J*. 2023.
 4. Bibby AC, Dorn P, Psallidas I, et al. ERS/EACTS statement on the management of malignant pleural effusions. *Eur Respir J*. 2018.
-5. Villena Garrido V, Cases Viedma E, Fernández Villar A, et al. Normativa sobre el diagnóstico y tratamiento del derrame pleural. Actualización. *Arch Bronconeumol*. 2014;50(6):235-249.
-6. Rahman NM, Maskell NA, West A, et al. Intrapleural use of tissue plasminogen activator and DNase in pleural infection (MIST2). *N Engl J Med*. 2011;365:518-526.
-7. Bhatnagar R, Keenan EK, Morley AJ, et al. Outpatient talc administration by indwelling pleural catheter for malignant effusion (IPC-PLUS). *N Engl J Med*. 2018;378:1313-1322.
-8. Light RW. Pleural effusion. *N Engl J Med*. 2002;346:1971-1977.
-9. MedlinePlus. Pleural effusion. [MedlinePlus](https://medlineplus.gov/ency/article/000086.htm)
+5. Sundaralingam A, Grabczak EM, Burra P, et al. ERS statement on benign pleural effusions in adults. *Eur Respir J*. 2024;64(6):2302307. doi:10.1183/13993003.02307-2023
+6. Villena Garrido V, Cases Viedma E, Fernández Villar A, et al. Normativa sobre el diagnóstico y tratamiento del derrame pleural. Actualización. *Arch Bronconeumol*. 2014;50(6):235-249.
+7. Rahman NM, Maskell NA, West A, et al. Intrapleural use of tissue plasminogen activator and DNase in pleural infection (MIST2). *N Engl J Med*. 2011;365:518-526.
+8. Bhatnagar R, Keenan EK, Morley AJ, et al. Outpatient talc administration by indwelling pleural catheter for malignant effusion (IPC-PLUS). *N Engl J Med*. 2018;378:1313-1322.
+9. Light RW. Pleural effusion. *N Engl J Med*. 2002;346:1971-1977.
+10. MedlinePlus. Pleural effusion. [MedlinePlus](https://medlineplus.gov/ency/article/000086.htm)

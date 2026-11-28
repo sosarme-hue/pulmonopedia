@@ -119,7 +119,7 @@ Lo explicamos con más detalle en [cómo interpretar una espirometría](../../di
 
 **Guías y documentos recientes (2022-2026)**
 
-9. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global strategy for the diagnosis, management and prevention of COPD. Informes 2025 y 2026.
+9. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global strategy for the diagnosis, management and prevention of COPD. Informes 2025, 2026 y 2027 (este último, presentado en noviembre de 2026).
 10. Norma técnica ERS/ATS de interpretación (2022) y declaración oficial de la ATS sobre raza y etnia en la interpretación de la función pulmonar (2023).
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

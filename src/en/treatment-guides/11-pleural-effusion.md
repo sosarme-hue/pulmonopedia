@@ -1,6 +1,6 @@
 ---
 title: Treatment guide: pleural effusion
-desc: A practical summary of the 2023 BTS pleural disease guideline: when to tap, how to read pleural fluid (Light's criteria, pH, ADA), how to manage pleural infection and malignant effusion, and when to admit or refer.
+desc: A practical summary of the 2023 BTS guideline (still current) and the 2024 ERS statement on pleural effusion: when to tap, how to read the fluid (Light's criteria, pH, ADA), pleural infection, malignant effusion, and when to admit or refer.
 img: guia-derrame
 img_alt: Chest X-ray showing a pleural effusion
 img_pie: A pleural effusion is fluid collecting between the lung and the chest wall; ultrasound now guides almost every pleural procedure.
@@ -10,7 +10,7 @@ rel: enfermedades/derrame-pleural, diagnostico/toracocentesis-y-biopsia-pleural,
 ---
 **In brief**
 
-- **Reference guideline:** The British Thoracic Society (BTS) Guideline for Pleural Disease 2023, with the 2023 ERS/ESTS statement on pleural infection and the 2018 ERS/EACTS statement on malignant pleural effusion (in Spain, the 2014 SEPAR guideline).
+- **Reference guideline:** The British Thoracic Society (BTS) Guideline for Pleural Disease 2023, which is still the current version in 2026; the 2023 ERS/ESTS statement on pleural infection, the 2024 ERS statement on benign pleural effusions and, in Spain, the 2014 SEPAR guideline.
 - **First step:** Confirm the effusion with ultrasound, look for the cause from the clinical context and, unless it is clearly a transudate due to heart failure, perform an ultrasound-guided diagnostic pleural aspiration.
 - **When to step up:** If the fluid is purulent or has a pH below 7.2 (chest drain), if a malignant effusion recurs (indwelling pleural catheter or talc pleurodesis), or if it remains undiagnosed after two fluid samples (pleural biopsy).
 - **When to refer or go to A&E:** Call **112 in Europe, or your local emergency number**, if there is severe breathlessness, fever with feeling very unwell, or chest pain with dizziness; refer any unexplained, suspected malignant or non-resolving effusion to a pleural service.
@@ -24,7 +24,8 @@ rel: enfermedades/derrame-pleural, diagnostico/toracocentesis-y-biopsia-pleural,
 | **BTS Guideline for Pleural Disease** (Roberts et al., *Thorax*) | British Thoracic Society | 2023 | Current reference: undiagnosed unilateral effusion, pleural infection, malignant effusion and pneumothorax |
 | **BTS Clinical Statement on Pleural Procedures** | British Thoracic Society | 2023 | Safety of aspiration, drains, biopsies and thoracoscopy |
 | **ERS/ESTS statement on the management of pleural infection in adults** | European Respiratory Society and European Society of Thoracic Surgeons | 2023 | Pleural infection and empyema |
-| **ERS/EACTS statement on the management of malignant pleural effusions** | ERS and European Association for Cardio-Thoracic Surgery | 2018 | Malignant pleural effusion |
+| **ERS/EACTS statement on the management of malignant pleural effusions** | ERS and European Association for Cardio-Thoracic Surgery | 2018 | Malignant pleural effusion (still the current version) |
+| **ERS statement on benign pleural effusions in adults** (Sundaralingam et al., *Eur Respir J*) | European Respiratory Society | 2024 | Transudates, heart failure, hepatic hydrothorax, kidney failure, benign asbestos-related effusion, post-surgical effusion and nonspecific pleuritis |
 | **SEPAR guideline on the diagnosis and treatment of pleural effusion** (Villena Garrido et al., *Arch Bronconeumol*) | Spanish Society of Pulmonology (SEPAR) | 2014 | Spanish reference, with emphasis on tuberculous pleurisy and adenosine deaminase (ADA) |
 
 To learn about the condition itself (what it is, causes and symptoms), see [pleural effusion](../../enfermedades/derrame-pleural/).
@@ -89,6 +90,8 @@ Light's criteria are very sensitive for exudates but **misclassify about 25% of 
 
 Treat **the cause**: diuretics for heart failure, treatment of cirrhosis or nephrotic syndrome. Therapeutic aspiration is reserved for relieving breathlessness. In refractory hepatic hydrothorax, a transjugular intrahepatic portosystemic shunt (TIPS) or liver transplantation is considered; long-term drainage is used very cautiously because of the risk of infection and protein loss.
 
+The **2024 ERS statement on benign pleural effusions** points out that these effusions are at least **three times more common** than malignant ones and that many do not follow a "benign" course: their mortality can match or exceed that of malignant effusion, because they reflect advanced underlying disease (heart, liver or kidney). They therefore deserve active management, coordinated with the specialist treating the underlying condition.
+
 ### Pleural infection (complicated parapneumonic effusion and empyema)
 
 | Step | When | What is done |
@@ -146,13 +149,14 @@ In the UK, many hospitals run **pleural clinics** and **ambulatory pathways**, s
 
 ## What changed in the latest edition
 
-The 2023 BTS guideline replaces the 2010 version and brings several practical changes:
+The 2023 BTS guideline replaces the 2010 version and, as of November 2026, is still the current version. It brought several practical changes:
 
 - **Mandatory ultrasound** for any pleural intervention, and a greater role for ultrasound in diagnosis.
 - In malignant effusion, **indwelling catheter and talc are placed on an equal footing** as first-line options, with weight given to **patient preferences** (hospital stay, number of procedures, living with a catheter).
 - The **RAPID score** is incorporated to stratify pleural infection risk, and the **alteplase plus dornase** combination is consolidated.
 - **Adequate fluid volumes** for cytology are emphasised, and repeated aspirations that do not give a diagnosis are discouraged.
 - **Ambulatory pathways** that avoid admissions are reinforced.
+- In 2024 the **ERS** published the first statement dedicated to **benign effusions** (heart failure, liver, kidney, surgery, asbestos), a common group that until then had few guidelines of its own.
 
 ## Common mistakes
 
@@ -170,8 +174,9 @@ The 2023 BTS guideline replaces the 2010 version and brings several practical ch
 2. Asciak R, Bedawi EO, Bhatnagar R, et al. British Thoracic Society Clinical Statement on pleural procedures. *Thorax*. 2023.
 3. Bedawi EO, Ricciardi S, Hassan M, et al. ERS/ESTS statement on the management of pleural infection in adults. *Eur Respir J*. 2023.
 4. Bibby AC, Dorn P, Psallidas I, et al. ERS/EACTS statement on the management of malignant pleural effusions. *Eur Respir J*. 2018.
-5. Villena Garrido V, Cases Viedma E, Fernández Villar A, et al. Normativa sobre el diagnóstico y tratamiento del derrame pleural. Actualización. *Arch Bronconeumol*. 2014;50(6):235-249.
-6. Rahman NM, Maskell NA, West A, et al. Intrapleural use of tissue plasminogen activator and DNase in pleural infection (MIST2). *N Engl J Med*. 2011;365:518-526.
-7. Bhatnagar R, Keenan EK, Morley AJ, et al. Outpatient talc administration by indwelling pleural catheter for malignant effusion (IPC-PLUS). *N Engl J Med*. 2018;378:1313-1322.
-8. Light RW. Pleural effusion. *N Engl J Med*. 2002;346:1971-1977.
-9. MedlinePlus. Pleural effusion. [MedlinePlus](https://medlineplus.gov/ency/article/000086.htm)
+5. Sundaralingam A, Grabczak EM, Burra P, et al. ERS statement on benign pleural effusions in adults. *Eur Respir J*. 2024;64(6):2302307. doi:10.1183/13993003.02307-2023
+6. Villena Garrido V, Cases Viedma E, Fernández Villar A, et al. Normativa sobre el diagnóstico y tratamiento del derrame pleural. Actualización. *Arch Bronconeumol*. 2014;50(6):235-249.
+7. Rahman NM, Maskell NA, West A, et al. Intrapleural use of tissue plasminogen activator and DNase in pleural infection (MIST2). *N Engl J Med*. 2011;365:518-526.
+8. Bhatnagar R, Keenan EK, Morley AJ, et al. Outpatient talc administration by indwelling pleural catheter for malignant effusion (IPC-PLUS). *N Engl J Med*. 2018;378:1313-1322.
+9. Light RW. Pleural effusion. *N Engl J Med*. 2002;346:1971-1977.
+10. MedlinePlus. Pleural effusion. [MedlinePlus](https://medlineplus.gov/ency/article/000086.htm)

@@ -36,7 +36,7 @@ Según la OMS, alrededor de una cuarta parte de la población mundial ha estado 
 
 ## En cifras
 
-El **Informe mundial sobre tuberculosis 2024** de la OMS estimó **10,8 millones** de personas enfermas y **1,25 millones** de muertes en 2023, lo que la convierte de nuevo en la enfermedad infecciosa que más muertes causa en el mundo. En España la incidencia es **baja**, por debajo de 10 casos por 100.000 habitantes al año, según la Red Nacional de Vigilancia Epidemiológica.
+El **Informe mundial sobre tuberculosis 2025** de la OMS estimó **10,7 millones** de personas enfermas y **1,23 millones** de muertes en 2024, lo que la convierte de nuevo en la enfermedad infecciosa que más muertes causa en el mundo. En España la incidencia es **baja**, por debajo de 10 casos por 100.000 habitantes al año, según la Red Nacional de Vigilancia Epidemiológica.
 
 ## Qué hacer si has estado en contacto
 
@@ -66,7 +66,7 @@ Pide cita si tienes **tos de más de 2-3 semanas**, fiebre o febrícula sin caus
 
 ## Fuentes
 
-1. Organización Mundial de la Salud. *Global Tuberculosis Report 2024*. Ginebra: OMS; 2024.
+1. Organización Mundial de la Salud. *Global Tuberculosis Report 2025*. Ginebra: OMS; 2025.
 2. Organización Mundial de la Salud. *WHO consolidated guidelines on tuberculosis. Module 1: prevention – tuberculosis preventive treatment*. 2.ª ed. Ginebra: OMS; 2024.
 3. Organización Mundial de la Salud. *WHO consolidated guidelines on tuberculosis. Module 2: screening*. Ginebra: OMS; 2021.
 4. Ministerio de Sanidad. *Plan para la prevención y control de la tuberculosis en España*. Madrid; 2019.

@@ -509,6 +509,18 @@ def en_links(text, es_sec):
     return text
 
 
+def to_en(text):
+    """Convierte rutas relativas españolas (../enfermedades/asma/) a sus equivalentes ingleses, si existen."""
+    def rep(m):
+        pre, a, b = m.group(1), m.group(2), m.group(3)
+        if b:
+            en = PAIR.get(f"{a}/{b}/")
+            return pre + en if en else m.group(0)
+        en = PAIR.get(f"{a}/")
+        return pre + en if en else m.group(0)
+    return re.sub(r"((?:\.\./)+)([a-z0-9-]+)/(?:([a-z0-9-]+)/)?", rep, text)
+
+
 def en_rel(rel):
     out = []
     for k in [x.strip() for x in rel.split(",") if x.strip()]:
@@ -641,6 +653,13 @@ def main():
     for f in os.listdir(os.path.join(ROOT, "static")):
         shutil.copy(os.path.join(ROOT, "static", f), OUT)
     import build_extra
+    bd = os.path.join(SRC, "en", "blog")
+    if os.path.isdir(bd):
+        for fn in os.listdir(bd):
+            if fn.endswith(".md"):
+                m = re.search(r"^es:\s*(\S+)", open(os.path.join(bd, fn), encoding="utf-8").read().split("\n---", 1)[0], re.M)
+                if m:
+                    PAIR[f"blog/{m.group(1)}/"] = f"blog/{fn[11:-3]}/"
     for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):
         ES_OF_EN[b] = a
         en_items = {i["num"]: i["slug"] for i in load_section("en", b)}

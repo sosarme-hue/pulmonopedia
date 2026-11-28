@@ -80,7 +80,7 @@ A systematic review of 144 studies including more than 54,000 people (Sanchis an
 | Not holding the breath | All | Less time for particles to settle |
 | Out-of-date or empty inhaler | All | An "empty" pMDI may still spray propellant without medicine |
 
-Checking technique **at every appointment** is recommended by all the guidelines: GEMA 5.4, GINA 2025, GOLD 2025 and the BTS/NICE/SIGN 2024 asthma guideline. Ask to be watched while you use it: saying you know how is not enough.
+Checking technique **at every appointment** is recommended by all the guidelines: GEMA 5.5, GINA 2026, GOLD 2026-2027 and the BTS/NICE/SIGN 2024 asthma guideline. Ask to be watched while you use it: saying you know how is not enough.
 
 ## How the inhaler is chosen
 
@@ -132,9 +132,9 @@ The propellants in pMDIs (HFA-134a and HFA-227ea) are **potent greenhouse gases*
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2025 report. [ginasthma.org](https://ginasthma.org/).
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2025 report. [goldcopd.org](https://goldcopd.org/).
-3. GEMA 5.4. *Spanish Guidelines for the Management of Asthma*. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2026 report. [ginasthma.org](https://ginasthma.org/).
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2026 report; 2027 report presented in November 2026. [goldcopd.org](https://goldcopd.org/).
+3. GEMA 5.5. *Spanish Guidelines for the Management of Asthma*. 2025. [gemasma.com](https://www.gemasma.com/).
 4. Plaza V, Fernández-Rodríguez C, Melero C, et al. Validation of the "Test of the Adherence to Inhalers" (TAI) for asthma and COPD patients. *J Aerosol Med Pulm Drug Deliv*. 2016;29:142-52.
 5. Plaza V, Giner J, Rodrigo GJ, Dolovich MB, Sanchis J. Errors in the use of inhalers by health care professionals: a systematic review. *J Allergy Clin Immunol Pract*. 2018;6:987-95.
 6. Sanchis J, Gich I, Pedersen S; ADMIT Team. Systematic review of errors in inhaler use: has patient technique improved over time? *Chest*. 2016;150:394-406.

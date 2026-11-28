@@ -68,7 +68,7 @@ Según la OMS, la gripe estacional causa cada año en el mundo unos **mil millon
 4. Centers for Disease Control and Prevention (CDC). [Similarities and differences between flu and COVID-19](https://www.cdc.gov/flu/symptoms/flu-vs-covid19.html).
 5. European Centre for Disease Prevention and Control (ECDC). *Seasonal influenza* y *COVID-19*: información para profesionales.
 6. Ministerio de Sanidad. Recomendaciones de vacunación frente a gripe y COVID-19, temporada vigente.
-7. Global Initiative for Asthma (GINA). Informe 2025.
+7. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 8. MedlinePlus. [Gripe](https://medlineplus.gov/spanish/flu.html).
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

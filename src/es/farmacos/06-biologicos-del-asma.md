@@ -37,7 +37,7 @@ Ejemplos de marca, solo como ejemplo: Xolair® (omalizumab), Nucala® (mepolizum
 
 ## Para quién están indicados
 
-Antes de pensar en un biológico, las guías **GINA 2025** y **GEMA 5.4 (2024)** insisten en confirmar que se trata de un **asma grave de verdad** y no de un asma **de difícil control** por otras causas:
+Antes de pensar en un biológico, las guías **GINA 2026** y **GEMA 5.5 (2025)** insisten en confirmar que se trata de un **asma grave de verdad** y no de un asma **de difícil control** por otras causas:
 
 1. Confirmar el diagnóstico de [asma](../../enfermedades/asma/) con [espirometría](../../diagnostico/espirometria/) y otras pruebas.
 2. Revisar la **técnica de inhalación** y la **adherencia** (muchas veces el problema está ahí).
@@ -75,7 +75,7 @@ El omalizumab, el primero en llegar (aprobado en la Unión Europea en 2005), red
 
 ## La meta de la remisión
 
-Con los biológicos ha aparecido un objetivo nuevo: la **remisión clínica del asma**, definida en general como, durante al menos 12 meses, **ausencia de crisis**, **sin corticoides orales**, **síntomas mínimos** y **función pulmonar estable u optimizada**. La GEMA 5.4 y la GINA recogen este concepto. Se consigue en una parte de los pacientes tratados, más a menudo cuando el tratamiento empieza pronto y la función pulmonar está conservada.
+Con los biológicos ha aparecido un objetivo nuevo: la **remisión clínica del asma**, definida en general como, durante al menos 12 meses, **ausencia de crisis**, **sin corticoides orales**, **síntomas mínimos** y **función pulmonar estable u optimizada**. La GEMA 5.5 (2025) incorpora la remisión clínica como objetivo del tratamiento, y la GINA también recoge este concepto. Se consigue en una parte de los pacientes tratados, más a menudo cuando el tratamiento empieza pronto y la función pulmonar está conservada.
 
 ## Cómo se valora la respuesta
 
@@ -115,8 +115,8 @@ Son en general **bien tolerados**, con una frecuencia de efectos adversos pareci
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). [Difficult-to-treat and severe asthma guide y Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-2. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). [Difficult-to-treat and severe asthma guide y Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
 3. Ortega HG, et al. Mepolizumab treatment in patients with severe eosinophilic asthma (MENSA). *N Engl J Med*. 2014;371:1198-207.
 4. Bel EH, et al. Oral glucocorticoid-sparing effect of mepolizumab in eosinophilic asthma (SIRIUS). *N Engl J Med*. 2014;371:1189-97.
 5. Nair P, et al. Oral glucocorticoid-sparing effect of benralizumab in severe asthma (ZONDA). *N Engl J Med*. 2017;376:2448-58.

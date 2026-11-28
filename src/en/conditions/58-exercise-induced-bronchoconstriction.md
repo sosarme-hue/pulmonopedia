@@ -36,7 +36,7 @@ That is why bronchoconstriction peaks **after** exercise, not at the start: whil
 - Figures are higher in **elite athletes**: around **30-50%** in cross-country skiing, swimming and other endurance or winter sports, according to the ERS and EAACI review (Carlsen and colleagues, *Allergy*, 2008).
 - At the **Olympic Games**, asthma and EIB are among the most common chronic conditions in athletes, and paradoxically athletes with confirmed asthma win a share of medals equal to or greater than the rest.
 - In children, exercise (running, playing) is often the **first trigger** of asthma to be noticed. See [asthma in children](../asma-infantil/).
-- In Spain there is no recent population study specific to EIB; the Spanish asthma guideline **GEMA 5.4** (2024) uses the international figures, as do UK and US sources.
+- In Spain there is no recent population study specific to EIB; the Spanish asthma guideline **GEMA 5.5** (2025) uses the international figures, as do UK and US sources.
 
 ## Types and special situations
 
@@ -116,7 +116,7 @@ For the test to be valid, certain medicines must **not be used** beforehand, alw
 
 | Option | How it is used | Comments |
 |---|---|---|
-| **As-needed low-dose budesonide-formoterol** | One inhalation before exercise and whenever there are symptoms | Preferred option in GINA 2024-2025 for mild asthma, including EIB; provides corticosteroid and reduces attacks. See [combination inhalers](../../farmacos/terapia-doble-y-triple-inhalada/) |
+| **As-needed low-dose budesonide-formoterol** | One inhalation before exercise and whenever there are symptoms | Preferred option in GINA 2024-2026 for mild asthma, including EIB; provides corticosteroid and reduces attacks. See [combination inhalers](../../farmacos/terapia-doble-y-triple-inhalada/) |
 | **Salbutamol (albuterol in the US) or terbutaline** (SABA) | 5-20 minutes before exercise | Protects for 2-4 hours; if needed almost daily, asthma is not controlled. See [short-acting bronchodilators](../../farmacos/broncodilatadores-de-accion-corta/) |
 | **Maintenance inhaled corticosteroid** | Daily | Cornerstone of treatment if there is asthma; reduces EIB after 2-4 weeks. See [inhaled corticosteroids](../../farmacos/corticoides-inhalados/) |
 | **Montelukast** | Daily tablet or 2 hours before | Alternative; does not cause tolerance, but carries a warning about neuropsychiatric effects (nightmares, mood changes). See montelukast and leukotriene antagonists |
@@ -185,8 +185,8 @@ EIB is **benign** when treated: the vast majority of people can do any sport, ev
 
 **Recent guidelines and documents (2022-2026)**
 
-8. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2025 report. [ginasthma.org](https://ginasthma.org/reports/)
-9. GEMA 5.4. Spanish Guideline for the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/)
+8. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2026 update (May 2026). [ginasthma.org](https://ginasthma.org/reports/)
+9. GEMA 5.5. Spanish Guideline for the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/)
 10. World Anti-Doping Agency. The Prohibited List (current annual edition). [wada-ama.org](https://www.wada-ama.org/en/prohibited-list)
 
 *Sources reviewed and updated in November 2026.*

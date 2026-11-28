@@ -192,6 +192,6 @@ La mayoría de las toses crónicas con causa identificable **mejoran mucho o des
 **Guías y documentos recientes (2022-2026)**
 
 9. Parker SM, Smith JA, Birring SS, et al. British Thoracic Society clinical statement on chronic cough in adults. *Thorax*. 2023;78(Suppl 6):s3-s19.
-10. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/reports/).
+10. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026](https://ginasthma.org/reports/).
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

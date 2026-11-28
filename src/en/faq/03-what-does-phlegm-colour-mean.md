@@ -32,7 +32,7 @@ In acute cough in otherwise healthy people, several primary care studies have sh
 
 ## When colour does matter
 
-- **COPD**: a change to **purulent** (green) phlegm is one of the three classic Anthonisen criteria (1987), together with more breathlessness and more sputum. In a study by Stockley and colleagues (*Chest*, 2000), green sputum during a flare-up was clearly linked to a high bacterial load. The GOLD 2025 strategy recommends considering antibiotics when sputum purulence increases along with more breathlessness or more sputum volume. See [COPD exacerbations](../../enfermedades/exacerbaciones-de-la-epoc/).
+- **COPD**: a change to **purulent** (green) phlegm is one of the three classic Anthonisen criteria (1987), together with more breathlessness and more sputum. In a study by Stockley and colleagues (*Chest*, 2000), green sputum during a flare-up was clearly linked to a high bacterial load. The GOLD 2026 strategy recommends considering antibiotics when sputum purulence increases along with more breathlessness or more sputum volume. See [COPD exacerbations](../../enfermedades/exacerbaciones-de-la-epoc/).
 - **Bronchiectasis and cystic fibrosis**: a change in colour, amount or smell compared with usual often means an infection that needs treating; Spanish SEPAR and ERS guidelines advise sending a sputum sample before starting antibiotics. See [cystic fibrosis](../../enfermedades/fibrosis-quistica/).
 - **Tuberculosis**: a cough lasting more than 2-3 weeks with sputum, especially with blood, fever or night sweats, needs a [sputum test](../../diagnostico/analisis-de-esputo-y-microbiologia/).
 
@@ -57,10 +57,10 @@ In acute cough in otherwise healthy people, several primary care studies have sh
 2. Butler CC, et al. Antibiotic prescribing for discoloured sputum in acute cough/lower respiratory tract infection. *Eur Respir J*. 2011;38:119-25.
 3. Stockley RA, et al. Relationship of sputum color to nature and outpatient management of acute exacerbations of COPD. *Chest*. 2000;117:1638-45.
 4. Anthonisen NR, et al. Antibiotic therapy in exacerbations of chronic obstructive pulmonary disease. *Ann Intern Med*. 1987;106:196-204.
-5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2025 report.
+5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 6. NICE. *Cough (acute): antimicrobial prescribing* (NG120). London: NICE; 2019.
 7. Polverino E, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
 8. Martínez-García MA, et al. Spanish guidelines on treatment of bronchiectasis in adults (SEPAR). *Arch Bronconeumol*. 2018;54:88-98.
-9. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2025 report.
+9. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 
 *Sources reviewed and updated in November 2026.*

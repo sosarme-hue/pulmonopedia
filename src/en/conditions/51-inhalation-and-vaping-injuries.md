@@ -182,7 +182,7 @@ Oxygen, bronchodilators, **24-48 hours of observation** if the gas is poorly sol
 6. Centers for Disease Control and Prevention. Outbreak of lung injury associated with the use of e-cigarette, or vaping, products. Final update, February 2020.
 7. Blount BC, et al. Vitamin E acetate in bronchoalveolar-lavage fluid associated with EVALI. *N Engl J Med*. 2020;382:697-705.
 8. Royal College of Physicians. E-cigarettes and harm reduction: an evidence review. London, 2024.
-9. World Health Organization. WHO report on the global tobacco epidemic 2023: protect people from tobacco smoke. Geneva, 2023.
+9. World Health Organization. [WHO report on the global tobacco epidemic, 2025: warning about the dangers of tobacco](https://www.who.int/publications/i/item/9789240112063). Geneva, 2025.
 10. Directive 2014/40/EU of the European Parliament and of the Council on the manufacture, presentation and sale of tobacco and related products.
 11. MedlinePlus. [Carbon monoxide poisoning](https://medlineplus.gov/carbonmonoxidepoisoning.html).
 

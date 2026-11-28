@@ -34,7 +34,7 @@ Lo interesante del FeNO es que es un **marcador indirecto de la inflamación**, 
 
 ### 1. Ayudar al diagnóstico del asma
 
-Cuando una persona tiene síntomas que sugieren asma (tos, pitos, opresión torácica, ahogo que va y viene), un **FeNO alto** aumenta mucho la probabilidad de que sea asma de tipo 2. La guía británica conjunta **BTS/NICE/SIGN de 2024** lo incluye entre las primeras pruebas en adultos (junto con los eosinófilos en sangre) y en niños de 5 a 16 años. La **guía de diagnóstico del asma de la ERS de 2022** también lo recomienda como prueba de apoyo, y la guía española **GEMA 5.4 (2024)** lo considera un criterio diagnóstico complementario cuando la espirometría no es concluyente.
+Cuando una persona tiene síntomas que sugieren asma (tos, pitos, opresión torácica, ahogo que va y viene), un **FeNO alto** aumenta mucho la probabilidad de que sea asma de tipo 2. La guía británica conjunta **BTS/NICE/SIGN de 2024** lo incluye entre las primeras pruebas en adultos (junto con los eosinófilos en sangre) y en niños de 5 a 16 años. La **guía de diagnóstico del asma de la ERS de 2022** también lo recomienda como prueba de apoyo, y la guía española **GEMA 5.5 (2025)** lo considera un criterio diagnóstico complementario cuando la espirometría no es concluyente.
 
 Su gran limitación es que un FeNO **normal no descarta el asma**: el asma no eosinofílica (neutrofílica o paucigranulocítica), el asma ya tratada con corticoides y el asma en fumadores pueden cursar con cifras bajas.
 
@@ -105,8 +105,8 @@ La guía clínica de la American Thoracic Society (Dweik y cols., 2011) sigue si
 |---|---|---|---|
 | BTS/NICE/SIGN 2024 | ≥50 ppb apoya el diagnóstico | ≥35 ppb (5-16 años) apoya el diagnóstico | Prueba de primera línea junto a eosinófilos en sangre |
 | ERS 2022 (diagnóstico del asma) | >50 ppb apoya el diagnóstico | Guía pediátrica ERS 2021: ≥25 ppb | Prueba complementaria; un valor bajo no descarta asma |
-| GEMA 5.4 (2024) | ≥40 ppb en personas sin corticoides inhalados | Cortes pediátricos más bajos | Criterio de apoyo cuando la espirometría no confirma |
-| GINA 2024-2025 (asma grave) | ≥20 ppb indica fenotipo tipo 2 | — | Fenotipado y elección de biológicos |
+| GEMA 5.5 (2025) | ≥40 ppb en personas sin corticoides inhalados | Cortes pediátricos más bajos | Criterio de apoyo cuando la espirometría no confirma |
+| GINA 2026 (asma grave) | ≥20 ppb indica fenotipo tipo 2 | — | Fenotipado y elección de biológicos |
 
 Las cifras no coinciden del todo porque cada guía busca un equilibrio diferente entre no dejar pasar casos (sensibilidad) y no diagnosticar asma a quien no la tiene (especificidad). Cuanto más alto el corte, más seguro es el diagnóstico, pero más asmas quedan sin detectar.
 
@@ -188,6 +188,6 @@ Ninguno relevante. Algunas personas notan una leve sensación de falta de aire p
 3. Louis R, Satia I, Ojanguren I, et al. European Respiratory Society guidelines for the diagnosis of asthma in adults. *Eur Respir J*. 2022;60:2101585.
 4. Gaillard EA, Kuehni CE, Turner S, et al. European Respiratory Society clinical practice guidelines for the diagnosis of asthma in children aged 5-16 years. *Eur Respir J*. 2021;58:2004173.
 5. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024. [NICE](https://www.nice.org.uk/guidance/ng245).
-6. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, informes 2024 y 2025. [ginasthma.org](https://ginasthma.org/).
-7. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/).
+6. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, informe 2026. [ginasthma.org](https://ginasthma.org/).
+7. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
 8. Powell H, Murphy VE, Taylor DR, et al. Management of asthma in pregnancy guided by measurement of fraction of exhaled nitric oxide: a double-blind, randomised controlled trial. *Lancet*. 2011;378:983-90.

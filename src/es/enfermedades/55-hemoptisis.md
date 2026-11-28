@@ -56,7 +56,7 @@ Las cifras usadas para hablar de **hemoptisis masiva** varían mucho entre autor
 
 - La hemoptisis motiva una proporción pequeña pero constante de las consultas respiratorias; la **gran mayoría de los episodios son leves**.
 - Las **hemoptisis amenazantes** suponen una minoría (en torno al 5 % según las series), pero su mortalidad sin tratamiento adecuado es alta.
-- En el mundo, la **tuberculosis** sigue siendo una causa principal: según el **Informe Mundial de Tuberculosis de la OMS de 2024**, unos **10,8 millones de personas** enfermaron de tuberculosis en 2023 y **1,25 millones** murieron.
+- En el mundo, la **tuberculosis** sigue siendo una causa principal: según el **Informe Mundial de Tuberculosis de la OMS de 2026**, unos **10,6 millones de personas** enfermaron de tuberculosis en 2025 y alrededor de **1,1 millones** murieron.
 - El **cáncer de pulmón** fue el cáncer más diagnosticado del mundo en 2022, con unos **2,5 millones de casos nuevos** y alrededor de **1,8 millones de muertes** (GLOBOCAN 2022, Bray y colaboradores, *CA Cancer J Clin*, 2024). En España es la **primera causa de muerte por cáncer** (SEOM, *Las cifras del cáncer en España*).
 - En países con baja incidencia de tuberculosis, las causas más frecuentes son las **bronquiectasias**, el **cáncer de pulmón** y las **infecciones** bronquiales.
 
@@ -199,8 +199,8 @@ Algunas personas con bronquiectasias, fibrosis quística o secuelas de tuberculo
 
 **Guías y documentos recientes (2022-2026)**
 
-8. Organización Mundial de la Salud. [Global tuberculosis report 2024](https://www.who.int/teams/global-tuberculosis-programme/tb-reports). Ginebra: OMS; 2024.
+8. Organización Mundial de la Salud. [Global tuberculosis report 2026](https://www.who.int/teams/global-tuberculosis-programme/tb-reports). Ginebra: OMS; noviembre de 2026.
 9. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63.
-10. Organización Mundial de la Salud. WHO consolidated guidelines on tuberculosis. Module 4: treatment. Drug-susceptible tuberculosis treatment, 2022 update. Ginebra: OMS; 2022.
+10. Organización Mundial de la Salud. [WHO consolidated guidelines on tuberculosis. Module 4: treatment and care](https://www.who.int/publications/i/item/9789240107243). Ginebra: OMS; 2025.
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

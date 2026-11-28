@@ -43,7 +43,7 @@ In the UK and much of Europe it is called **TLCO** (transfer factor) and in Spai
 - Traditional units (US and many devices in Spain): **mL/min/mmHg**.
 - Conversion: **1 mmol/min/kPa = 2.987 mL/min/mmHg**.
 
-In a young adult of average height, DLCO is usually around 25-30 mL/min/mmHg (about 8-10 mmol/min/kPa), but normal values depend on age, height and sex: that is why it is reported as **percent predicted and z-score**, using the **GLI 2017 TLCO** equations (Stanojevic and colleagues). See [DLCO and lung volume values](../../valores-normales/valores-de-dlco-y-volumenes/).
+In a young adult of average height, DLCO is usually around 25-30 mL/min/mmHg (about 8-10 mmol/min/kPa), but normal values depend on age, height and sex: that is why it is reported as **percent predicted and z-score**, using the **GLI 2017 TLCO** equations (Stanojevic and colleagues). These equations were built mainly from data on people of European ancestry: unlike spirometry, which now has the race-neutral GLI Global equations, **there are still no global GLI equations for DLCO** or for lung volumes. Current standards recommend continuing to use GLI 2017, bearing in mind that the predicted value may be less accurate in people of other backgrounds (ATS 2023, ARTP 2025). See [DLCO and lung volume values](../../valores-normales/valores-de-dlco-y-volumenes/).
 
 ## What it is for
 
@@ -61,7 +61,7 @@ In a young adult of average height, DLCO is usually around 25-30 mL/min/mmHg (ab
 
 ## How to prepare
 
-According to the 2017 ERS/ATS DLCO standard:
+According to the 2017 ERS/ATS DLCO standard, which is still the current version:
 
 - **Do not smoke on the day of the test.** Smoking raises carboxyhaemoglobin in the blood and makes DLCO falsely low. If you have smoked, say so, so it can be taken into account.
 - **If you use oxygen**, it is usually stopped at least 10 minutes beforehand, if your condition allows.
@@ -157,7 +157,7 @@ The VA calculated during the DLCO test **underestimates the real volume** when t
 
 ## DLCO before lung surgery
 
-Before removing part of a lung, the **predicted postoperative FEV1 and DLCO** are calculated according to the number of segments to be removed. According to the 2013 American College of Chest Physicians guideline, if both are above **60%** predicted the risk is low; between 30% and 60% a simple exercise test is recommended; and below 30%, [cardiopulmonary exercise testing](../ergoespirometria/). The European guidelines (ERS/ESTS 2009) propose a similar algorithm.
+Before removing part of a lung, the **predicted postoperative FEV1 and DLCO** are calculated according to the number of segments to be removed. The current European guideline from the ERS and the European Society of Thoracic Surgeons (**ERS/ESTS 2025**, replacing the 2009 version) recommends **measuring DLCO in everyone assessed for lung cancer surgery**, even when FEV1 is normal, and suggests calculating the predicted postoperative DLCO; it also gives more weight than before to frailty, nutrition and pre-operative physical preparation (prehabilitation). The US American College of Chest Physicians guideline (2013) offers a practical scheme: if predicted FEV1 and DLCO are both above **60%** the risk is low; between 30% and 60% a simple exercise test is recommended; and below 30%, [cardiopulmonary exercise testing](../ergoespirometria/).
 
 ## Common mistakes
 
@@ -191,3 +191,6 @@ Before removing part of a lung, the **predicted postoperative FEV1 and DLCO** ar
 6. Brunelli A, Kim AW, Berger KI, Addrizzo-Harris DJ. Physiologic evaluation of the patient with lung cancer being considered for resectional surgery: Diagnosis and management of lung cancer, 3rd ed: ACCP evidence-based clinical practice guidelines. *Chest*. 2013;143(5 Suppl):e166S-e190S.
 7. Pellegrino R, Viegi G, Brusasco V, et al. Interpretative strategies for lung function tests. *Eur Respir J*. 2005;26:948-68.
 8. Sociedad Española de Neumología y Cirugía Torácica (SEPAR). Manual SEPAR de procedimientos: capacidad de difusión. [separ.es](https://www.separ.es/).
+9. Brunelli A, Hardavella G, Huber RM, et al. European Respiratory Society and European Society of Thoracic Surgeons clinical practice guideline on fitness for curative intent treatment of lung cancer. *Eur Respir J*. 2025;66(5):2500156. doi:10.1183/13993003.00156-2025.
+10. Bhakta NR, et al. Race and Ethnicity in Pulmonary Function Test Interpretation: An Official American Thoracic Society Statement. *Am J Respir Crit Care Med*. 2023;207(8):978-995. doi:10.1164/rccm.202302-0310ST.
+11. Association for Respiratory Technology and Physiology (ARTP). Race neutral position statement: GLI Global. June 2025. [respiratoryfutures.org.uk](https://www.respiratoryfutures.org.uk/whats-new/artp-releases-new-race-neutral-position-statement/).

@@ -96,8 +96,8 @@ Los inhaladores de cartucho presurizado usan gases propelentes con un potente ef
 ## Fuentes
 
 1. Sanchis J, Gich I, Pedersen S; Aerosol Drug Management Improvement Team (ADMIT). Systematic review of errors in inhaler use: has patient technique improved over time? *Chest*. 2016;150(2):394-406.
-2. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention](https://ginasthma.org/reports/). Informe 2025.
-3. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD](https://goldcopd.org/). Informe 2025.
-4. GEMA 5.4. Guía Española para el Manejo del Asma. Madrid: Luzán 5; 2024. [gemasma.com](https://www.gemasma.com/).
+2. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention](https://ginasthma.org/reports/). Informe 2026.
+3. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD](https://goldcopd.org/). Informe 2026.
+4. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
 5. National Institute for Health and Care Excellence. *Patient decision aid: inhalers for asthma* (ayuda a la decisión sobre inhaladores y huella de carbono). Londres: NICE; 2019, actualizada.
 6. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/cima/publico/home.html).

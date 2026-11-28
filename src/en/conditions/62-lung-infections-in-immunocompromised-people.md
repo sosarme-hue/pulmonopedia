@@ -206,7 +206,7 @@ If co-trimoxazole is not tolerated, alternatives exist (dapsone, atovaquone, neb
 
 **Recent guidelines and documents (2022-2026)**
 
-7. European AIDS Clinical Society (EACS). EACS Guidelines, version 12.0. 2023. [eacsociety.org](https://www.eacsociety.org/guidelines/eacs-guidelines/)
+7. European AIDS Clinical Society (EACS). EACS Guidelines, version 13.0. October 2025. [eacsociety.org](https://www.eacsociety.org/guidelines/eacs-guidelines/)
 8. Panel on Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV. NIH, CDC, HIVMA/IDSA. 2024 update. [clinicalinfo.hiv.gov](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections)
 9. Denning DW. Global incidence and mortality of severe fungal disease. *Lancet Infect Dis*. 2024;24:e428-38.
 10. Ministerio de Sanidad (Spain). Epidemiological surveillance of HIV and AIDS in Spain. 2023 update.

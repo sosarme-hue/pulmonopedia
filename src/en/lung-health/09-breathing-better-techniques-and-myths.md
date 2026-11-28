@@ -87,8 +87,8 @@ These are good options as an **add-on** and to stay active (see [exercise and br
 4. Beaumont M, et al. Effects of inspiratory muscle training in COPD patients: a systematic review and meta-analysis. *Clin Respir J*. 2018.
 5. Polkey MI, et al. Tai chi and pulmonary rehabilitation compared for treatment-naive patients with COPD: a randomized controlled trial. *Chest*. 2018.
 6. Philip KEJ, et al. An online breathing and wellbeing programme (ENO Breathe) for people with persistent symptoms following COVID-19: a parallel-group, single-blind, randomised controlled trial. *Lancet Respir Med*. 2022.
-7. Global Initiative for Asthma. *Global strategy for asthma management and prevention, 2025 update*. GINA; 2025.
-8. Global Initiative for Chronic Obstructive Lung Disease. *GOLD 2025 report*. GOLD; 2025.
+7. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+8. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 9. Holland AE, et al. Defining modern pulmonary rehabilitation: an official American Thoracic Society workshop report. *Ann Am Thorac Soc*. 2021.
 
 *Sources reviewed in November 2026.*

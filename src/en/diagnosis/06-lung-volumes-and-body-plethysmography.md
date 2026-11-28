@@ -179,5 +179,5 @@ In COPD, an **IC/TLC** ratio (the "inspiratory fraction") below **25%** was asso
 4. Aaron SD, Dales RE, Cardinal P. How accurate is spirometry at predicting restrictive pulmonary impairment? *Chest*. 1999;115:869-73.
 5. Casanova C, Cote C, de Torres JP, et al. Inspiratory-to-total lung capacity ratio predicts mortality in patients with chronic obstructive pulmonary disease. *Am J Respir Crit Care Med*. 2005;171:591-7.
 6. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. *Am J Respir Crit Care Med*. 2019;200:e70-e88.
-7. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2025 Report. [goldcopd.org](https://goldcopd.org/).
+7. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2026 Report. [goldcopd.org](https://goldcopd.org/).
 8. Sociedad Española de Neumología y Cirugía Torácica (SEPAR). Manual SEPAR de procedimientos: procedimientos de evaluación de la función pulmonar. [separ.es](https://www.separ.es/).

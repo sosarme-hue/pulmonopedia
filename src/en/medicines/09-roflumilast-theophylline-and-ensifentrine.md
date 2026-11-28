@@ -29,7 +29,7 @@ Inside cells, **cyclic AMP (cAMP)** relaxes airway smooth muscle and reduces the
 
 ### Who it is for
 
-Roflumilast (example brand: Daxas) is licensed in Europe and the UK as an **add-on maintenance treatment** to bronchodilators in adults with **severe COPD (post-bronchodilator FEV₁ below 50%) associated with chronic bronchitis** (chronic cough and sputum) and a **history of frequent exacerbations**. **GOLD 2025** and the Spanish **GesEPOC** guideline place it as an option for people who keep having [exacerbations](../../enfermedades/exacerbaciones-de-la-epoc/) despite dual or triple inhaled therapy, especially after a **hospital admission** in the previous year, and as an alternative when blood eosinophils are low (under 100 cells/µL) and inhaled corticosteroids add little. NICE (TA461, 2017) recommends it in this group. See the [stable COPD guide](../../guias-de-actuacion/epoc-estable/).
+Roflumilast (example brand: Daxas) is licensed in Europe and the UK as an **add-on maintenance treatment** to bronchodilators in adults with **severe COPD (post-bronchodilator FEV₁ below 50%) associated with chronic bronchitis** (chronic cough and sputum) and a **history of frequent exacerbations**. **GOLD 2026** and the Spanish **GesEPOC** guideline place it as an option for people who keep having [exacerbations](../../enfermedades/exacerbaciones-de-la-epoc/) despite dual or triple inhaled therapy, especially after a **hospital admission** in the previous year, and as an alternative when blood eosinophils are low (under 100 cells/µL) and inhaled corticosteroids add little. NICE (TA461, 2017) recommends it in this group. See the [stable COPD guide](../../guias-de-actuacion/epoc-estable/).
 
 **It is not a reliever** and it is not licensed for asthma.
 
@@ -109,8 +109,8 @@ In someone with COPD who keeps having flare-ups despite correct inhaled treatmen
 
 ## Sources
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2025 and 2026 reports. [goldcopd.org](https://goldcopd.org/).
-2. Miravitlles M, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2026 and 2026 reports. [goldcopd.org](https://goldcopd.org/).
+2. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61:766-82.
 3. NICE. Roflumilast for treating chronic obstructive pulmonary disease (TA461). 2017. [nice.org.uk](https://www.nice.org.uk/guidance/ta461).
 4. Calverley PM, et al. Roflumilast in symptomatic chronic obstructive pulmonary disease: two randomised clinical trials. *Lancet*. 2009;374:685-94.
 5. Martinez FJ, et al. Effect of roflumilast on exacerbations in patients with severe chronic obstructive pulmonary disease uncontrolled by combination therapy (REACT). *Lancet*. 2015;385:857-66.

@@ -113,4 +113,4 @@ En las enfermedades neuromusculares avanzadas, cuando la persona depende del ven
 10. Masa JF, Mokhlesi B, Benítez I, et al. Long-term clinical effectiveness of continuous positive airway pressure therapy versus non-invasive ventilation therapy in patients with obesity hypoventilation syndrome: a multicentre, open-label, randomised controlled trial. *Lancet*. 2019;393:1721-32.
 11. Frat JP, Thille AW, Mercat A, et al. High-flow oxygen through nasal cannula in acute hypoxemic respiratory failure. *N Engl J Med*. 2015;372:2185-96.
 12. Oczkowski S, Ergan B, Bos L, et al. ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure. *Eur Respir J*. 2022;59:2101574.
-13. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Informe 2025. [goldcopd.org](https://goldcopd.org/).
+13. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Informe 2026; informe 2027 presentado en noviembre de 2026. [goldcopd.org](https://goldcopd.org/).

@@ -166,6 +166,6 @@ La espirometría no informa sobre el intercambio de gases ni sobre los volúmene
 3. Quanjer PH, Stanojevic S, Cole TJ, et al. Multi-ethnic reference values for spirometry for the 3-95-yr age range: the global lung function 2012 equations. *Eur Respir J*. 2012;40(6):1324-1343.
 4. Bowerman C, Bhakta NR, Brazzale D, et al. A Race-neutral Approach to the Interpretation of Lung Function Measurements. *Am J Respir Crit Care Med*. 2023;207(6):768-774.
 5. Bhakta NR, Bime C, Kaminsky DA, et al. Race and Ethnicity in Pulmonary Function Test Interpretation: An Official American Thoracic Society Statement. *Am J Respir Crit Care Med*. 2023;207(8):978-995.
-6. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD, informe 2025](https://goldcopd.org/).
+6. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD, informe 2026](https://goldcopd.org/).
 7. Wijnant SRA, De Roos E, Kavousi M, et al. Trajectory and mortality of preserved ratio impaired spirometry: the Rotterdam Study. *Eur Respir J*. 2020;55(1):1901217.
 8. García-Río F, Calle M, Burgos F, et al. Normativa SEPAR: Espirometría. *Arch Bronconeumol*. 2013;49(9):388-401.

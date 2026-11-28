@@ -17,7 +17,7 @@ rel: cuidar-los-pulmones/vacunarse-para-proteger-los-pulmones, enfermedades/grip
 
 ## Por qué importan tanto en las enfermedades respiratorias
 
-Las infecciones respiratorias son la causa más frecuente de **exacerbaciones de la EPOC y del asma**, y cada exacerbación grave puede dejar una pérdida de función pulmonar que no se recupera del todo. En las personas mayores, la gripe, el VRS y la COVID-19 provocan neumonías, descompensan el corazón y aumentan el riesgo de infarto e ictus en las semanas siguientes. Por eso las guías de EPOC (GOLD 2025, GesEPOC), de asma (GINA, GEMA) y de bronquiectasias incluyen la vacunación como parte del tratamiento, no como un extra.
+Las infecciones respiratorias son la causa más frecuente de **exacerbaciones de la EPOC y del asma**, y cada exacerbación grave puede dejar una pérdida de función pulmonar que no se recupera del todo. En las personas mayores, la gripe, el VRS y la COVID-19 provocan neumonías, descompensan el corazón y aumentan el riesgo de infarto e ictus en las semanas siguientes. Por eso las guías de EPOC (GOLD 2026-2027, GesEPOC), de asma (GINA, GEMA) y de bronquiectasias incluyen la vacunación como parte del tratamiento, no como un extra.
 
 Si quieres una visión más general de cómo protegen las vacunas, consulta [vacunarse para proteger los pulmones](../../cuidar-los-pulmones/vacunarse-para-proteger-los-pulmones/).
 
@@ -110,7 +110,7 @@ Las únicas contraindicaciones reales son haber tenido una **reacción alérgica
 ## Fuentes
 
 1. Ministerio de Sanidad. Vacunaciones: recomendaciones y calendario común de vacunación a lo largo de toda la vida (Consejo Interterritorial del SNS), actualizaciones 2024-2025. [sanidad.gob.es](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/)
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD, informe 2025. [goldcopd.org](https://goldcopd.org/)
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD, Informe 2026; informe 2027 presentado en noviembre de 2026. [goldcopd.org](https://goldcopd.org/)
 3. Papi A, Ison MG, Langley JM, et al. Respiratory syncytial virus prefusion F protein vaccine in older adults (AReSVi-006). *N Engl J Med*. 2023;388:595-608.
 4. Walsh EE, Pérez Marc G, Zareba AM, et al. Efficacy and safety of a bivalent RSV prefusion F vaccine in older adults (RENOIR). *N Engl J Med*. 2023;388:1465-1477.
 5. Drysdale SB, Cathie K, Flamein F, et al. Nirsevimab for prevention of hospitalizations due to RSV in infants (HARMONIE). *N Engl J Med*. 2023;389:2425-2435.

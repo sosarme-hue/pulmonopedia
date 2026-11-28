@@ -30,7 +30,7 @@ In people with advanced [COPD](../../enfermedades/epoc/), [obesity hypoventilati
 - **94-98%** for most patients with an acute illness.
 - **88-92%** for those **at risk of carbon dioxide retention** (hypercapnia): more oxygen than they need can make them worse.
 
-The GOLD 2025 strategy also recommends a saturation of **88-92%** during COPD flare-ups. If you use [home oxygen](../../tratamientos/oxigenoterapia-domiciliaria/), ask your respiratory team what **your** usual reading is and at what level you should seek help. In asthma, GINA 2025 sets a target of 93-95% in adults and 94-98% in children during an attack.
+The GOLD 2026 strategy also recommends a saturation of **88-92%** during COPD flare-ups. If you use [home oxygen](../../tratamientos/oxigenoterapia-domiciliaria/), ask your respiratory team what **your** usual reading is and at what level you should seek help. In asthma, GINA 2026 sets a target of 93-95% in adults and 94-98% in children during an attack.
 
 ## How to measure it properly
 
@@ -61,8 +61,8 @@ The only exact way to measure oxygen and carbon dioxide in the blood is an [arte
 
 1. O'Driscoll BR, et al. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
 2. Sjoding MW, et al. Racial bias in pulse oximetry measurement. *N Engl J Med*. 2020;383:2477-8.
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2025 report.
-4. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2025 report.
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
+4. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 5. U.S. Food and Drug Administration. *Pulse oximeters for medical purposes: non-clinical and clinical performance testing, labeling, and premarket submission recommendations*. Draft guidance, January 2025.
 6. NHS England. *COVID Oximetry @home*. 2020-2021.
 7. Department of Health and Social Care. *Equity in medical devices: independent review. Final report*. London; 2024.

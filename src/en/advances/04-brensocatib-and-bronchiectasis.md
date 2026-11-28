@@ -91,7 +91,7 @@ See also other recent advances: [nerandomilast and new antifibrotics](../nerando
 
 1. Chalmers JD, Burgel PR, Daley CL, et al. Phase 3 trial of the DPP-1 inhibitor brensocatib in bronchiectasis (ASPEN). *N Engl J Med*. 2025.
 2. Chalmers JD, Haworth CS, Metersky ML, et al. Phase 2 trial of the DPP-1 inhibitor brensocatib in bronchiectasis (WILLOW). *N Engl J Med*. 2020;383:2127-2137.
-3. Polverino E, Goeminne PC, McDonnell MJ, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
+3. Chalmers JD, Aliberti S, et al. European Respiratory Society clinical practice guideline for the management of adult bronchiectasis. *Eur Respir J*. 2025;66(6):2501126. [doi:10.1183/13993003.01126-2025](https://doi.org/10.1183/13993003.01126-2025). Replaces the 2017 ERS guideline (Polverino E, et al. *Eur Respir J*. 2017;50:1700629).
 4. Martínez-García MA, Máiz L, Olveira C, et al. SEPAR guidelines for the treatment of bronchiectasis in adults. *Arch Bronconeumol*. 2018;54:88-98.
 5. European Medicines Agency. Brinsupri: EPAR and summary of the CHMP opinion, 2025. ema.europa.eu
 6. U.S. Food and Drug Administration. Brinsupri (brensocatib) tablets: prescribing information, 2025.

@@ -82,7 +82,7 @@ You cannot stop the clock, but you can **change the slope** of the curve:
 
 1. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022.
 2. Bowerman C, Bhakta NR, Brazzale D, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023.
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. 2025 report.
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 4. Lange P, Celli B, Agustí A, et al. Lung-function trajectories leading to chronic obstructive pulmonary disease. *N Engl J Med*. 2015.
 5. Fletcher C, Peto R. The natural history of chronic airflow obstruction. *Br Med J*. 1977.
 6. Agustí A, Faner R. Lung function trajectories in health and disease. *Lancet Respir Med*. 2019.

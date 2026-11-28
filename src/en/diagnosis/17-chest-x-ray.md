@@ -29,6 +29,8 @@ It is mainly requested to:
 - **Check the position** of tubes, catheters, drains and pacemakers.
 - **Follow up** effusions, pneumothorax or interstitial lung disease.
 
+The American College of Radiology Appropriateness Criteria (2024 update) rate the chest X-ray as the **first test to order** in an acute respiratory illness when pneumonia is suspected, when the examination or vital signs (temperature, heart and breathing rate, oxygen) are abnormal, or when there are risk factors for a poor outcome. If the examination and vital signs are normal and there are no risk factors, its value is uncertain and it is decided case by case. The 2025 ATS pneumonia guideline also accepts [lung ultrasound](../ecografia-toracica/) as an alternative to the X-ray in centres with experienced staff.
+
 **It is not used for lung cancer screening**: in the PLCO trial (Oken et al., *JAMA*, 2011), with more than 150,000 participants, an annual chest X-ray did not reduce lung cancer mortality. For screening, [low-dose CT](../cribado-del-cancer-de-pulmon/) is used.
 
 ## How to prepare
@@ -78,6 +80,8 @@ A common order, so that nothing is missed, is from the outside in: soft tissues 
 - **Pleural line**: a thin line with no lung markings beyond it is typical of pneumothorax.
 
 ### What the terms in the report mean
+
+Radiologists use the vocabulary of the Fleischner Society glossary, whose fourth edition was published in 2024. Since its 2008 edition, the glossary has preferred the term **opacity** and discouraged "infiltrate", which is imprecise, although it still appears in many reports.
 
 | Term | What it means | Common causes |
 |---|---|---|
@@ -135,8 +139,10 @@ Since 2021, the World Health Organization has accepted the use of **computer-aid
 1. Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society guideline for pleural disease. *Thorax*. 2023;78(Suppl 3):s1-s42.
 2. Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-e47.
 3. Metlay JP, Waterer GW, Long AC, et al. Diagnosis and treatment of adults with community-acquired pneumonia. An official clinical practice guideline of the ATS and IDSA. *Am J Respir Crit Care Med*. 2019;200:e45-e67.
-4. Oken MM, Hocking WG, Kvale PA, et al. Screening by chest radiograph and lung cancer mortality: the PLCO randomized trial. *JAMA*. 2011;306:1865-73.
-5. World Health Organization. WHO consolidated guidelines on tuberculosis. Module 2: screening – systematic screening for tuberculosis disease. Geneva: WHO; 2021.
-6. Hansell DM, Bankier AA, MacMahon H, et al. Fleischner Society: glossary of terms for thoracic imaging. *Radiology*. 2008;246:697-722.
-7. Spanish Nuclear Safety Council (CSN). Natural radiation and medical doses. Public information.
-8. MedlinePlus. [Chest X-ray](https://medlineplus.gov/ency/article/003804.htm).
+4. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline. *Am J Respir Crit Care Med*. 2025;212(1). doi:10.1164/rccm.202507-1692ST (partial update of the 2019 guideline).
+5. Oken MM, Hocking WG, Kvale PA, et al. Screening by chest radiograph and lung cancer mortality: the PLCO randomized trial. *JAMA*. 2011;306:1865-73.
+6. World Health Organization. WHO consolidated guidelines on tuberculosis. Module 2: screening – systematic screening for tuberculosis disease. Geneva: WHO; 2021.
+7. Bankier AA, et al. Fleischner Society: Glossary of Terms for Thoracic Imaging. *Radiology*. 2024;310(2):e232558. doi:10.1148/radiol.232558.
+8. Expert Panel on Thoracic Imaging. ACR Appropriateness Criteria® Acute Respiratory Illness in Immunocompetent Patients: 2024 Update. *J Am Coll Radiol*. 2025. [jacr.org](https://www.jacr.org/article/S1546-1440(25)00120-6/fulltext).
+9. Spanish Nuclear Safety Council (CSN). Natural radiation and medical doses. Public information.
+10. MedlinePlus. [Chest X-ray](https://medlineplus.gov/ency/article/003804.htm).

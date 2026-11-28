@@ -99,7 +99,7 @@ Check your [vaccinations](../vacunarse-para-proteger-los-pulmones/) before you g
 1. Coker RK, et al. BTS Clinical Statement on air travel for passengers with respiratory disease. *Thorax*. 2022;77.
 2. Ahmedzai S, et al. Managing passengers with stable respiratory disease planning air travel: British Thoracic Society recommendations. *Thorax*. 2011;66(Suppl 1):i1-30.
 3. Luks AM, et al. Wilderness Medical Society clinical practice guidelines for the prevention, diagnosis, and treatment of acute altitude illness: 2024 update. *Wilderness Environ Med*. 2024.
-4. Global Initiative for Chronic Obstructive Lung Disease. *GOLD 2025 report*. GOLD; 2025.
+4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 5. Regulation (EC) No 1107/2006 of the European Parliament and of the Council concerning the rights of disabled persons and persons with reduced mobility when travelling by air.
 6. World Health Organization. *Tuberculosis and air travel: guidelines for prevention and control*. 3rd ed. Geneva: WHO; 2008.
 7. Asthma + Lung UK. [Going on holiday with a lung condition](https://www.asthmaandlung.org.uk).

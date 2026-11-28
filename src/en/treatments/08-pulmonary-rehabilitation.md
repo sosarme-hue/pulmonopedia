@@ -31,7 +31,7 @@ Training breaks that spiral. After several weeks, the muscle has more capillarie
 
 ## Who it is for
 
-The best-studied indication is **symptomatic COPD** (breathlessness grade 2 or more on the mMRC scale, or limitation in daily life), whatever the severity on spirometry. The GOLD 2025 report, the Spanish GesEPOC guideline, the ATS (2023 guideline) and NICE NG115 all strongly recommend it. It is also offered in:
+The best-studied indication is **symptomatic COPD** (breathlessness grade 2 or more on the mMRC scale, or limitation in daily life), whatever the severity on spirometry. The GOLD 2026 and 2027 reports, the Spanish GesEPOC guideline, the ATS (2023 guideline) and NICE NG115 all strongly recommend it. It is also offered in:
 
 | Situation | Comment |
 |---|---|
@@ -145,7 +145,7 @@ In Spain, pulmonary rehabilitation is part of the National Health System's portf
 
 1. Spruit MA, Singh SJ, Garvey C, et al. An official American Thoracic Society/European Respiratory Society statement: key concepts and advances in pulmonary rehabilitation. *Am J Respir Crit Care Med*. 2013;188:e13-e64.
 2. Rochester CL, Alison JA, Carlin B, et al. Pulmonary rehabilitation for adults with chronic respiratory disease: an official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2023;208:e7-e26.
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report. [goldcopd.org](https://goldcopd.org/)
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report; 2027 report presented in November 2026. [goldcopd.org](https://goldcopd.org/)
 4. McCarthy B, Casey D, Devane D, et al. Pulmonary rehabilitation for chronic obstructive pulmonary disease. *Cochrane Database Syst Rev*. 2015.
 5. Puhan MA, Gimeno-Santos E, Cates CJ, Troosters T. Pulmonary rehabilitation following exacerbations of chronic obstructive pulmonary disease. *Cochrane Database Syst Rev*. 2016.
 6. Cox NS, Dal Corso S, Hansen H, et al. Telerehabilitation for chronic respiratory disease. *Cochrane Database Syst Rev*. 2021.

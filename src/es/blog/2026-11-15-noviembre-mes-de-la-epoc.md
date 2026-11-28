@@ -63,8 +63,8 @@ Si fumas o has fumado y tienes tos o ahogo, **pide una espirometría**. Si ya ti
 ## Fuentes
 
 1. Organización Mundial de la Salud. [Enfermedad pulmonar obstructiva crónica (EPOC)](https://www.who.int/es/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)). Nota descriptiva.
-2. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD](https://goldcopd.org/). Informes 2023, 2024 y 2025.
+2. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD](https://goldcopd.org/). Informes 2023 a 2026.
 3. Global Initiative for Chronic Obstructive Lung Disease. [World COPD Day](https://goldcopd.org/world-copd-day/).
 4. Soriano JB, Alfageme I, Miravitlles M, et al. Prevalence and determinants of COPD in Spain: EPISCAN II. *Arch Bronconeumol*. 2021;57(1):61-69.
-5. Miravitlles M, Calle M, Molina J, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58(1):69-81.
+5. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82.
 6. Agustí A, Celli BR, Criner GJ, et al. Global Initiative for Chronic Obstructive Lung Disease 2023 report: GOLD executive summary. *Eur Respir J*. 2023;61(4):2300239.

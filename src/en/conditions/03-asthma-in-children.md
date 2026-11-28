@@ -26,7 +26,7 @@ It should be distinguished from **bronchiolitis**, the first viral infection wit
 ## In numbers
 
 - The **Tucson Children's Respiratory Study** (Martinez and colleagues, *N Engl J Med*, 1995) showed that about **one in three children** has at least one episode of wheeze before the age of **3**, and that around **60%** of them no longer wheeze by the age of **6**.
-- In **Spain**, the international **ISAAC** study found that about **10%** of schoolchildren aged 6-7 and adolescents aged 13-14 had asthma symptoms in the previous year, with higher prevalence in coastal areas. **GEMA 5.4 (2024)** reports similar figures. In the **UK**, Asthma + Lung UK estimates that around **1.1 million children** receive treatment for asthma.
+- In **Spain**, the international **ISAAC** study found that about **10%** of schoolchildren aged 6-7 and adolescents aged 13-14 had asthma symptoms in the previous year, with higher prevalence in coastal areas. **GEMA 5.5 (2025)** reports similar figures. In the **UK**, Asthma + Lung UK estimates that around **1.1 million children** receive treatment for asthma.
 - Worldwide, the **Global Asthma Network** confirms that asthma is the most common chronic disease in children, with wide differences between countries.
 - In childhood asthma is **more common in boys** than girls; from adolescence onwards the ratio reverses.
 - Asthma is one of the main causes of **missed school days**, paediatric emergency visits and admissions.
@@ -115,7 +115,7 @@ The practical summary for professionals and families is in [asthma in children](
 - Flu **vaccination** from 6 months of age and the full schedule; RSV protection for infants with nirsevimab or maternal vaccination (see [RSV vaccines and nirsevimab](../../novedades/vacunas-frente-al-vrs-y-nirsevimab/)).
 - Normal physical activity.
 
-### Children aged 5 and under (GINA 2024-2025)
+### Children aged 5 and under (GINA 2026)
 
 | Step | Preferred treatment | Alternatives |
 |---|---|---|
@@ -124,11 +124,13 @@ The practical summary for professionals and families is in [asthma in children](
 | **3** | Double the low dose of inhaled corticosteroid | Low dose + montelukast; refer |
 | **4** | Continue and **refer to paediatric respiratory medicine** | Add montelukast or increase corticosteroid frequency |
 
-### Children aged 6 to 11 (GINA 2024-2025)
+### Children aged 6 to 11 (GINA 2026)
+
+Since 2026, GINA **no longer recommends treating children aged 6 to 11 with as-needed salbutamol alone**: even at step 1 the reliever should include an inhaled corticosteroid.
 
 | Step | Options |
 |---|---|
-| **1** | Low-dose inhaled corticosteroid whenever salbutamol is taken, or daily corticosteroid |
+| **1** | Anti-inflammatory reliever: as-needed low-dose budesonide-formoterol, or inhaled corticosteroid whenever salbutamol is taken (in one inhaler or two); alternative, daily corticosteroid |
 | **2** | Daily low-dose inhaled corticosteroid |
 | **3** | Low-dose corticosteroid + LABA, or medium-dose corticosteroid, or **very low-dose budesonide-formoterol MART** |
 | **4** | Medium-dose corticosteroid + LABA, or low-dose MART; refer |
@@ -190,9 +192,9 @@ On **growth**: the **CAMP** study (Kelly and colleagues, *N Engl J Med*, 2012) s
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2024 report. [ginasthma.org](https://ginasthma.org/reports/)
-2. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2025 report. [ginasthma.org](https://ginasthma.org/reports/)
-3. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/)
+1. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2026 report (published 5 May 2026). [ginasthma.org](https://ginasthma.org/reports/)
+2. Global Initiative for Asthma. 2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes. *Eur Respir J*. 2026 (published online October 2026).
+3. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/)
 4. National Institute for Health and Care Excellence, British Thoracic Society, SIGN. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024. [nice.org.uk](https://www.nice.org.uk/guidance/ng245)
 5. Martinez FD, et al. Asthma and wheezing in the first six years of life. *N Engl J Med*. 1995;332:133-8.
 6. Castro-Rodríguez JA, et al. A clinical index to define risk of asthma in young children with recurrent wheezing. *Am J Respir Crit Care Med*. 2000;162:1403-6.

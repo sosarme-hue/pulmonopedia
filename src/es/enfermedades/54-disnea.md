@@ -126,7 +126,7 @@ En la **disnea crónica**, las enfermedades de los **pulmones y del corazón** e
 | **Dímero D** | Menor del umbral ajustado por edad (edad × 10 µg/L a partir de 50 años) | Por debajo, con probabilidad clínica baja o intermedia, descarta embolia |
 | **FEV1/FVC** | Por encima del LIN | Por debajo: obstrucción |
 
-Los umbrales de NT-proBNP proceden de la guía de insuficiencia cardiaca de la **Sociedad Europea de Cardiología (ESC) 2021**.
+Los umbrales de NT-proBNP proceden de la guía de insuficiencia cardiaca de la **Sociedad Europea de Cardiología (ESC) 2021**; la versión vigente es la **guía ESC 2026**, que simplifica la insuficiencia cardiaca en dos tipos (fracción de eyección reducida o conservada).
 
 ### Segunda fase
 
@@ -166,7 +166,7 @@ Más información en [cuidados paliativos respiratorios](../../tratamientos/cuid
 
 ## Pronóstico y complicaciones
 
-El pronóstico **depende de la causa**. La disnea crónica, en sí misma, se asocia a **más mortalidad**, peor calidad de vida, aislamiento, depresión, pérdida de masa muscular y más ingresos. En la EPOC, una disnea mMRC ≥ 2 marca una enfermedad más sintomática y se usa para elegir el tratamiento (informe **GOLD 2025**). Si la causa se trata bien, la disnea puede mejorar mucho; si no, se puede **convivir con ella** con buenas estrategias.
+El pronóstico **depende de la causa**. La disnea crónica, en sí misma, se asocia a **más mortalidad**, peor calidad de vida, aislamiento, depresión, pérdida de masa muscular y más ingresos. En la EPOC, una disnea mMRC ≥ 2 marca una enfermedad más sintomática y se usa para elegir el tratamiento (informe **GOLD 2026**). Si la causa se trata bien, la disnea puede mejorar mucho; si no, se puede **convivir con ella** con buenas estrategias.
 
 ## Prevención
 
@@ -215,6 +215,7 @@ El pronóstico **depende de la causa**. La disnea crónica, en sí misma, se aso
 
 10. Ekström M, Ferreira D, Chang S, et al. Effect of regular, low-dose, extended-release morphine on chronic breathlessness in chronic obstructive pulmonary disease: the BEAMS randomized clinical trial. *JAMA*. 2022;328:2022-32.
 11. Humbert M, Kovacs G, Hoeper MM, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. *Eur Heart J*. 2022;43:3618-731.
-12. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
+12. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
+13. Køber L, Adamo M, et al. 2026 ESC Guidelines for the management of heart failure. *Eur Heart J*. 2026. [doi:10.1093/eurheartj/ehag100](https://doi.org/10.1093/eurheartj/ehag100)
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

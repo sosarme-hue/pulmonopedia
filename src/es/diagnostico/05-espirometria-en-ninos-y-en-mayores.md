@@ -175,7 +175,7 @@ Las ecuaciones de referencia también importan. Las **GLI 2012**, construidas co
 4. Bowerman C, Bhakta NR, Brazzale D, et al. A Race-neutral Approach to the Interpretation of Lung Function Measurements. *Am J Respir Crit Care Med*. 2023;207:768-74.
 5. Beydon N, Davis SD, Lombardi E, et al. An official American Thoracic Society/European Respiratory Society statement: pulmonary function testing in preschool children. *Am J Respir Crit Care Med*. 2007;175:1304-45.
 6. Gaillard EA, Kuehni CE, Turner S, et al. European Respiratory Society clinical practice guidelines for the diagnosis of asthma in children aged 5-16 years. *Eur Respir J*. 2021;58:2004173.
-7. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention, 2025. [ginasthma.org](https://ginasthma.org/).
-8. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 Report. [goldcopd.org](https://goldcopd.org/).
+7. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention, 2026. [ginasthma.org](https://ginasthma.org/).
+8. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 Report. [goldcopd.org](https://goldcopd.org/).
 9. Soriano JB, Alfageme I, Miravitlles M, et al. Prevalence and determinants of COPD in Spain: EPISCAN II. *Arch Bronconeumol*. 2021;57:61-9.
 10. Bellia V, Pistelli R, Catalano F, et al. Quality control of spirometry in the elderly. The SA.R.A. study. *Am J Respir Crit Care Med*. 2000;161:1094-100.

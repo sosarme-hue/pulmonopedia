@@ -34,7 +34,7 @@ What makes FeNO interesting is that it is an **indirect marker of inflammation**
 
 ### 1. Helping to diagnose asthma
 
-When a person has symptoms suggesting asthma (cough, wheeze, chest tightness, breathlessness that comes and goes), a **high FeNO** greatly increases the likelihood of type 2 asthma. The joint UK **BTS/NICE/SIGN 2024** guideline places it among the first tests in adults (together with blood eosinophils) and in children aged 5 to 16. The **2022 ERS guideline on the diagnosis of asthma** also recommends it as a supporting test, and the Spanish **GEMA 5.4 (2024)** guideline considers it a complementary diagnostic criterion when spirometry is inconclusive.
+When a person has symptoms suggesting asthma (cough, wheeze, chest tightness, breathlessness that comes and goes), a **high FeNO** greatly increases the likelihood of type 2 asthma. The joint UK **BTS/NICE/SIGN 2024** guideline places it among the first tests in adults (together with blood eosinophils) and in children aged 5 to 16. The **2022 ERS guideline on the diagnosis of asthma** also recommends it as a supporting test, and the Spanish **GEMA 5.5 (2025)** guideline considers it a complementary diagnostic criterion when spirometry is inconclusive.
 
 Its main limitation is that a **normal FeNO does not rule out asthma**: non-eosinophilic (neutrophilic or paucigranulocytic) asthma, asthma already treated with corticosteroids and asthma in people who smoke can all give low values.
 
@@ -105,8 +105,8 @@ The American Thoracic Society clinical guideline (Dweik and colleagues, 2011) re
 |---|---|---|---|
 | BTS/NICE/SIGN 2024 | ≥50 ppb supports the diagnosis | ≥35 ppb (5-16 years) supports the diagnosis | First-line test alongside blood eosinophils |
 | ERS 2022 (asthma diagnosis) | >50 ppb supports the diagnosis | ERS 2021 paediatric guideline: ≥25 ppb | Complementary test; a low value does not exclude asthma |
-| GEMA 5.4 (2024, Spain) | ≥40 ppb in people not taking inhaled corticosteroids | Lower paediatric cut-offs | Supporting criterion when spirometry does not confirm |
-| GINA 2024-2025 (severe asthma) | ≥20 ppb indicates a type 2 phenotype | — | Phenotyping and choice of biologics |
+| GEMA 5.5 (2025, Spain) | ≥40 ppb in people not taking inhaled corticosteroids | Lower paediatric cut-offs | Supporting criterion when spirometry does not confirm |
+| GINA 2026 (severe asthma) | ≥20 ppb indicates a type 2 phenotype | — | Phenotyping and choice of biologics |
 
 The figures do not fully agree because each guideline strikes a different balance between not missing cases (sensitivity) and not diagnosing asthma in people who do not have it (specificity). The higher the cut-off, the more certain the diagnosis, but the more cases of asthma go undetected.
 
@@ -188,6 +188,6 @@ None of note. Some people feel slightly short of breath from blowing slowly for 
 3. Louis R, Satia I, Ojanguren I, et al. European Respiratory Society guidelines for the diagnosis of asthma in adults. *Eur Respir J*. 2022;60:2101585.
 4. Gaillard EA, Kuehni CE, Turner S, et al. European Respiratory Society clinical practice guidelines for the diagnosis of asthma in children aged 5-16 years. *Eur Respir J*. 2021;58:2004173.
 5. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024. [NICE](https://www.nice.org.uk/guidance/ng245).
-6. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2024 and 2025 reports. [ginasthma.org](https://ginasthma.org/).
-7. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/).
+6. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2026 report. [ginasthma.org](https://ginasthma.org/).
+7. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/).
 8. Powell H, Murphy VE, Taylor DR, et al. Management of asthma in pregnancy guided by measurement of fraction of exhaled nitric oxide: a double-blind, randomised controlled trial. *Lancet*. 2011;378:983-90.

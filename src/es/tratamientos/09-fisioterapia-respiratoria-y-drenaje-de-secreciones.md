@@ -11,7 +11,7 @@ rel: enfermedades/bronquiectasias, enfermedades/fibrosis-quistica, tratamientos/
 **En resumen**
 
 - **Qué es:** Un conjunto de técnicas de respiración, tos y dispositivos sencillos que ayudan a mover y expulsar la mucosidad de los bronquios.
-- **Para quién:** Personas que producen mucho esputo a diario, sobre todo con [bronquiectasias](../../enfermedades/bronquiectasias/) o [fibrosis quística](../../enfermedades/fibrosis-quistica/), algunas con EPOC hipersecretora, y personas con tos débil por enfermedades neuromusculares.
+- **Para quién:** Personas que producen mucho esputo a diario, sobre todo con [bronquiectasias](../../enfermedades/bronquiectasias/) (la guía ERS de 2025 recomienda enseñarla a todas las personas con esta enfermedad) o [fibrosis quística](../../enfermedades/fibrosis-quistica/), algunas con EPOC hipersecretora, y personas con tos débil por enfermedades neuromusculares.
 - **Cómo se hace:** Lo enseña un fisioterapeuta respiratorio; después se practica en casa una o dos veces al día, de 10 a 30 minutos.
 - **Cuándo pedir ayuda:** Si la mucosidad aumenta, cambia de color o se acompaña de fiebre o ahogo, o si aparece sangre al toser.
 
@@ -31,7 +31,7 @@ La fisioterapia respiratoria es más amplia que el drenaje: incluye también la 
 
 | Situación | Papel del drenaje de secreciones |
 |---|---|
-| [Bronquiectasias](../../enfermedades/bronquiectasias/) con expectoración diaria | Recomendado por todas las guías (ERS 2017, BTS 2019, SEPAR 2018); pilar del tratamiento |
+| [Bronquiectasias](../../enfermedades/bronquiectasias/) con expectoración diaria | Recomendado por todas las guías (ERS 2025, BTS 2019, SEPAR 2018); la ERS 2025 lo recomienda con fuerza para **todas** las personas con bronquiectasias, no solo para las que expectoran a diario; pilar del tratamiento |
 | [Fibrosis quística](../../enfermedades/fibrosis-quistica/) | Parte esencial del tratamiento diario desde el diagnóstico, aunque los moduladores de CFTR han reducido la mucosidad en muchas personas |
 | [Discinesia ciliar primaria](../../enfermedades/discinesia-ciliar-primaria/) | Imprescindible, porque los cilios no funcionan |
 | [EPOC](../../enfermedades/epoc/) con mucha expectoración | Útil en personas seleccionadas; no de rutina en todas |
@@ -92,13 +92,15 @@ Cuando los músculos respiratorios son débiles, la tos no tiene fuerza suficien
 - **Manitol inhalado** y **dornasa alfa** (esta última solo en la fibrosis quística; en bronquiectasias de otras causas no funciona y puede ser perjudicial).
 - **Mucolíticos orales** como la carbocisteína o la N-acetilcisteína: efecto modesto (ver [mucolíticos y antitusivos](../../farmacos/mucoliticos-y-antitusivos/)).
 
+En las bronquiectasias, la guía ERS de 2025 sugiere añadir estos tratamientos mucoactivos (suero hipertónico, manitol, mucolíticos) **solo cuando la fisioterapia por sí sola no controla los síntomas**, y con una recomendación condicional, porque la evidencia es de muy baja calidad.
+
 ## Qué dice la evidencia
 
 Los ensayos sobre fisioterapia respiratoria son pequeños y difíciles de hacer a ciegas, de modo que la calidad de la evidencia es moderada o baja. Aun así, las guías coinciden en recomendarla:
 
-- La **guía ERS de bronquiectasias de 2017** recomienda que las personas con tos productiva crónica o dificultad para expectorar aprendan una técnica de drenaje con un fisioterapeuta y la practiquen una o dos veces al día.
+- La **guía ERS de bronquiectasias de 2025** (Chalmers y colaboradores), que sustituye a la de 2017, refuerza la recomendación: pasa de condicional a **fuerte** y la amplía a **todas las personas con bronquiectasias**, no solo a las que tienen tos productiva crónica o dificultad para expectorar. Insiste en usar las técnicas sobre todo durante las exacerbaciones y recomienda también la [rehabilitación respiratoria](../rehabilitacion-respiratoria/) a quienes tienen limitada la capacidad de ejercicio.
 - La **guía BTS de bronquiectasias de 2019** recomienda enseñar técnicas de drenaje a todas las personas con bronquiectasias y revisarlas periódicamente.
-- La **declaración de la ERS de 2023** sobre técnicas de drenaje en adultos con bronquiectasias (Herrero-Cortina y colaboradores) concluye que mejoran la expectoración, la tos y la calidad de vida, y que deben adaptarse a cada persona.
+- La **declaración de la ERS de 2023** sobre técnicas de drenaje en adultos con bronquiectasias (Herrero-Cortina y colaboradores) revisó 30 ensayos y concluye que mejoran la expectoración, reducen el impacto de la tos y el riesgo de exacerbaciones y mejoran la calidad de vida, y que deben adaptarse a cada persona.
 - Un ensayo español con ELTGOL (Muñoz y colaboradores, 2018) encontró menos exacerbaciones y mejor calidad de vida al cabo de un año frente a un placebo de ejercicios de estiramiento.
 - En la fibrosis quística, las revisiones Cochrane muestran beneficios a corto plazo sobre la expectoración, sin una técnica claramente superior.
 
@@ -132,10 +134,12 @@ Son técnicas seguras. Puede aparecer cansancio, algo de broncoespasmo con el su
 
 ## Fuentes
 
-1. Polverino E, Goeminne PC, McDonnell MJ, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
-2. Hill AT, Sullivan AL, Chalmers JD, et al. British Thoracic Society guideline for bronchiectasis in adults. *Thorax*. 2019;74(Suppl 1):1-69.
-3. Herrero-Cortina B, Lee AL, Oliveira A, et al. European Respiratory Society statement on airway clearance techniques in adults with bronchiectasis. *Eur Respir J*. 2023.
-4. Martínez-García MA, Máiz L, Olveira C, et al. Normativa sobre el tratamiento de las bronquiectasias en el adulto (SEPAR). *Arch Bronconeumol*. 2018;54:88-98.
-5. Muñoz G, de Gracia J, Buxó M, Álvarez A, Vendrell M. Long-term benefits of airway clearance in bronchiectasis: a randomised placebo-controlled trial. *Eur Respir J*. 2018;51:1701926.
-6. Toussaint M, Chatwin M, Gonzales J, Berlowitz DJ. 228th ENMC International Workshop: Airway clearance techniques in neuromuscular disorders. *Neuromuscul Disord*. 2018;28:289-298.
-7. McIlwaine M, Button B, Nevitt SJ. Positive expiratory pressure physiotherapy for airway clearance in people with cystic fibrosis. *Cochrane Database Syst Rev*. 2019.
+1. Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society clinical practice guideline for the management of adult bronchiectasis. *Eur Respir J*. 2025;66(6):2501126. doi:10.1183/13993003.01126-2025
+2. The European Respiratory Society guideline for management of adult bronchiectasis: clinical summary. *Breathe*. 2026;22(2):260001.
+3. Polverino E, Goeminne PC, McDonnell MJ, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
+4. Hill AT, Sullivan AL, Chalmers JD, et al. British Thoracic Society guideline for bronchiectasis in adults. *Thorax*. 2019;74(Suppl 1):1-69.
+5. Herrero-Cortina B, Lee AL, Oliveira A, et al. European Respiratory Society statement on airway clearance techniques in adults with bronchiectasis. *Eur Respir J*. 2023;62(1):2202053. doi:10.1183/13993003.02053-2022
+6. Martínez-García MA, Máiz L, Olveira C, et al. Normativa sobre el tratamiento de las bronquiectasias en el adulto (SEPAR). *Arch Bronconeumol*. 2018;54:88-98.
+7. Muñoz G, de Gracia J, Buxó M, Álvarez A, Vendrell M. Long-term benefits of airway clearance in bronchiectasis: a randomised placebo-controlled trial. *Eur Respir J*. 2018;51:1701926.
+8. Toussaint M, Chatwin M, Gonzales J, Berlowitz DJ. 228th ENMC International Workshop: Airway clearance techniques in neuromuscular disorders. *Neuromuscul Disord*. 2018;28:289-298.
+9. McIlwaine M, Button B, Nevitt SJ. Positive expiratory pressure physiotherapy for airway clearance in people with cystic fibrosis. *Cochrane Database Syst Rev*. 2019.

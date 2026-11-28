@@ -58,7 +58,7 @@ La **fiebre Q** la causa *Coxiella burnetii*, presente en **cabras, ovejas y vac
 
 ## En cifras
 
-- Según el **Centro Europeo para la Prevención y el Control de Enfermedades** (ECDC), en **2021** la Unión Europea y el Espacio Económico Europeo notificaron **10.723 casos** de legionelosis, una tasa de **2,4 por 100.000 habitantes**, la más alta registrada hasta entonces. Alrededor del **70 %** de los casos los notifican cuatro países: **Italia, Francia, España y Alemania**. La **mortalidad** ronda el **8-10 %**, y es mayor en personas mayores, inmunodeprimidas o con infección adquirida en el hospital.
+- Según el **Centro Europeo para la Prevención y el Control de Enfermedades** (ECDC), la tasa de legionelosis notificada en la Unión Europea y el Espacio Económico Europeo no ha dejado de subir: en **2024** alcanzó **3,4 casos por 100.000 habitantes**, la más alta registrada hasta la fecha. Alrededor del **70 %** de los casos los notifican cuatro países: **Italia, Francia, España y Alemania**. La **mortalidad** ronda el **8-10 %**, y es mayor en personas mayores, inmunodeprimidas o con infección adquirida en el hospital.
 - España notifica cada año del orden de un **millar o más** de casos de legionelosis, una **enfermedad de declaración obligatoria**. El brote de **Murcia de julio de 2001**, ligado a torres de refrigeración, es uno de los **mayores del mundo**, con cerca de **450 casos confirmados** y unos 800 sospechosos.
 - En la mayoría de los estudios, la legionela causa un **2-9 %** de las neumonías adquiridas en la comunidad que ingresan, y una proporción mayor de las que requieren **UCI**.
 - *Mycoplasma pneumoniae* causa una parte importante de las neumonías en niños en edad escolar y adultos jóvenes, que aumenta mucho en los años epidémicos.
@@ -113,7 +113,7 @@ Ningún síntoma permite saber con seguridad qué germen causa una neumonía, pe
 
 ## Tratamiento
 
-El tratamiento sigue las normativas de **neumonía adquirida en la comunidad** (ATS/IDSA 2019 y SEPAR), adaptado al germen cuando se conoce. Ver [guía de actuación de la neumonía adquirida en la comunidad](../../guias-de-actuacion/neumonia-adquirida-en-la-comunidad/) y [antibióticos en las infecciones respiratorias](../../farmacos/antibioticos-respiratorios/).
+El tratamiento sigue las normativas de **neumonía adquirida en la comunidad** (ATS/IDSA 2019, actualizada por la ATS en 2025, y SEPAR), adaptado al germen cuando se conoce. Ver [guía de actuación de la neumonía adquirida en la comunidad](../../guias-de-actuacion/neumonia-adquirida-en-la-comunidad/) y [antibióticos en las infecciones respiratorias](../../farmacos/antibioticos-respiratorios/).
 
 | Germen | Antibióticos de elección | Duración orientativa |
 |---|---|---|
@@ -180,9 +180,10 @@ La mayoría de las neumonías por **micoplasma** y **clamidias** se curan bien, 
 
 **Guías y documentos recientes (2022-2026)**
 
-8. European Centre for Disease Prevention and Control. Legionnaires' disease. Annual Epidemiological Report for 2021. Estocolmo: ECDC; 2023.
+8. European Centre for Disease Prevention and Control. Legionnaires' disease. Annual Epidemiological Report for 2024. Estocolmo: ECDC; 2026. [ecdc.europa.eu](https://www.ecdc.europa.eu/en/publications-data/legionnaires-disease-annual-epidemiological-report-2024)
 9. Real Decreto 487/2022, de 21 de junio, por el que se establecen los requisitos sanitarios para la prevención y el control de la legionelosis. *BOE*. 2022.
 10. World Health Organization. Disease Outbreak News: Psittacosis – European region. 5 de marzo de 2024.
 11. European Centre for Disease Prevention and Control. Informes sobre el aumento de infecciones por *Mycoplasma pneumoniae* en Europa. Diciembre de 2023.
+12. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and management of community-acquired pneumonia: an official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2025. [doi:10.1164/rccm.202507-1692ST](https://doi.org/10.1164/rccm.202507-1692ST)
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

@@ -29,6 +29,8 @@ Se pide, sobre todo, para:
 - **Comprobar la posición** de tubos, catéteres, drenajes y marcapasos.
 - **Seguimiento** de derrames, neumotórax o enfermedades intersticiales.
 
+Los criterios de idoneidad del Colegio Americano de Radiología (ACR, actualización de 2024) consideran la radiografía la **primera prueba indicada** ante una infección respiratoria aguda cuando se sospecha neumonía, cuando la exploración o las constantes (temperatura, frecuencia cardiaca y respiratoria, oxígeno) están alteradas o cuando hay factores de riesgo de mala evolución. Si la exploración y las constantes son normales y no hay factores de riesgo, su utilidad es dudosa y se decide caso por caso. La guía de neumonía de la ATS de 2025 acepta además la [ecografía pulmonar](../ecografia-toracica/) como alternativa a la radiografía en centros con personal con experiencia.
+
 **No sirve como cribado** del cáncer de pulmón: en el ensayo PLCO (Oken y cols., *JAMA*, 2011), con más de 150.000 participantes, la radiografía anual no redujo la mortalidad por cáncer de pulmón. Para eso se usa la [TC de baja dosis](../cribado-del-cancer-de-pulmon/).
 
 ## Cómo prepararse
@@ -78,6 +80,8 @@ Un orden habitual, para no olvidar nada, es de fuera adentro: partes blandas y h
 - **Línea pleural**: una línea fina sin vasos pulmonares por fuera es típica del neumotórax.
 
 ### Qué significan los términos del informe
+
+Los radiólogos usan el vocabulario del glosario de la Sociedad Fleischner, cuya cuarta edición se publicó en 2024. Desde su edición de 2008, el glosario prefiere el término **opacidad** y desaconseja «infiltrado», que es impreciso, aunque todavía se lee en muchos informes.
 
 | Término | Qué quiere decir | Causas frecuentes |
 |---|---|---|
@@ -135,8 +139,10 @@ Desde 2021, la Organización Mundial de la Salud acepta el uso de **programas de
 1. Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society guideline for pleural disease. *Thorax*. 2023;78(Suppl 3):s1-s42.
 2. Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-e47.
 3. Metlay JP, Waterer GW, Long AC, et al. Diagnosis and treatment of adults with community-acquired pneumonia. An official clinical practice guideline of the ATS and IDSA. *Am J Respir Crit Care Med*. 2019;200:e45-e67.
-4. Oken MM, Hocking WG, Kvale PA, et al. Screening by chest radiograph and lung cancer mortality: the PLCO randomized trial. *JAMA*. 2011;306:1865-73.
-5. World Health Organization. WHO consolidated guidelines on tuberculosis. Module 2: screening – systematic screening for tuberculosis disease. Ginebra: OMS; 2021.
-6. Hansell DM, Bankier AA, MacMahon H, et al. Fleischner Society: glossary of terms for thoracic imaging. *Radiology*. 2008;246:697-722.
-7. Consejo de Seguridad Nuclear (CSN). La radiación natural y las dosis en medicina. Información divulgativa.
-8. MedlinePlus. [Radiografía de tórax](https://medlineplus.gov/spanish/ency/article/003804.htm).
+4. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline. *Am J Respir Crit Care Med*. 2025;212(1). doi:10.1164/rccm.202507-1692ST (actualización parcial de la guía de 2019).
+5. Oken MM, Hocking WG, Kvale PA, et al. Screening by chest radiograph and lung cancer mortality: the PLCO randomized trial. *JAMA*. 2011;306:1865-73.
+6. World Health Organization. WHO consolidated guidelines on tuberculosis. Module 2: screening – systematic screening for tuberculosis disease. Ginebra: OMS; 2021.
+7. Bankier AA, et al. Fleischner Society: Glossary of Terms for Thoracic Imaging. *Radiology*. 2024;310(2):e232558. doi:10.1148/radiol.232558.
+8. Expert Panel on Thoracic Imaging. ACR Appropriateness Criteria® Acute Respiratory Illness in Immunocompetent Patients: 2024 Update. *J Am Coll Radiol*. 2025. [jacr.org](https://www.jacr.org/article/S1546-1440(25)00120-6/fulltext).
+9. Consejo de Seguridad Nuclear (CSN). La radiación natural y las dosis en medicina. Información divulgativa.
+10. MedlinePlus. [Radiografía de tórax](https://medlineplus.gov/spanish/ency/article/003804.htm).

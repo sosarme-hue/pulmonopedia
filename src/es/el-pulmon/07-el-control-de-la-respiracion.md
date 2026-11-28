@@ -95,5 +95,5 @@ Durante décadas se enseñó que algunas personas con [EPOC](../../enfermedades/
 5. O'Driscoll BR, Howard LS, Earis J, Mak V. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
 6. American Academy of Sleep Medicine. *International Classification of Sleep Disorders*, 3.ª ed., revisión de texto (ICSD-3-TR). AASM; 2023.
 7. Randerath W, Verbraecken J, Andreas S, et al. Definition, discrimination, diagnosis and treatment of central breathing disturbances during sleep. *Eur Respir J*. 2017;49:1600959.
-8. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [2025 report](https://goldcopd.org/).
+8. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 9. Nobel Prize Outreach. [The Nobel Prize in Physiology or Medicine 1938: Corneille Heymans](https://www.nobelprize.org/prizes/medicine/1938/summary/).

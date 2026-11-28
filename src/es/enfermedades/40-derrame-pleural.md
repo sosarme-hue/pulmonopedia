@@ -188,5 +188,6 @@ Complicaciones: **empiema** y sepsis, **engrosamiento pleural** y fibrotórax (u
 
 10. Roberts ME, et al. British Thoracic Society Guideline for pleural disease. *Thorax*. 2023;78(Suppl 3):s1-42.
 11. Bedawi EO, et al. ERS/ESTS statement on the management of pleural infection in adults. *Eur Respir J*. 2023;61:2201062.
+12. Sundaralingam A, Grabczak EM, Burra P, et al. ERS statement on benign pleural effusions in adults. *Eur Respir J*. 2024;64:2302307. [doi:10.1183/13993003.02307-2023](https://doi.org/10.1183/13993003.02307-2023)
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

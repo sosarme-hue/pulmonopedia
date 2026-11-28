@@ -29,7 +29,7 @@ Dentro de las células, el **AMP cíclico (AMPc)** relaja el músculo liso bronq
 
 ### Para quién
 
-El roflumilast (ejemplo de marca: Daxas) está autorizado en Europa como **tratamiento de mantenimiento añadido** a los broncodilatadores en adultos con **EPOC grave (FEV₁ posbroncodilatador inferior al 50 %) asociada a bronquitis crónica** (tos y expectoración crónicas) y **antecedentes de agudizaciones frecuentes**. La guía **GOLD 2025** y **GesEPOC** lo sitúan como opción en personas que siguen teniendo [agudizaciones](../../enfermedades/exacerbaciones-de-la-epoc/) pese a un tratamiento inhalado doble o triple, especialmente si han requerido **ingreso** en el último año, y como alternativa cuando los eosinófilos en sangre son bajos (menos de 100 células/µL) y el corticoide inhalado aporta poco. Ver [guía de la EPOC estable](../../guias-de-actuacion/epoc-estable/).
+El roflumilast (ejemplo de marca: Daxas) está autorizado en Europa como **tratamiento de mantenimiento añadido** a los broncodilatadores en adultos con **EPOC grave (FEV₁ posbroncodilatador inferior al 50 %) asociada a bronquitis crónica** (tos y expectoración crónicas) y **antecedentes de agudizaciones frecuentes**. La guía **GOLD 2026** y **GesEPOC** lo sitúan como opción en personas que siguen teniendo [agudizaciones](../../enfermedades/exacerbaciones-de-la-epoc/) pese a un tratamiento inhalado doble o triple, especialmente si han requerido **ingreso** en el último año, y como alternativa cuando los eosinófilos en sangre son bajos (menos de 100 células/µL) y el corticoide inhalado aporta poco. Ver [guía de la EPOC estable](../../guias-de-actuacion/epoc-estable/).
 
 **No es un broncodilatador de rescate** y no está indicado en el asma.
 
@@ -109,8 +109,8 @@ En una persona con EPOC que sigue agudizando con tratamiento inhalado correcto (
 
 ## Fuentes
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informes 2025 y 2026. [goldcopd.org](https://goldcopd.org/).
-2. Miravitlles M, et al. Guía española de la enfermedad pulmonar obstructiva crónica (GesEPOC) 2021: tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informes 2026 y 2026. [goldcopd.org](https://goldcopd.org/).
+2. Miravitlles M, et al. Actualización 2025 de la Guía Española de la EPOC (GesEPOC): tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2025;61:766-82.
 3. Calverley PM, et al. Roflumilast in symptomatic chronic obstructive pulmonary disease: two randomised clinical trials. *Lancet*. 2009;374:685-94.
 4. Martinez FJ, et al. Effect of roflumilast on exacerbations in patients with severe chronic obstructive pulmonary disease uncontrolled by combination therapy (REACT). *Lancet*. 2015;385:857-66.
 5. Devereux G, et al. Effect of theophylline as adjunct to inhaled corticosteroids on exacerbations in patients with COPD: a randomized clinical trial (TWICS). *JAMA*. 2018;320:1548-59.

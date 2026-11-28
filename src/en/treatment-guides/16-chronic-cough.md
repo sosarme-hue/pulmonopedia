@@ -10,7 +10,7 @@ rel: enfermedades/tos-cronica, diagnostico/espirometria, diagnostico/fraccion-ex
 ---
 **In brief**
 
-- **Reference guideline:** the **European Respiratory Society (ERS) 2020** guideline on the diagnosis and treatment of chronic cough in adults and children, and the **British Thoracic Society (BTS) 2023 clinical statement** on chronic cough in adults; in Spain, the 2015 SEPAR recommendations.
+- **Reference guideline:** the **European Respiratory Society (ERS) 2020** guideline on the diagnosis and treatment of chronic cough in adults and children (still the current version in 2026), the **British Thoracic Society (BTS) 2023 clinical statement** on chronic cough in adults, the **2025 German Respiratory Society (DGP) guideline** and, in Spain, the 2015 SEPAR recommendations.
 - **First step:** look for red flags, review smoking and medicines (especially **ACE inhibitors**), and arrange a **chest X-ray** and **spirometry** (with FeNO or blood eosinophils if available).
 - **When to step up:** treat **treatable traits** (asthma or eosinophilic bronchitis, rhinosinusitis, reflux); if the cough persists despite this, it is **refractory chronic cough**: speech and language therapy or physiotherapy, **low-dose morphine**, gabapentin or pregabalin, or gefapixant.
 - **When to refer or go to A&E:** refer if there are red flags, an abnormal X-ray or refractory cough. Call **112 in Europe, or your local emergency number**, if you cough up a lot of blood, are severely breathless or have chest pain.
@@ -24,7 +24,10 @@ This page is an **educational summary** of current guidelines for informed patie
 | **ERS guidelines on the diagnosis and treatment of chronic cough in adults and children** (Morice et al.) | ERS | 2020 | The concept of **cough hypersensitivity**; GRADE recommendations on tests and medicines |
 | **BTS clinical statement on chronic cough in adults** (Parker et al.) | BTS | 2023 | Practical algorithm for primary and secondary care in the UK |
 | CHEST guideline and expert panel reports (Irwin et al.) | ACCP (CHEST) | 2018 | Cause-based approach; unexplained chronic cough (2016) |
+| **German Respiratory Society (DGP) guideline on the diagnosis and treatment of adult patients with cough** | DGP | 2025 (English translation in *Respiration*, 2026) | The most recent European national guideline: 12 key questions for specialists, including refractory chronic cough |
 | Chronic cough: SEPAR recommendations (Pacheco et al.) | SEPAR | 2015 | Spanish reference |
+
+As of November 2026, neither the ERS nor the ACCP (CHEST) has published a newer chronic cough guideline, so ERS 2020 and BTS 2023 remain the reference; the 2025 German guideline and recent reviews (such as the editorial by Domingo et al. in *Archivos de Bronconeumología*, 2025) keep the same cough hypersensitivity and treatable-traits approach.
 
 In children, chronic cough is defined from **4 weeks** and is investigated differently (ERS 2020); this guide focuses on adults. The condition is explained on the [chronic cough](../../enfermedades/tos-cronica/) page.
 
@@ -95,10 +98,10 @@ The ERS 2020 guideline **advises against** treating reflux with proton pump inhi
 | **Speech and language therapy or physiotherapy for cough suppression** | ERS 2020: conditional recommendation for | Cough control techniques, hydration, nasal breathing, laryngeal work; no side effects |
 | **Low-dose slow-release morphine** (5-10 mg twice daily) | ERS 2020: conditional recommendation for (Morice trial, 2007) | Assess response after one week; watch for constipation and drowsiness. Codeine is not recommended |
 | **Gabapentin or pregabalin** | ERS 2020: conditional recommendation for | Start low; dizziness, drowsiness; caution in older people and kidney impairment. In the UK, note their controlled drug status |
-| **Gefapixant** (P2X3 receptor antagonist), 45 mg twice daily | **COUGH-1 and COUGH-2** trials (*Lancet*, 2022): modest reduction in cough frequency versus placebo | Authorised by the **EMA in September 2023** for refractory or unexplained chronic cough; the FDA has not approved it. Typical side effect: **taste disturbance**. Availability varies by country |
+| **Gefapixant** (P2X3 receptor antagonist), 45 mg twice daily | **COUGH-1 and COUGH-2** trials (*Lancet*, 2022): modest reduction in cough frequency versus placebo | Authorised by the **EMA in September 2023** for refractory or unexplained chronic cough, and still authorised in the EU in 2026; the FDA has not approved it. Typical side effect: **taste disturbance**. Availability varies by country |
 | Low-dose amitriptyline | Limited evidence | Used in some centres |
 
-**Over-the-counter cough medicines** (dextromethorphan, syrups) are of little use in chronic cough; see [mucolytics and cough suppressants](../../farmacos/mucoliticos-y-antitusivos/). Other P2X3 antagonists (such as camlipixant) and centrally acting medicines are in research.
+**Over-the-counter cough medicines** (dextromethorphan, syrups) are of little use in chronic cough; see [mucolytics and cough suppressants](../../farmacos/mucoliticos-y-antitusivos/). **Camlipixant**, another P2X3 antagonist, gave mixed results in the phase 3 trials **CALM-1** (reduced cough frequency at 12 weeks) and **CALM-2** (no difference from placebo at 24 weeks), and in **July 2026** GSK stopped its development for refractory chronic cough because of limited efficacy. Other centrally and peripherally acting medicines remain in research.
 
 Refractory cough often coexists with [dysfunctional breathing or inducible laryngeal obstruction](../../enfermedades/respiracion-disfuncional-y-obstruccion-laringea-inducible/), which improve with speech and language therapy.
 
@@ -133,6 +136,8 @@ Refractory cough often coexists with [dysfunctional breathing or inducible laryn
 - It advises against empirical PPIs without acid reflux symptoms and against long-term macrolides.
 - It supports **low-dose morphine** and **speech and language therapy** in refractory cough.
 - The first specific medicines arrived: **gefapixant** (EU, 2023).
+- In **2025** the German Respiratory Society updated its guideline (fourth edition), with the same treatable-traits and refractory cough approach.
+- In **2026** development of **camlipixant** was stopped after mixed phase 3 results: for now, gefapixant is the only P2X3 antagonist authorised in Europe.
 - The BTS 2023 statement recommends **FeNO or eosinophils** early on and the development of specialist **cough services**.
 
 ## Common mistakes
@@ -165,3 +170,6 @@ See also [when should I worry about a cough?](../../preguntas-frecuentes/cuando-
 6. Morice AH, Menon MS, Mulrennan SA, et al. Opiate therapy in chronic cough. *Am J Respir Crit Care Med*. 2007;175(4):312-315.
 7. Pacheco A, de Diego A, Domingo C, et al. Chronic cough. *Arch Bronconeumol*. 2015;51(11):579-589.
 8. European Medicines Agency. Lyfnua (gefapixant): EPAR. [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/lyfnua)
+9. Deutsche Gesellschaft für Pneumologie und Beatmungsmedizin (DGP). Fachärztliche Diagnostik und Therapie von erwachsenen Patienten mit Husten (S2k). *Pneumologie*. 2025;79(5):329-357. doi:10.1055/a-2550-3738. English translation: *Respiration*. 2026;105:998-1028. doi:10.1159/000549999
+10. Domingo C, Crespo-Lessmann A, McGarvey L. A new horizon for an old disease: modern strategies for approaching chronic cough. *Arch Bronconeumol*. 2025. doi:10.1016/j.arbres.2025.07.020
+11. GSK. Announcement of the camlipixant phase 3 results (CALM-1 and CALM-2) and decision not to progress development in refractory chronic cough. 17 July 2026.

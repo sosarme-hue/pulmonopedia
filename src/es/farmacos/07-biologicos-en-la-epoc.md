@@ -35,7 +35,7 @@ Ejemplos de marca, solo como ejemplo: Dupixent® (dupilumab) y Nucala® (mepoliz
 - **BOREAS** (Bhatt y colaboradores, *N Engl J Med*, 2023): 939 personas de 40 a 80 años con EPOC, exfumadoras o fumadoras, con síntomas de bronquitis crónica, **eosinófilos ≥ 300 células/µL** y agudizaciones pese a la triple terapia. El dupilumab redujo las agudizaciones moderadas o graves un **30 %**, mejoró el **FEV₁** en unos 80 mL a las 12 semanas y mejoró la calidad de vida y los síntomas.
 - **NOTUS** (Bhatt y colaboradores, *N Engl J Med*, 2024): con un diseño similar, confirmó una reducción del **34 %** de las agudizaciones y la mejora de la función pulmonar.
 
-Fue el **primer biológico** aprobado para la EPOC en el mundo. El informe **GOLD 2025** lo incorpora como opción en personas con agudizaciones pese a la triple terapia y eosinófilos ≥ 300.
+Fue el **primer biológico** aprobado para la EPOC en el mundo. El informe **GOLD 2026** lo incorpora como opción en personas con agudizaciones pese a la triple terapia y eosinófilos ≥ 300.
 
 ### Mepolizumab
 
@@ -44,7 +44,7 @@ Fue el **primer biológico** aprobado para la EPOC en el mundo. El informe **GOL
 
 ## Para quién están indicados
 
-De acuerdo con las fichas técnicas y el informe **GOLD 2025**, se valora un biológico en personas con EPOC que cumplen **todo** lo siguiente:
+De acuerdo con las fichas técnicas y el informe **GOLD 2026**, se valora un biológico en personas con EPOC que cumplen **todo** lo siguiente:
 
 1. **Diagnóstico confirmado** de EPOC con [espirometría](../../diagnostico/espirometria/).
 2. Tratamiento inhalado optimizado, en general **triple terapia** (corticoide + LABA + LAMA), o doble broncodilatación si el corticoide no es adecuado. Ver [inhaladores combinados](../terapia-doble-y-triple-inhalada/).
@@ -103,8 +103,8 @@ Los fármacos dirigidos contra la **IL-33** son interesantes porque podrían ser
 
 ## Fuentes
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-2. Miravitlles M, et al. Guía española de la EPOC (GesEPOC) 2021. Actualización del tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+2. Miravitlles M, et al. Actualización 2025 de la Guía Española de la EPOC (GesEPOC): tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2025;61:766-82.
 3. Bhatt SP, et al. Dupilumab for COPD with type 2 inflammation indicated by eosinophil counts (BOREAS). *N Engl J Med*. 2023;389:205-14.
 4. Bhatt SP, et al. Dupilumab for COPD with blood eosinophil evidence of type 2 inflammation (NOTUS). *N Engl J Med*. 2024;390:2274-83.
 5. Sciurba FC, et al. Mepolizumab to prevent exacerbations of COPD with an eosinophilic phenotype (MATINEE). *N Engl J Med*. 2025.

@@ -23,7 +23,7 @@ It is used mainly for:
 
 - **[Pleural effusion](../../enfermedades/derrame-pleural/)**: detecting fluid between the pleura and the lung, estimating how much there is and seeing whether it is simple or divided by septations. It detects **5 to 20 mL**, whereas a frontal [chest X-ray](../radiografia-de-torax/) needs about **200 mL** to blunt the costophrenic angle.
 - **[Pneumothorax](../../enfermedades/neumotorax/)**: checking for air between the two layers of the pleura, especially in people lying flat (trauma, intensive care), in whom the X-ray often misses it.
-- **Consolidation**: [pneumonia](../../enfermedades/neumonia-adquirida-en-la-comunidad/), atelectasis (collapse), lung infarcts caused by [pulmonary embolism](../../enfermedades/tromboembolismo-pulmonar/).
+- **Consolidation**: [pneumonia](../../enfermedades/neumonia-adquirida-en-la-comunidad/), atelectasis (collapse), lung infarcts caused by [pulmonary embolism](../../enfermedades/tromboembolismo-pulmonar/). The **2025 ATS** pneumonia guideline suggests that, in centres with well-trained staff, lung ultrasound is an acceptable alternative to the chest X-ray for diagnosing pneumonia in adults (a conditional recommendation based on low-quality evidence).
 - **Interstitial syndrome**: **pulmonary oedema** in heart failure, [ARDS](../../enfermedades/sindrome-de-distres-respiratorio-agudo/), COVID-19 pneumonia or [interstitial lung diseases](../../enfermedades/enfermedades-pulmonares-intersticiales/).
 - **The diaphragm**: measuring how far it moves and how much it thickens during breathing, useful in diaphragm paralysis and [neuromuscular diseases](../../enfermedades/enfermedades-neuromusculares-y-respiracion/).
 - **Guiding procedures**: [thoracentesis](../toracocentesis-y-biopsia-pleural/), insertion of a [chest drain](../../tratamientos/drenaje-toracico-y-pleurodesis/) or biopsy of lesions against the chest wall. The **2023 BTS pleural disease guideline** recommends ultrasound guidance whenever the pleura is punctured.
@@ -63,7 +63,7 @@ Lung ultrasound is read through **signs** with slightly odd names. This table su
 
 ### Combined patterns
 
-A classic protocol for people with acute respiratory failure is the **BLUE protocol** (Lichtenstein and Mezière, *Chest*, 2008), which linked each pattern to a diagnosis and was correct in about **90%** of cases in the original study:
+A classic protocol for people with acute respiratory failure is the **BLUE protocol** (Lichtenstein and Mezière, *Chest*, 2008), which linked each pattern to a diagnosis and was correct in about **90%** of cases in the original study. The 2012 international recommendations on point-of-care lung ultrasound have been revised in a **2025 focused update** (published in 2026), which reviewed more than 1,700 new studies and defines the strengths and limits of lung ultrasound as a stand-alone tool:
 
 | Ultrasound pattern | Most likely diagnosis |
 |---|---|
@@ -92,7 +92,7 @@ With the probe below the ribs, the **excursion** (how many centimetres the diaph
 
 ### Lung ultrasound score
 
-In intensive care and during COVID-19, the **lung ultrasound score** became popular: each of the 12 regions scores 0 to 3 points (0 = A-lines; 1 = separate B-lines; 2 = confluent B-lines; 3 = consolidation). The total ranges from **0 to 36**: the higher it is, the more lung is affected. It is used to track changes in the same person.
+In intensive care and during COVID-19, the **lung ultrasound score** became popular: each of the 12 regions scores 0 to 3 points (0 = A-lines; 1 = separate B-lines; 2 = confluent B-lines; 3 = consolidation). The total ranges from **0 to 36**: the higher it is, the more lung is affected. It is used to track changes in the same person. A European expert consensus on adult, paediatric and neonatal intensive care (ESICM–ESPNIC, 2025) has set out how to use these quantitative scores in the ICU, and the 2025 international update distinguishes between scores that measure lung aeration and those that measure fluid congestion.
 
 ## Example report
 
@@ -147,6 +147,9 @@ Ultrasound uses **sound waves**, not ionising radiation, so it has **no known ri
 1. Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. *Thorax*. 2023;78(Suppl 3):s1-s42.
 2. Laursen CB, Clive A, Hallifax R, et al. European Respiratory Society statement on thoracic ultrasound. *Eur Respir J*. 2021;57:2001519.
 3. Demi L, Wolfram F, Klersy C, et al. New international guidelines and consensus on the use of lung ultrasound. *J Ultrasound Med*. 2023;42:309-44.
-4. Volpicelli G, Elbarbary M, Blaivas M, et al. International evidence-based recommendations for point-of-care lung ultrasound. *Intensive Care Med*. 2012;38:577-91.
+4. Volpicelli G, Elbarbary M, Blaivas M, et al. International evidence-based recommendations for point-of-care lung ultrasound. *Intensive Care Med*. 2012;38:577-91 (updated in 2025; see reference 7).
 5. Lichtenstein DA, Mezière GA. Relevance of lung ultrasound in the diagnosis of acute respiratory failure: the BLUE protocol. *Chest*. 2008;134:117-25.
 6. Balik M, Plasil P, Waldauf P, et al. Ultrasound estimation of volume of pleural fluid in mechanically ventilated patients. *Intensive Care Med*. 2006;32:318-21.
+7. Volpicelli G, Gargani L, Zieleskiewicz L, et al. International evidence-based recommendations for point-of-care lung ultrasound: 2025 focused update of the 2012 recommendations. *Intensive Care Med*. 2026;52(7):1415-46. doi:10.1007/s00134-026-08487-2.
+8. Mongodi S, Cortegiani A, Alonso-Ojembarrena A, et al. ESICM–ESPNIC international expert consensus on quantitative lung ultrasound in intensive care. *Intensive Care Med*. 2025;51:1022-49. doi:10.1007/s00134-025-07932-y.
+9. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline. *Am J Respir Crit Care Med*. 2025;212(1). doi:10.1164/rccm.202507-1692ST.

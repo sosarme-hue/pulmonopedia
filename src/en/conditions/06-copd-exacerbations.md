@@ -190,9 +190,9 @@ Preventing exacerbations is one of the central goals of COPD treatment:
 
 ## Sources
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Prevention, Diagnosis and Management of COPD: 2025 Report](https://goldcopd.org/). Chapter on exacerbations.
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/). Chapter on exacerbations.
 2. Celli BR, et al. An updated definition and severity classification of chronic obstructive pulmonary disease exacerbations: the Rome proposal. *Am J Respir Crit Care Med*. 2021;204:1251-8.
-3. Miravitlles M, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
+3. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82. doi:10.1016/j.arbres.2025.10.008.
 4. Wedzicha JA, et al. Management of COPD exacerbations: a European Respiratory Society/American Thoracic Society guideline. *Eur Respir J*. 2017;49:1600791.
 5. Leuppi JD, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. *JAMA*. 2013;309:2223-31.
 6. Butler CC, et al. C-reactive protein testing to guide antibiotic prescribing for COPD exacerbations (PACE). *N Engl J Med*. 2019;381:111-20.

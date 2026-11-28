@@ -30,7 +30,7 @@ Además, en el embarazo es habitual notar algo de **falta de aire** por los camb
 | [Biológicos](../../farmacos/biologicos-del-asma/) | Valorar con el especialista | Hay más datos tranquilizadores con omalizumab; con los demás, la experiencia es limitada |
 | Inmunoterapia con alérgenos | No empezarla | Si ya la recibías, normalmente se puede mantener |
 
-La recomendación general (GINA 2025, GEMA) es **mantener el tratamiento que controla el asma** y no cambiar de inhalador solo por el embarazo si funciona bien. Revisa la [técnica inhalatoria](../../tratamientos/inhaladores-y-tecnica-inhalatoria/): es el momento de hacerlo bien.
+La recomendación general (GINA 2026, GEMA) es **mantener el tratamiento que controla el asma** y no cambiar de inhalador solo por el embarazo si funciona bien. Revisa la [técnica inhalatoria](../../tratamientos/inhaladores-y-tecnica-inhalatoria/): es el momento de hacerlo bien.
 
 ## Otras medidas importantes
 
@@ -52,8 +52,8 @@ Pide cita pronto si necesitas el inhalador de rescate **más de dos veces por se
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informes 2024 y 2025.
-2. GEMA 5.4. *Guía Española para el Manejo del Asma*. 2024.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. GEMA 5.5. *Guía Española para el Manejo del Asma*. 2025. [gemasma.com](https://www.gemasma.com/).
 3. British Thoracic Society, NICE y SIGN. *Asthma: diagnosis, monitoring and chronic asthma management* (NG245). 2024.
 4. Murphy VE, et al. Severe asthma exacerbations during pregnancy. *Obstet Gynecol*. 2005;106:1046-1054.
 5. Namazy JA, et al. The Xolair Pregnancy Registry (EXPECT): the safety of omalizumab use during pregnancy. *J Allergy Clin Immunol*. 2015;135:407-412.

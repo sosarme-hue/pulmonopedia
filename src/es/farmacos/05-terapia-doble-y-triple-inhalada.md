@@ -50,14 +50,14 @@ Los nombres comerciales cambian de un país a otro y no todas las presentaciones
 
 ### Corticoide + LABA de mantenimiento
 
-Cuando el asma no se controla con corticoide inhalado a dosis baja, las guías **GINA 2025** y **GEMA 5.4 (2024)** recomiendan **añadir un LABA** en el mismo inhalador antes que doblar la dosis de corticoide. Si sigue sin control, se sube a dosis media y, después, se añade un LAMA (triple terapia) antes de valorar los [biológicos](../biologicos-del-asma/).
+Cuando el asma no se controla con corticoide inhalado a dosis baja, las guías **GINA 2026** y **GEMA 5.5 (2025)** recomiendan **añadir un LABA** en el mismo inhalador antes que doblar la dosis de corticoide. Si sigue sin control, se sube a dosis media y, después, se añade un LAMA (triple terapia) antes de valorar los [biológicos](../biologicos-del-asma/).
 
 ### MART: el mismo inhalador para mantenimiento y rescate
 
 La pauta **MART** (*maintenance and reliever therapy*) utiliza un inhalador de **budesonida/formoterol** o **beclometasona/formoterol** a dosis baja **cada día** y también **cada vez que hay síntomas**, en lugar del salbutamol. Funciona porque el **formoterol** actúa en 1-3 minutos y, cada vez que se alivian los síntomas, se recibe también una dosis de corticoide justo cuando la inflamación empeora.
 
 - Reduce las **crisis graves** frente a las pautas fijas con salbutamol de rescate, con una dosis total de corticoide similar o menor (metaanálisis de Sobieraj y colaboradores, *JAMA*, 2018).
-- Es la opción **preferida** en los escalones 3 a 5 del «itinerario 1» de la **GINA** para adolescentes y adultos, y una de las preferentes de la **GEMA 5.4**.
+- Es la opción **preferida** en los escalones 3 a 5 del «itinerario 1» de la **GINA** para adolescentes y adultos, y una de las preferentes de la **GEMA 5.5**.
 - Suele pautarse un máximo de **8 inhalaciones al día** en total; con budesonida/formoterol 200/6 µg se permiten temporalmente hasta 12. Si las necesitas, **consulta**.
 - No se usa con salmeterol ni con vilanterol, que no son de acción rápida.
 
@@ -78,7 +78,7 @@ En España la indicación a demanda de la budesonida/formoterol en el asma leve 
 
 ### Doble broncodilatación (LABA + LAMA)
 
-Según **GOLD 2025** y **GesEPOC**, la combinación LABA + LAMA es el **tratamiento inicial recomendado** en la mayoría de las personas con [EPOC](../../enfermedades/epoc/) sintomática (grupos B y E de GOLD). Mejora el FEV₁, la disnea y la calidad de vida más que cada fármaco por separado. En el ensayo **FLAME** (Wedzicha y colaboradores, *N Engl J Med*, 2016), indacaterol/glicopirronio redujo un **11 %** las agudizaciones frente a salmeterol/fluticasona, con **menos neumonías**.
+Según **GOLD 2026** y **GesEPOC**, la combinación LABA + LAMA es el **tratamiento inicial recomendado** en la mayoría de las personas con [EPOC](../../enfermedades/epoc/) sintomática (grupos B y E de GOLD). Mejora el FEV₁, la disnea y la calidad de vida más que cada fármaco por separado. En el ensayo **FLAME** (Wedzicha y colaboradores, *N Engl J Med*, 2016), indacaterol/glicopirronio redujo un **11 %** las agudizaciones frente a salmeterol/fluticasona, con **menos neumonías**.
 
 GOLD **ya no recomienda la combinación LABA + corticoide** en la EPOC: si hay indicación de corticoide, es preferible la triple terapia.
 
@@ -131,10 +131,10 @@ Enjuágate la boca tras cada uso si tu inhalador contiene corticoide.
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-2. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/).
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-4. Miravitlles M, et al. Guía española de la EPOC (GesEPOC) 2021. Actualización del tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+4. Miravitlles M, et al. Actualización 2025 de la Guía Española de la EPOC (GesEPOC): tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2025;61:766-82.
 5. O'Byrne PM, et al. Inhaled combined budesonide-formoterol as needed in mild asthma (SYGMA 1). *N Engl J Med*. 2018;378:1865-76.
 6. Bateman ED, et al. As-needed budesonide-formoterol versus maintenance budesonide in mild asthma (SYGMA 2). *N Engl J Med*. 2018;378:1877-87.
 7. Beasley R, et al. Controlled trial of budesonide-formoterol as needed for mild asthma (Novel START). *N Engl J Med*. 2019;380:2020-30.

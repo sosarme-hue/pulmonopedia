@@ -149,6 +149,7 @@ En el empiema el líquido se vuelve espeso y se divide en compartimentos. Ademá
 9. Bhatnagar R, et al. Effect of thoracoscopic talc poudrage vs talc slurry via chest tube on pleurodesis failure rate (TAPPS). *JAMA*. 2020;323:60-9.
 10. Rahman NM, et al. Intrapleural use of tissue plasminogen activator and DNase in pleural infection (MIST2). *N Engl J Med*. 2011;365:518-26.
 11. Janssen JP, et al. Safety of pleurodesis with talc poudrage in malignant pleural effusion: a prospective cohort study. *Lancet*. 2007;369:1535-9.
-12. MedlinePlus. [Colocación de una sonda pleural](https://medlineplus.gov/spanish/ency/article/002947.htm).
+12. Walker S, Hallifax R, Ricciardi S, et al. Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax. *Eur Respir J*. 2024;63:2300797. [doi:10.1183/13993003.00797-2023](https://doi.org/10.1183/13993003.00797-2023)
+13. MedlinePlus. [Colocación de una sonda pleural](https://medlineplus.gov/spanish/ency/article/002947.htm).
 
 *Fuentes revisadas en noviembre de 2026.*

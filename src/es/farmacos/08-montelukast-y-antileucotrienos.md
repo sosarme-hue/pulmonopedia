@@ -49,7 +49,7 @@ Empieza a actuar en el primer día, pero su efecto completo sobre el control del
 
 Las guías coinciden: **los [corticoides inhalados](../corticoides-inhalados/) son el antiinflamatorio de referencia** y el montelukast es una opción secundaria. En los ensayos comparativos, el corticoide inhalado mejora más la función pulmonar, los síntomas y, sobre todo, **reduce más las crisis**. La revisión Cochrane de Chauhan y Ducharme (2012) mostró que, en monoterapia, los antileucotrienos se asociaban a un **riesgo de crisis con corticoide oral alrededor de un 50 % mayor** que los corticoides inhalados a dosis bajas.
 
-Según **GINA 2024-2025** y **GEMA 5.4 (2024)**, el montelukast tiene estos papeles:
+Según **GINA 2026** y **GEMA 5.5 (2025)**, el montelukast tiene estos papeles:
 
 - **Alternativa** al corticoide inhalado en el escalón 2 cuando la persona no puede o no quiere usar inhaladores, asumiendo que es menos eficaz.
 - **Tratamiento añadido** al corticoide inhalado en escalones 3-4, aunque en adultos es preferible añadir un [agonista beta-2 de acción larga](../agonistas-beta2-de-accion-larga/) en un [inhalador combinado](../terapia-doble-y-triple-inhalada/).
@@ -126,8 +126,8 @@ Los datos de registros de embarazadas no muestran aumento de malformaciones. Se 
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informes 2024 y 2025. [ginasthma.org](https://ginasthma.org/reports/).
-2. GEMA 5.4. *Guía Española para el Manejo del Asma*. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2026. [ginasthma.org](https://ginasthma.org/reports/).
+2. GEMA 5.5. *Guía Española para el Manejo del Asma*. 2025. [gemasma.com](https://www.gemasma.com/).
 3. BTS/NICE/SIGN. *Asthma: diagnosis, monitoring and chronic asthma management* (NG245). 2024. [NICE](https://www.nice.org.uk/guidance/ng245).
 4. Chauhan BF, Ducharme FM. Anti-leukotriene agents compared to inhaled corticosteroids in the management of recurrent and/or chronic asthma in adults and children. *Cochrane Database Syst Rev*. 2012;(5):CD002314.
 5. FDA. FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair). Marzo de 2020. [fda.gov](https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug).

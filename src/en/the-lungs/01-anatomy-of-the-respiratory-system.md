@@ -54,7 +54,7 @@ The two lungs **are not the same**. The heart sits to the left and takes up spac
 | Distinctive feature | wider and shorter, because of the liver below | has the **lingula**, equivalent to the middle lobe |
 | Share of total function | about 55 % | about 45 % |
 
-Each lobe is divided into **bronchopulmonary segments**, units with their own bronchus and their own artery. This matters a great deal in practice: it lets a surgeon remove only a diseased segment ([segmentectomy](../../tratamientos/cirugia-del-cancer-de-pulmon/)), a radiologist locate a lesion precisely on a [chest CT](../../diagnostico/tc-de-torax/), and a bronchoscopist know which branch to follow during [bronchoscopy](../../diagnostico/broncoscopia/).
+Each lobe is divided into **bronchopulmonary segments**, units with their own bronchus and their own artery. This matters a great deal in practice: it lets a surgeon remove only a diseased segment ([segmentectomy](../../tratamientos/cirugia-del-cancer-de-pulmon/)), a radiologist locate a lesion precisely on a [chest CT](../../diagnostico/tc-de-torax/), and a bronchoscopist know which branch to follow during [bronchoscopy](../../diagnostico/broncoscopia/). So that everyone speaks the same language, radiologists use a shared vocabulary, whose current version is the Fleischner Society glossary of terms for thoracic imaging, updated in 2024.
 
 On the inner surface of each lung is the **hilum**, the "doorway" through which the main bronchus, the pulmonary artery, the two pulmonary veins, the bronchial arteries, nerves and lymphatic vessels enter and leave. On a [chest X-ray](../../diagnostico/radiografia-de-torax/) the hila appear as two shadows on either side of the heart, formed mainly by the pulmonary arteries.
 
@@ -93,7 +93,7 @@ Each part of the respiratory system has its own diseases:
 
 ## Sources
 
-1. Standring S, ed. *Gray's Anatomy: The Anatomical Basis of Clinical Practice*. 42nd ed. Elsevier; 2020.
+1. Standring S, Tubbs RS, eds. *Gray's Anatomy: The Anatomical Basis of Clinical Practice*. 43rd ed. Elsevier; 2026.
 2. West JB, Luks AM. *West's Respiratory Physiology: The Essentials*. 11th ed. Wolters Kluwer; 2021.
 3. Ochs M, Nyengaard JR, Jung A, et al. The number of alveoli in the human lung. *Am J Respir Crit Care Med*. 2004;169:120-124.
 4. Weibel ER. *Morphometry of the Human Lung*. Springer; 1963.
@@ -101,3 +101,4 @@ Each part of the respiratory system has its own diseases:
 6. Bowerman C, Bhakta NR, Brazzale D, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023;207:768-774.
 7. National Heart, Lung, and Blood Institute. [How the lungs work](https://www.nhlbi.nih.gov/health/lungs).
 8. MedlinePlus. [Lung diseases](https://medlineplus.gov/lungdiseases.html).
+9. Bankier AA, et al. Fleischner Society: glossary of terms for thoracic imaging. *Radiology*. 2024;310(2):e232558. [doi:10.1148/radiol.232558](https://doi.org/10.1148/radiol.232558).

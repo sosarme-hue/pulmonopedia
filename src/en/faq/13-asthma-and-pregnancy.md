@@ -30,7 +30,7 @@ It is also normal in pregnancy to feel a little **breathless**, because of hormo
 | [Biologics](../../farmacos/biologicos-del-asma/) | Discuss with your specialist | Most reassuring data are for omalizumab; experience with the others is limited |
 | Allergen immunotherapy | Do not start it | If you were already having it, it can usually continue |
 
-The general advice (GINA 2025, BTS/NICE/SIGN 2024) is to **continue the treatment that keeps your asthma controlled** and not to switch inhaler just because you are pregnant if it is working well. Have your [inhaler technique](../../tratamientos/inhaladores-y-tecnica-inhalatoria/) checked: now is the time to get it right.
+The general advice (GINA 2026, BTS/NICE/SIGN 2024) is to **continue the treatment that keeps your asthma controlled** and not to switch inhaler just because you are pregnant if it is working well. Have your [inhaler technique](../../tratamientos/inhaladores-y-tecnica-inhalatoria/) checked: now is the time to get it right.
 
 ## Other important measures
 
@@ -52,8 +52,8 @@ Book an appointment soon if you need your reliever **more than twice a week**, w
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2024 and 2025 reports.
-2. GEMA 5.4. *Spanish Guideline on the Management of Asthma*. 2024.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. GEMA 5.5. *Spanish Guideline on the Management of Asthma*. 2025. [gemasma.com](https://www.gemasma.com/).
 3. British Thoracic Society, NICE and SIGN. *Asthma: diagnosis, monitoring and chronic asthma management* (NG245). 2024.
 4. Murphy VE, et al. Severe asthma exacerbations during pregnancy. *Obstet Gynecol*. 2005;106:1046-1054.
 5. Namazy JA, et al. The Xolair Pregnancy Registry (EXPECT): the safety of omalizumab use during pregnancy. *J Allergy Clin Immunol*. 2015;135:407-412.

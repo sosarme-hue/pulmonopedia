@@ -168,7 +168,7 @@ No se puede prevenir la enfermedad, pero sí sus consecuencias:
 
 ## Fuentes
 
-1. European Respiratory Society/American Thoracic Society. Clinical practice guideline for the diagnosis of primary ciliary dyskinesia. *Eur Respir J*. 2025.
+1. Shoemark A, Goutaki M, Kinghorn B, et al. European Respiratory Society and American Thoracic Society guidelines for the diagnosis of primary ciliary dyskinesia. *Eur Respir J*. 2025;66(6):2500745. doi:10.1183/13993003.00745-2025. Sustituye a las guías 2 y 3.
 2. Lucas JS, et al. European Respiratory Society guidelines for the diagnosis of primary ciliary dyskinesia. *Eur Respir J*. 2017;49:1601090.
 3. Shapiro AJ, et al. Diagnosis of primary ciliary dyskinesia. An official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2018;197:e24-e39.
 4. Kobbernagel HE, et al. Efficacy and safety of azithromycin maintenance therapy in primary ciliary dyskinesia (BESTCILIA): a multicentre, double-blind, randomised, placebo-controlled phase 3 trial. *Lancet Respir Med*. 2020;8:493-505.

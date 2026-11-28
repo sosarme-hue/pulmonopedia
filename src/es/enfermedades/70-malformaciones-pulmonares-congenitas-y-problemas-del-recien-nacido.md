@@ -198,5 +198,6 @@ No tiene cura, pero con tratamiento las personas pueden llevar una vida plena:
 9. Trang H, et al. Guidelines for diagnosis and management of congenital central hypoventilation syndrome. *Orphanet J Rare Dis*. 2020;15:252.
 10. Sociedad Española de Neonatología (SENeo). Protocolos de neonatología. Edición vigente.
 11. MedlinePlus. Síndrome de dificultad respiratoria neonatal (Enciclopedia médica).
+12. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. *Resuscitation*. 2025;215(Suppl 1):110766.
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

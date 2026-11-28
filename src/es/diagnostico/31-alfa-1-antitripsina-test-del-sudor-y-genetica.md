@@ -137,7 +137,7 @@ Las alteraciones genéticas del **cáncer de pulmón** (*EGFR*, *ALK*, *ROS1*, *
 
 1. Miravitlles M, Dirksen A, Ferrarotti I, et al. European Respiratory Society statement: diagnosis and treatment of pulmonary disease in α1-antitrypsin deficiency. *Eur Respir J*. 2017;50:1700610.
 2. Casas F, Blanco I, Martínez MT, et al. Actualización sobre indicaciones de búsqueda activa de casos y tratamiento con alfa-1 antitripsina por vía intravenosa en pacientes con enfermedad pulmonar obstructiva crónica asociada a déficit de alfa-1 antitripsina. *Arch Bronconeumol*. 2015;51:185-92.
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management, and Prevention of COPD*. Informe 2025.
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management, and Prevention of COPD*. Informe 2026.
 4. Farrell PM, White TB, Ren CL, et al. Diagnosis of cystic fibrosis: consensus guidelines from the Cystic Fibrosis Foundation. *J Pediatr*. 2017;181S:S4-S15.
 5. Castellani C, Simmonds NJ, Barben J, et al. Standards for the care of people with cystic fibrosis (CF): a timely and accurate diagnosis. *J Cyst Fibros*. 2023;22:963-8.
 6. Lucas JS, Barbato A, Collins SA, et al. European Respiratory Society guidelines for the diagnosis of primary ciliary dyskinesia. *Eur Respir J*. 2017;49:1601090.

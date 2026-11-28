@@ -32,11 +32,13 @@ Los **trombolíticos** (alteplasa, tenecteplasa) son distintos: activan el plasm
 
 ## Cómo se elige y se pauta
 
-La guía de referencia es la **ESC 2019** de embolia pulmonar (Konstantinides y cols.), junto con las guías del ACCP (CHEST, actualización 2021) y la ASH (2020). El tratamiento depende del **riesgo** de la embolia, que se resume en la [guía de actuación](../../guias-de-actuacion/tromboembolismo-pulmonar/).
+En Europa, la guía de referencia sigue siendo la **ESC/ERS 2019** de embolia pulmonar (Konstantinides y cols.), que a finales de 2026 es todavía la versión vigente (la ESC ha anunciado una nueva edición, aún no publicada). La completan las guías del ACCP (CHEST: segunda actualización de 2021, recopilada en un compendio en 2024) y de la ASH (2020). En febrero de 2026 se publicó además la primera guía específica de embolia pulmonar de las sociedades estadounidenses (**AHA/ACC/CHEST y otras, 2026**), que coincide en lo esencial. El tratamiento depende del **riesgo** de la embolia, que se resume en la [guía de actuación](../../guias-de-actuacion/tromboembolismo-pulmonar/).
+
+**Una clasificación nueva.** La guía AHA/ACC 2026 abandona los términos «masiva» y «submasiva» y ordena a los pacientes en **cinco categorías clínicas (A a E)**, de menor a mayor gravedad, según los síntomas, el estado de la circulación y los marcadores de sobrecarga del ventrículo derecho. A grandes rasgos, las categorías A y B empiezan directamente con un ACOD (en la A, a menudo con alta desde urgencias); de la C a la E se recomienda ingreso, y en ellas, si hace falta un anticoagulante inyectable, se prefiere la HBPM a la heparina no fraccionada, salvo que se vaya a hacer una reperfusión inminente, haya insuficiencia renal grave o se necesite poder revertir el efecto con rapidez. La clasificación europea por riesgo (bajo, intermedio-bajo, intermedio-alto y alto) sigue siendo la de uso habitual en España.
 
 ### Fase inicial
 
-- **Embolia de riesgo bajo o intermedio**: se empieza con un **anticoagulante oral directo (ACOD)** o con HBPM. La guía ESC 2019 recomienda preferir los ACOD a la antivitamina K cuando no hay contraindicación.
+- **Embolia de riesgo bajo o intermedio**: se empieza con un **anticoagulante oral directo (ACOD)** o con HBPM. Tanto la guía ESC 2019 como la AHA/ACC 2026 recomiendan preferir los ACOD a la antivitamina K cuando no hay contraindicación, porque reducen las hemorragias graves con la misma eficacia.
   - **Apixabán**: 10 mg cada 12 horas durante 7 días y después 5 mg cada 12 horas.
   - **Rivaroxabán**: 15 mg cada 12 horas durante 21 días y después 20 mg una vez al día, con comida.
   - **Edoxabán** y **dabigatrán**: tras al menos **5 días** de heparina; edoxabán 60 mg al día (30 mg si hay insuficiencia renal moderada, peso de 60 kg o menos o ciertos fármacos), dabigatrán 150 mg cada 12 horas.
@@ -52,7 +54,7 @@ La guía de referencia es la **ESC 2019** de embolia pulmonar (Konstantinides y 
 | Riesgo intermedio-alto (ventrículo derecho dilatado y troponina elevada, sin hipotensión) | **Anticoagulación** y vigilancia estrecha; trombólisis de rescate si empeora |
 | Riesgo intermedio-bajo o bajo | Solo anticoagulación |
 
-El ensayo **PEITHO** (*NEJM* 2014) explica por qué no se usa la trombólisis de rutina en el riesgo intermedio: la tenecteplasa redujo la descompensación hemodinámica, pero aumentó la hemorragia grave y el **ictus hemorrágico** (en torno al 2 % frente al 0,2 %). Las técnicas **dirigidas por catéter** (trombólisis local en dosis bajas, trombectomía por aspiración) se están estudiando en ensayos aleatorizados para estas personas.
+El ensayo **PEITHO** (*NEJM* 2014) explica por qué no se usa la trombólisis de rutina en el riesgo intermedio: la tenecteplasa redujo la descompensación hemodinámica, pero aumentó la hemorragia grave y el **ictus hemorrágico** (en torno al 2 % frente al 0,2 %). Las técnicas **dirigidas por catéter** (trombólisis local en dosis bajas, trombectomía por aspiración) se están estudiando en ensayos aleatorizados para estas personas, algunos con resultados prometedores presentados en 2025-2026; mientras no haya más datos sobre mortalidad y secuelas, se deciden caso a caso. La guía AHA/ACC 2026 las considera razonables en las categorías más graves y una opción a valorar en las intermedias de mayor riesgo, y recomienda que estas decisiones las tome un **equipo multidisciplinar de respuesta a la embolia pulmonar** (PERT).
 
 Contraindicaciones absolutas de la trombólisis: ictus hemorrágico previo o de causa desconocida, ictus isquémico en los últimos 6 meses, tumor del sistema nervioso central, traumatismo grave, cirugía o traumatismo craneal en las últimas 3 semanas, trastorno hemorrágico conocido y sangrado activo.
 
@@ -65,11 +67,11 @@ Contraindicaciones absolutas de la trombólisis: ictus hemorrágico previo o de 
 | **Sin desencadenante** identificable o recurrente | Valorar anticoagulación **indefinida** si el riesgo de sangrado lo permite |
 | Factor persistente: cáncer activo, síndrome antifosfolípido | Mientras persista el factor; en el síndrome antifosfolípido, indefinida |
 
-Tras los primeros 6 meses, en tratamientos prolongados pueden usarse **dosis reducidas**: apixabán 2,5 mg cada 12 horas o rivaroxabán 10 mg al día, que mantienen la protección con menos sangrado (ensayos AMPLIFY-EXT y EINSTEIN-CHOICE). La decisión se revisa al menos una vez al año.
+Tras los primeros 6 meses, en tratamientos prolongados pueden usarse **dosis reducidas**: apixabán 2,5 mg cada 12 horas o rivaroxabán 10 mg al día, que mantienen la protección con menos sangrado (ensayos AMPLIFY-EXT y EINSTEIN-CHOICE). La decisión se revisa al menos una vez al año. Si alguien sufre una nueva embolia mientras toma correctamente una dosis reducida, la guía AHA/ACC 2026 considera razonable volver a la dosis completa del mismo ACOD.
 
 ## Situaciones especiales
 
-- **Cáncer**: HBPM o un ACOD anti-Xa (edoxabán, rivaroxabán, apixabán; el ensayo Caravaggio de 2020 mostró que apixabán no era inferior a dalteparina). En tumores digestivos o urológicos con riesgo de sangrado, suele preferirse HBPM.
+- **Cáncer**: HBPM o un ACOD anti-Xa (edoxabán, rivaroxabán, apixabán; el ensayo Caravaggio de 2020 mostró que apixabán no era inferior a dalteparina). En tumores digestivos o urológicos con riesgo de sangrado, suele preferirse HBPM. Si el cáncer sigue activo, la anticoagulación suele mantenerse más allá de 6 meses (guía de la British Society for Haematology, 2024). El ensayo **API-CAT** (*NEJM* 2025) mostró que, tras al menos 6 meses de tratamiento, **apixabán 2,5 mg cada 12 horas** protegía de una nueva trombosis igual que la dosis de 5 mg, con menos hemorragias clínicamente relevantes (12,1 % frente a 15,6 % en un año).
 - **Embarazo y lactancia**: **HBPM** en dosis ajustadas al peso. Los ACOD están contraindicados y las antivitamina K son teratógenas en el primer trimestre.
 - **Insuficiencia renal grave**: los ACOD se evitan si el aclaramiento de creatinina es menor de 15 ml/min (dabigatrán, de 30); se usa HNF o antivitamina K.
 - **Síndrome antifosfolípido** (sobre todo triple positivo): antivitamina K, no ACOD.
@@ -93,9 +95,11 @@ Tras los primeros 6 meses, en tratamientos prolongados pueden usarse **dosis red
 | Heparina no fraccionada | Protamina |
 | HBPM | Protamina (reversión parcial) |
 | Dabigatrán | Idarucizumab |
-| Apixabán, rivaroxabán | Andexanet alfa; alternativa, concentrado de complejo protrombínico |
+| Apixabán, rivaroxabán | Concentrado de complejo protrombínico; andexanet alfa en casos seleccionados (ver nota) |
 | Edoxabán | Concentrado de complejo protrombínico |
 | Antivitamina K | Vitamina K y concentrado de complejo protrombínico |
+
+Nota sobre el **andexanet alfa**: en la Unión Europea mantiene una autorización condicional de la EMA (renovada en 2025) para hemorragias graves con apixabán o rivaroxabán, pero se ha asociado a más eventos trombóticos y en Estados Unidos se retiró del mercado; su uso depende de los protocolos de cada hospital.
 
 ## Interacciones
 
@@ -111,7 +115,7 @@ Tras los primeros 6 meses, en tratamientos prolongados pueden usarse **dosis red
 - **Función renal**, hemograma y, con antivitamina K, **INR** periódico.
 - Avisa siempre al **dentista** o al cirujano: muchas intervenciones menores no requieren suspender, pero otras sí, y el plan lo decide el equipo.
 - **No suspendas** el anticoagulante por tu cuenta, ni siquiera si te encuentras bien.
-- Ante disnea que persiste o empeora meses después, hay que descartar una [hipertensión pulmonar tromboembólica crónica](../../enfermedades/hipertension-pulmonar-tromboembolica-cronica/).
+- Ante disnea que persiste o empeora meses después, hay que descartar una [hipertensión pulmonar tromboembólica crónica](../../enfermedades/hipertension-pulmonar-tromboembolica-cronica/). La guía AHA/ACC 2026 recomienda preguntar por la falta de aire y la capacidad de esfuerzo en cada revisión durante al menos el primer año.
 - Para viajes largos y otros factores de riesgo, consulta [fármacos que pueden afectar a la respiración](../farmacos-que-afectan-al-pulmon/) y [viajar con una enfermedad respiratoria](../../cuidar-los-pulmones/viajar-con-una-enfermedad-respiratoria/).
 
 ## Preguntas frecuentes
@@ -136,3 +140,8 @@ Tras los primeros 6 meses, en tratamientos prolongados pueden usarse **dosis red
 8. Weitz JI, et al. Rivaroxaban or aspirin for extended treatment of venous thromboembolism (EINSTEIN-CHOICE). *N Engl J Med*. 2017;376:1211-22.
 9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA](https://cima.aemps.es/): fichas técnicas de los anticoagulantes.
 10. MedlinePlus. [Embolia pulmonar](https://medlineplus.gov/spanish/pulmonaryembolism.html).
+11. Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. *Circulation*. 2026;153(12):e977-e1051. [doi:10.1161/CIR.0000000000001415](https://doi.org/10.1161/CIR.0000000000001415). Publicada también en *J Am Coll Cardiol*. 2026;87(13):1626-1710.
+12. American College of Chest Physicians. Compendio y revisión de las recomendaciones de las guías CHEST sobre tratamiento antitrombótico de la enfermedad tromboembólica venosa (2012-2021). *Chest*. 2024;166(2).
+13. Mahé I, et al. Extended reduced-dose apixaban for cancer-associated venous thromboembolism (API-CAT). *N Engl J Med*. 2025;392:1363-73. [doi:10.1056/NEJMoa2416112](https://doi.org/10.1056/NEJMoa2416112).
+14. British Society for Haematology. Cancer-associated venous thrombosis in adults (second edition): a British Society for Haematology guideline. *Br J Haematol*. 2024.
+15. Agencia Europea de Medicamentos. [Ondexxya (andexanet alfa): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/ondexxya). Última actualización de la información del producto, 2025.

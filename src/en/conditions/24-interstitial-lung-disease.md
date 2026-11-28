@@ -42,7 +42,7 @@ The practical classification starts with one question: **is there a known cause?
 | **Exposure-related** | [Hypersensitivity pneumonitis](../neumonitis-por-hipersensibilidad/) (birds, moulds), silicosis, asbestosis, hard metals |
 | **Drugs or radiotherapy** | Amiodarone, methotrexate, nitrofurantoin, bleomycin, cancer immunotherapy, chest radiotherapy (see [drug-induced lung toxicity](../toxicidad-pulmonar-por-farmacos-y-radiacion/)) |
 | **Associated with autoimmune diseases** | Systemic sclerosis, rheumatoid arthritis, inflammatory myopathies, Sjögren's syndrome (see [lung disease in autoimmune conditions](../pulmon-y-enfermedades-autoinmunes/)) |
-| **Idiopathic interstitial pneumonias** | IPF, idiopathic non-specific interstitial pneumonia (NSIP), cryptogenic organising pneumonia, acute interstitial pneumonia, and smoking-related forms (respiratory bronchiolitis and desquamative interstitial pneumonia) |
+| **Idiopathic interstitial pneumonias** | IPF, idiopathic non-specific interstitial pneumonia (NSIP), cryptogenic organising pneumonia, acute interstitial pneumonia (called "idiopathic diffuse alveolar damage" since the 2025 ERS/ATS classification), and smoking-related forms (respiratory bronchiolitis and desquamative interstitial pneumonia, now called "alveolar macrophage pneumonia") |
 | **Granulomatous** | [Sarcoidosis](../sarcoidosis/) |
 | **Other and rare** | Lymphangioleiomyomatosis, Langerhans cell histiocytosis, pulmonary alveolar proteinosis, eosinophilic pneumonias |
 
@@ -188,7 +188,7 @@ The main complications are **respiratory failure**, **pulmonary hypertension** (
 ## Sources
 
 1. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205(9):e18-e47.
-2. Travis WD, et al. An official ATS/ERS statement: update of the international multidisciplinary classification of the idiopathic interstitial pneumonias. *Am J Respir Crit Care Med*. 2013;188:733-48.
+2. Travis WD, et al. An official ATS/ERS statement: update of the international multidisciplinary classification of the idiopathic interstitial pneumonias. *Am J Respir Crit Care Med*. 2013;188:733-48 (updated by the 2025 ERS/ATS statement).
 3. Flaherty KR, et al. Nintedanib in progressive fibrosing interstitial lung diseases (INBUILD). *N Engl J Med*. 2019;381:1718-27.
 4. Hutchinson J, et al. Global incidence and mortality of idiopathic pulmonary fibrosis: a systematic review. *Eur Respir J*. 2015;46:795-806.
 5. Fischer A, et al. An official ERS/ATS research statement: interstitial pneumonia with autoimmune features. *Eur Respir J*. 2015;46:976-87.
@@ -201,5 +201,6 @@ The main complications are **respiratory failure**, **pulmonary hypertension** (
 9. Johnson SR, et al. 2023 American College of Rheumatology (ACR)/American College of Chest Physicians (CHEST) guideline for the treatment of interstitial lung disease in people with systemic autoimmune rheumatic diseases. *Arthritis Rheumatol*. 2024.
 10. Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
 11. European Medicines Agency. [Jascayd (nerandomilast): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/jascayd). 2026.
+12. Ryerson CJ, Adegunsoye A, Piciucchi S, Hariri LP, Wells AU, et al. Update of the international multidisciplinary classification of the interstitial pneumonias: an ERS/ATS statement. *Eur Respir J*. 2025;66(6):2500158.
 
 *Sources reviewed and updated in November 2026.*

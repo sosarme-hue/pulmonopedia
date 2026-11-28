@@ -43,7 +43,7 @@ Se cumple que **DLCO = KCO × VA**. Si la DLCO está baja, mirar el VA y el KCO 
 - Unidades tradicionales (EE. UU. y muchos equipos en España): **mL/min/mmHg**.
 - Conversión: **1 mmol/min/kPa = 2,987 mL/min/mmHg**.
 
-En un adulto joven de talla media la DLCO suele estar alrededor de 25-30 mL/min/mmHg (unos 8-10 mmol/min/kPa), pero los valores normales dependen de la edad, la talla y el sexo: por eso se informa como **porcentaje del teórico y z-score**, según las ecuaciones **GLI 2017 de la TLCO** (Stanojevic y colaboradores). Ver [valores de DLCO y volúmenes pulmonares](../../valores-normales/valores-de-dlco-y-volumenes/).
+En un adulto joven de talla media la DLCO suele estar alrededor de 25-30 mL/min/mmHg (unos 8-10 mmol/min/kPa), pero los valores normales dependen de la edad, la talla y el sexo: por eso se informa como **porcentaje del teórico y z-score**, según las ecuaciones **GLI 2017 de la TLCO** (Stanojevic y colaboradores). Estas ecuaciones se elaboraron sobre todo con datos de personas de origen europeo: a diferencia de la espirometría, que ya dispone de las ecuaciones GLI Global sin raza, **todavía no hay ecuaciones GLI globales para la DLCO** ni para los volúmenes pulmonares. Las normas actuales recomiendan seguir usando las GLI 2017, sabiendo que en personas de otros orígenes el valor de referencia puede ser menos exacto (ATS 2023, ARTP 2025). Ver [valores de DLCO y volúmenes pulmonares](../../valores-normales/valores-de-dlco-y-volumenes/).
 
 ## Para qué sirve
 
@@ -61,7 +61,7 @@ En un adulto joven de talla media la DLCO suele estar alrededor de 25-30 mL/min/
 
 ## Cómo prepararse
 
-Según el estándar ERS/ATS 2017 de la DLCO:
+Según el estándar ERS/ATS 2017 de la DLCO, que sigue siendo la versión vigente:
 
 - **No fumes el día de la prueba.** El tabaco aumenta la carboxihemoglobina en sangre y hace que la DLCO salga falsamente baja. Si has fumado, dilo para que se tenga en cuenta.
 - **Si usas oxígeno**, normalmente se retira al menos 10 minutos antes, si tu estado lo permite.
@@ -157,7 +157,7 @@ El VA calculado en la DLCO **infravalora el volumen real** cuando hay obstrucci�
 
 ## La DLCO antes de una cirugía pulmonar
 
-Antes de extirpar parte del pulmón se calculan el **FEV1 y la DLCO posoperatorios previstos** según el número de segmentos que se van a quitar. Según la guía del American College of Chest Physicians de 2013, si ambos superan el **60 %** del teórico el riesgo es bajo; entre el 30 y el 60 % se recomienda una prueba de esfuerzo sencilla; y por debajo del 30 %, una [ergoespirometría](../ergoespirometria/). Las guías europeas (ERS/ESTS 2009) proponen un algoritmo similar.
+Antes de extirpar parte del pulmón se calculan el **FEV1 y la DLCO posoperatorios previstos** según el número de segmentos que se van a quitar. La guía europea vigente, de la ERS y la Sociedad Europea de Cirujanos Torácicos (**ERS/ESTS 2025**, que sustituye a la de 2009), recomienda **medir la DLCO a todas las personas que se valoran para cirugía del cáncer de pulmón**, aunque su FEV1 sea normal, y sugiere calcular la DLCO posoperatoria prevista; también da más peso que antes a la fragilidad, la nutrición y la preparación física previa (prehabilitación). La guía estadounidense del American College of Chest Physicians (2013) propone un esquema práctico: si el FEV1 y la DLCO previstos superan el **60 %** del teórico el riesgo es bajo; entre el 30 y el 60 % se recomienda una prueba de esfuerzo sencilla; y por debajo del 30 %, una [ergoespirometría](../ergoespirometria/).
 
 ## Errores frecuentes
 
@@ -191,3 +191,6 @@ Antes de extirpar parte del pulmón se calculan el **FEV1 y la DLCO posoperatori
 6. Brunelli A, Kim AW, Berger KI, Addrizzo-Harris DJ. Physiologic evaluation of the patient with lung cancer being considered for resectional surgery: Diagnosis and management of lung cancer, 3rd ed: ACCP evidence-based clinical practice guidelines. *Chest*. 2013;143(5 Suppl):e166S-e190S.
 7. Pellegrino R, Viegi G, Brusasco V, et al. Interpretative strategies for lung function tests. *Eur Respir J*. 2005;26:948-68.
 8. Sociedad Española de Neumología y Cirugía Torácica (SEPAR). Manual SEPAR de procedimientos: capacidad de difusión. [separ.es](https://www.separ.es/).
+9. Brunelli A, Hardavella G, Huber RM, et al. European Respiratory Society and European Society of Thoracic Surgeons clinical practice guideline on fitness for curative intent treatment of lung cancer. *Eur Respir J*. 2025;66(5):2500156. doi:10.1183/13993003.00156-2025.
+10. Bhakta NR, et al. Race and Ethnicity in Pulmonary Function Test Interpretation: An Official American Thoracic Society Statement. *Am J Respir Crit Care Med*. 2023;207(8):978-995. doi:10.1164/rccm.202302-0310ST.
+11. Association for Respiratory Technology and Physiology (ARTP). Race neutral position statement: GLI Global. Junio de 2025. [respiratoryfutures.org.uk](https://www.respiratoryfutures.org.uk/whats-new/artp-releases-new-race-neutral-position-statement/).

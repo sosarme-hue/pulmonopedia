@@ -36,8 +36,8 @@ About **5-10%** of people with latent infection are estimated to develop the dis
 
 ## In numbers
 
-- According to the **WHO Global Tuberculosis Report 2024**, in 2023 **10.8 million people** fell ill with TB and **1.25 million** died (including about 161,000 people with HIV). TB probably once again became the **world's deadliest infectious disease**, ahead of COVID-19.
-- That year **8.2 million** new cases were diagnosed and notified, the highest number since the WHO began global monitoring in 1995, partly because services recovered after the pandemic.
+- According to the **WHO Global Tuberculosis Report 2025**, in 2024 about **10.7 million people** fell ill with TB and **1.23 million** died, a fall of almost 2% in cases and 3% in deaths compared with 2023. TB probably once again became the **world's deadliest infectious disease**, ahead of COVID-19.
+- That year **8.3 million** new cases were diagnosed and notified, a new record since the WHO began global monitoring in 1995, partly because services recovered after the pandemic.
 - An estimated **a quarter of the world's population** is infected (Houben and Dodd, *PLoS Med*, 2016).
 - About **400,000 people** a year develop **rifampicin-resistant or multidrug-resistant TB**, and only some of them are diagnosed and treated.
 - In **Spain**, the national surveillance network (RENAVE) has reported **3,000 to 4,000 cases a year** recently, a rate of around **7-8 per 100,000**. In **England**, the UK Health Security Agency reported a rising trend, with around **5,500 cases in 2024** (about 9-10 per 100,000), concentrated in large cities. In the **US**, the CDC reported just over **10,000 cases in 2024** (about 3 per 100,000).
@@ -200,7 +200,7 @@ The WHO's **End TB Strategy** aims to cut TB deaths by 90% and incidence by 80% 
 
 **Recent guidelines and documents (2022-2026)**
 
-9. World Health Organization. Global tuberculosis report 2024. Geneva: WHO; 2024.
+9. World Health Organization. [Global tuberculosis report 2025](https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-tuberculosis-report-2025). Geneva: WHO; 12 November 2025.
 10. World Health Organization. WHO consolidated guidelines on tuberculosis. Module 4: treatment and care. Geneva: WHO; 2025.
 11. World Health Organization. WHO consolidated guidelines on tuberculosis. Module 1: prevention – tuberculosis preventive treatment. Geneva: WHO; 2024.
 12. UK Health Security Agency. Tuberculosis in England: national report (latest annual edition).

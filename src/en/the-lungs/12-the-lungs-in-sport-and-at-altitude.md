@@ -94,7 +94,7 @@ People with a history of spontaneous pneumothorax, certain lung conditions or po
 
 1. Luks AM, Beidleman BA, Freer L, et al. Wilderness Medical Society Clinical Practice Guidelines for the Prevention, Diagnosis, and Treatment of Acute Altitude Illness: 2024 Update. *Wilderness Environ Med*. 2024.
 2. Coker RK, Armstrong A, Church AC, et al. BTS Clinical Statement on air travel. *Thorax*. 2022.
-3. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2024.
+3. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 4. Grocott MPW, Martin DS, Levett DZH, et al. Arterial blood gases and oxygen content in climbers on Mount Everest. *N Engl J Med*. 2009.
 5. West JB, et al. Barometric pressures at extreme altitudes on Mt. Everest: physiological significance. *J Appl Physiol*. 1983.
 6. Dempsey JA, Wagner PD. Exercise-induced arterial hypoxemia. *J Appl Physiol*. 1999.

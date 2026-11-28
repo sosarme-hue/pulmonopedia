@@ -20,7 +20,7 @@ rel: diagnostico/polisomnografia-y-poligrafia, enfermedades/apnea-obstructiva-de
 During sleep, the throat muscles relax. In [obstructive sleep apnoea](../../enfermedades/apnea-obstructiva-del-sueno/) the airway closes completely or partly again and again. A sleep study counts these episodes:
 
 - **Apnoea**: a drop in airflow of **90% or more** lasting **at least 10 seconds**. It is **obstructive** if the chest and abdomen keep making an effort, **central** if there is no effort (the brain does not send the signal; see [central sleep apnoea](../../enfermedades/apnea-central-del-sueno/)) and **mixed** if it starts central and ends obstructive.
-- **Hypopnoea**: a drop in airflow of **30% or more** for 10 seconds or longer, with an **oxygen desaturation of at least 3%** or an **arousal** (the rule recommended by the American Academy of Sleep Medicine, AASM). Some US insurers require a 4% desaturation, which gives lower AHIs: the report should say which rule was used.
+- **Hypopnoea**: a drop in airflow of **30% or more** for 10 seconds or longer, with an **oxygen desaturation of at least 3%** or an **arousal** (the rule recommended by the American Academy of Sleep Medicine, AASM, in version 3 of its manual, from 2023, which is still current; in it the 4% rule became merely "optional"). Some US insurers require a 4% desaturation, which gives lower AHIs: the report should say which rule was used.
 - **AHI** = (apnoeas + hypopnoeas) ÷ hours of sleep.
 - **RDI** (respiratory disturbance index): also adds **respiratory effort-related arousals (RERAs)**.
 
@@ -37,7 +37,11 @@ During sleep, the throat muscles relax. In [obstructive sleep apnoea](../../enfe
 | 15-29.9 | Moderate |
 | ≥ 30 | Severe |
 
-The **International Consensus Document on obstructive sleep apnoea (2022)**, led by the Spanish Sleep Society (SES) and SEPAR, points out that the AHI alone is a poor predictor of consequences and proposes grading severity by combining the AHI with the **hypoxaemic burden (for example, T90)**, **symptoms** (sleepiness, fatigue), **obesity** and **cardiovascular disease**. That is why two people with the same AHI may receive different advice.
+The **International Consensus Document on obstructive sleep apnoea (2022)**, led by the Spanish Sleep Society (SES) and SEPAR, points out that the AHI alone is a poor predictor of consequences and proposes grading severity by combining the AHI with the **hypoxaemic burden (for example, T90)**, **symptoms** (sleepiness, fatigue), **obesity** and **cardiovascular disease**. That is why two people with the same AHI may receive different advice. This document is still the current Spanish reference in 2026.
+
+### Beyond the AHI: hypoxic burden
+
+In recent years researchers have been looking at measures that better reflect the harm caused by sleep apnoea. The most studied is **hypoxic burden**, which adds up the depth and duration of each desaturation linked to breathing events. In large cohorts and in analyses of clinical trials it predicts mortality and cardiovascular events better than the AHI, and at the 2025 ERS congress it was put forward as a complement to the AHI. However, **it does not yet have accepted normal values or cut-offs** and no guideline requires it: for now, the AHI, T90 and symptoms remain the basis of classification.
 
 ### Children
 
@@ -118,6 +122,7 @@ Scoring rules differ in children (an apnoea counts if it lasts two breaths) and 
 - **AHI < 5** with marked symptoms: consider other causes of sleepiness (insufficient sleep, depression, medicines, narcolepsy) or repeat with polysomnography.
 - **AHI 5-15**: general measures (weight, position, avoiding alcohol, exercise); specific treatment if there are symptoms or cardiovascular risk.
 - **AHI ≥ 15** with symptoms or comorbidity: CPAP or alternatives are usually recommended.
+- The **2026 ERS/ESRS guideline on CPAP** strongly recommends CPAP when there is **excessive daytime sleepiness** and, more generally, suggests it in obstructive sleep apnoea for its effect on sleepiness, other symptoms and blood pressure.
 - **Mainly central apnoeas**: look for heart failure, medicines and neurological disease.
 
 **Warning signs**: if you fall asleep at the wheel or in dangerous situations, **do not drive** until you have been assessed (in the UK you must also tell the DVLA if you have excessive sleepiness from moderate or severe sleep apnoea); seek advice promptly if you also have swollen legs, morning headaches or breathlessness.
@@ -125,9 +130,11 @@ Scoring rules differ in children (an apnoea counts if it lasts two breaths) and 
 ## Sources
 
 1. Mediano O, González Mangado N, Montserrat JM, et al. International consensus document on obstructive sleep apnea. *Arch Bronconeumol*. 2022;58:52-68.
-2. Berry RB, Budhiraja R, Gottlieb DJ, et al. Rules for scoring respiratory events in sleep: update of the 2007 AASM Manual for the Scoring of Sleep and Associated Events. *J Clin Sleep Med*. 2012;8:597-619.
-3. American Academy of Sleep Medicine. *The AASM Manual for the Scoring of Sleep and Associated Events*. Version 3. Darien (IL): AASM; 2023.
-4. Kapur VK, Auckley DH, Chowdhuri S, et al. Clinical practice guideline for diagnostic testing for adult obstructive sleep apnea: an AASM clinical practice guideline. *J Clin Sleep Med*. 2017;13:479-504.
-5. Marcus CL, Brooks LJ, Draper KA, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. *Pediatrics*. 2012;130:576-84.
-6. Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. *Sleep*. 2004;27:1255-73.
-7. MedlinePlus. [Obstructive sleep apnea - adults](https://medlineplus.gov/ency/article/000811.htm).
+2. Testelmans D, et al. ERS/ESRS clinical practice guideline for continuous positive airway pressure for the treatment of adult obstructive sleep apnoea. *Eur Respir J*. 2026. doi:10.1183/13993003.01186-2026
+3. Azarbarzin A, Sands SA, Stone KL, et al. The hypoxic burden of sleep apnoea predicts cardiovascular disease-related mortality: the Osteoporotic Fractures in Men Study and the Sleep Heart Health Study. *Eur Heart J*. 2019;40:1149-1157.
+4. Berry RB, Budhiraja R, Gottlieb DJ, et al. Rules for scoring respiratory events in sleep: update of the 2007 AASM Manual for the Scoring of Sleep and Associated Events. *J Clin Sleep Med*. 2012;8:597-619.
+5. American Academy of Sleep Medicine. *The AASM Manual for the Scoring of Sleep and Associated Events*. Version 3. Darien (IL): AASM; 2023.
+6. Kapur VK, Auckley DH, Chowdhuri S, et al. Clinical practice guideline for diagnostic testing for adult obstructive sleep apnea: an AASM clinical practice guideline. *J Clin Sleep Med*. 2017;13:479-504.
+7. Marcus CL, Brooks LJ, Draper KA, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. *Pediatrics*. 2012;130:576-84.
+8. Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. *Sleep*. 2004;27:1255-73.
+9. MedlinePlus. [Obstructive sleep apnea - adults](https://medlineplus.gov/ency/article/000811.htm).

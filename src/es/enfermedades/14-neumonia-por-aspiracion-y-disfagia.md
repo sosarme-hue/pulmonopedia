@@ -110,7 +110,7 @@ El tratamiento es de **soporte**: aspirar la vía aérea, oxígeno y, si hace fa
 Se trata como una neumonía adquirida en la comunidad o en el hospital, según dónde aparezca (ver [antibióticos en las infecciones respiratorias](../../farmacos/antibioticos-respiratorios/)):
 
 - En la comunidad: **amoxicilina-clavulánico** es una opción habitual; también ceftriaxona o, en alergia a la penicilina, levofloxacino o moxifloxacino.
-- La guía ATS/IDSA 2019 recomienda **no añadir de rutina antibióticos frente a anaerobios** (como metronidazol o clindamicina), salvo que haya **absceso pulmonar** o **empiema** (ver [absceso pulmonar y empiema](../absceso-pulmonar-y-empiema/)).
+- La guía ATS/IDSA 2019 (cuestión no revisada en la actualización ATS de 2025) recomienda **no añadir de rutina antibióticos frente a anaerobios** (como metronidazol o clindamicina), salvo que haya **absceso pulmonar** o **empiema** (ver [absceso pulmonar y empiema](../absceso-pulmonar-y-empiema/)).
 - En hospitalizados o residentes con antibióticos recientes, se valora la cobertura de gramnegativos.
 - Duración: **5-7 días** si la evolución es buena; mucho más (semanas) en el absceso.
 
@@ -195,5 +195,7 @@ En las fases finales de enfermedades como la demencia, las neumonías por aspira
 9. Speyer R, et al. White paper by the European Society for Swallowing Disorders: screening and non-instrumental assessment for dysphagia in adults. *Dysphagia*. 2022;37:333-49.
 10. Klompas M, et al. Strategies to prevent ventilator-associated pneumonia, ventilator-associated events, and nonventilator hospital-acquired pneumonia in acute-care hospitals: 2022 update. *Infect Control Hosp Epidemiol*. 2022;43:687-713.
 11. MedlinePlus. [Trastornos de la deglución](https://medlineplus.gov/spanish/swallowingdisorders.html).
+12. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and management of community-acquired pneumonia. An official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2026;212(1):24-44 (publicada en línea el 18 de julio de 2025). doi:10.1164/rccm.202507-1692ST.
+13. National Institute for Health and Care Excellence. [Pneumonia: diagnosis and management (NG250)](https://www.nice.org.uk/guidance/ng250). 2025.
 
 *Fuentes revisadas en noviembre de 2026.*

@@ -168,8 +168,8 @@ For people with pre-existing asthma: tell the occupational health service and ke
 1. Blanc PD, et al. The occupational burden of nonmalignant respiratory disease: an official American Thoracic Society and European Respiratory Society statement. *Am J Respir Crit Care Med*. 2019;199:1312-34.
 2. Baur X, et al. Guidelines for the management of work-related asthma. *Eur Respir J*. 2012;39:529-45.
 3. Orriols R, et al. Normativa del asma ocupacional (SEPAR). *Arch Bronconeumol*. 2006;42:457-74.
-4. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2025 report. [ginasthma.org](https://ginasthma.org/reports/).
-5. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/).
+4. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2026 update (May 2026). [ginasthma.org](https://ginasthma.org/reports/).
+5. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/).
 6. Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
 7. Tarlo SM, Lemiere C. Occupational asthma. *N Engl J Med*. 2014;370:640-9.
 8. Vandenplas O, et al. Specific inhalation challenge in the diagnosis of occupational asthma: consensus statement. *Eur Respir J*. 2014;43:1573-87.

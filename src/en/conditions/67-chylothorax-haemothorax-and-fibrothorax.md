@@ -107,7 +107,7 @@ In chylothorax, cell counts (mainly **lymphocytes**), cytology and flow cytometr
 
 ## Treatment
 
-Management follows the **BTS 2023 pleural disease guideline** (Roberts and colleagues, *Thorax*, 2023) and trauma protocols (ATLS).
+Management follows the **BTS 2023 pleural disease guideline** (Roberts and colleagues, *Thorax*, 2023) and trauma protocols (ATLS, 11th edition, 2025).
 
 ### Haemothorax
 
@@ -171,7 +171,7 @@ Management follows the **BTS 2023 pleural disease guideline** (Roberts and colle
 
 1. Roberts ME, et al. British Thoracic Society Guideline for pleural disease. *Thorax*. 2023;78(Suppl 3):s1-s42.
 2. Bibby AC, et al. ERS/EACTS statement on the management of malignant pleural effusions. *Eur Respir J*. 2018;52:1800349.
-3. American College of Surgeons. *Advanced Trauma Life Support (ATLS), 10th edition*. Chicago: ACS; 2018.
+3. American College of Surgeons. *Advanced Trauma Life Support (ATLS), 11th edition*. Chicago: ACS; 2025.
 4. Light RW. *Pleural Diseases*. 6th ed. Philadelphia: Lippincott Williams & Wilkins; 2013.
 5. McGrath EE, Blades Z, Anderson PB. Chylothorax: aetiology, diagnosis and therapeutic options. *Respir Med*. 2010;104:1-8.
 6. Kulvatunyou N, et al. 14 French pigtail catheters versus 32-40 French chest tubes in the management of traumatic hemothorax: a prospective randomized trial. *J Trauma Acute Care Surg*. 2021.

@@ -10,7 +10,7 @@ rel: tratamientos/oxigenoterapia-domiciliaria, enfermedades/insuficiencia-respir
 ---
 **In brief**
 
-- **Reference guideline:** for acutely ill patients, the **BTS guideline for oxygen use in healthcare and emergency settings (2017)** and the **ESICM 2023 guideline on ARDS and respiratory support**; at home, the **ATS 2020 home oxygen guideline** and the **BTS 2015 home oxygen guideline**, alongside the GOLD 2025-2026 reports. In Spain, the 2014 SEPAR recommendations on long-term home oxygen.
+- **Reference guideline:** for acutely ill patients, the **BTS guideline for oxygen use in healthcare and emergency settings (2017)**, still current while the BTS prepares a new guideline on target saturations, and the **ESICM 2023 guideline on ARDS and respiratory support**; at home, the **ATS 2020 home oxygen guideline** and the **BTS 2015 home oxygen guideline**, alongside the GOLD 2026-2027 reports. In Spain, the 2014 SEPAR recommendations on long-term home oxygen.
 - **First step:** measure saturation with a [pulse oximeter](../../diagnostico/pulsioximetria/), set a **target** (94-98%, or 88-92% if there is a risk of CO₂ retention) and choose the simplest device that achieves it.
 - **When to step up:** from nasal cannula to Venturi mask, reservoir mask and **high-flow nasal oxygen**; if there is respiratory acidosis or exhaustion, **non-invasive ventilation** or intubation.
 - **When to refer or go to A&E:** saturation below 92% (or below your personal target), very fast breathing, confusion or drowsiness: call **112 in Europe, or your local emergency number**. Long-term oxygen is prescribed when stable, based on arterial blood gases.
@@ -22,10 +22,10 @@ This page is an **educational summary** of current guidelines for informed patie
 | Document | Society | Year | Setting |
 |---|---|---|---|
 | **BTS guideline for oxygen use in healthcare and emergency settings** (O'Driscoll et al.) | British Thoracic Society | 2017 | Emergency department, ambulance, hospital wards |
-| **ESICM guidelines on acute respiratory distress syndrome** (Grieco et al.) | European Society of Intensive Care Medicine | 2023 | Respiratory support in acute respiratory failure and ARDS: high-flow, non-invasive ventilation, prone positioning |
+| **ESICM guidelines on acute respiratory distress syndrome** (Grasselli et al.) | European Society of Intensive Care Medicine | 2023 | Respiratory support in acute respiratory failure and ARDS: high-flow, non-invasive ventilation, prone positioning |
 | **Home oxygen therapy for adults with chronic lung disease** (Jacobs et al.) | American Thoracic Society | 2020 | Home oxygen in COPD and interstitial lung disease |
 | **BTS guidelines for home oxygen use in adults** (Hardinge et al.) | British Thoracic Society | 2015 | Long-term, ambulatory and nocturnal oxygen |
-| GOLD report | Global Initiative for Chronic Obstructive Lung Disease | 2025-2026 | Criteria in COPD |
+| GOLD report | Global Initiative for Chronic Obstructive Lung Disease | 2026-2027 | Criteria in COPD |
 | SEPAR recommendations on long-term home oxygen (Ortega Ruiz et al.) | SEPAR | 2014 | Reference in Spain |
 
 The equipment and daily life with oxygen are explained in [home oxygen therapy](../../tratamientos/oxigenoterapia-domiciliaria/), and the underlying problem in [acute and chronic respiratory failure](../../enfermedades/insuficiencia-respiratoria/).
@@ -168,10 +168,10 @@ Many people use fewer hours than prescribed, and a share of prescriptions made a
 ## Sources
 
 1. O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
-2. Grieco DL, Maggiore SM, Roca O, et al. ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies. *Intensive Care Med*. 2023;49:727-759.
+2. Grasselli G, Calfee CS, Camporota L, et al. ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies. *Intensive Care Med*. 2023;49:727-759.
 3. Jacobs SS, Krishnan JA, Lederer DJ, et al. Home oxygen therapy for adults with chronic lung disease: an official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2020;202(10):e121-e141.
 4. Hardinge M, Annandale J, Bourne S, et al. British Thoracic Society guidelines for home oxygen use in adults. *Thorax*. 2015;70(Suppl 1):i1-i43.
-5. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of COPD: 2025 report. [goldcopd.org](https://goldcopd.org/)
+5. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of COPD: 2026 report; 2027 report presented in November 2026. [goldcopd.org](https://goldcopd.org/)
 6. Long-Term Oxygen Treatment Trial Research Group. A randomized trial of long-term oxygen for COPD with moderate desaturation. *N Engl J Med*. 2016;375(17):1617-1627.
 7. Lacasse Y, Sériès F, Corbeil F, et al. Randomized trial of nocturnal oxygen in chronic obstructive pulmonary disease. *N Engl J Med*. 2020;383(12):1129-1138.
 8. Ekström M, et al. Long-term oxygen therapy for 24 or 15 hours per day in severe hypoxemia. *N Engl J Med*. 2024.

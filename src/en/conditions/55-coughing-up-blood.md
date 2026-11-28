@@ -56,7 +56,7 @@ The figures used to define **massive haemoptysis** vary widely between authors (
 
 - Haemoptysis accounts for a small but steady share of respiratory consultations; the **vast majority of episodes are mild**.
 - **Life-threatening haemoptysis** is a minority (around 5% in published series), but its mortality without proper treatment is high.
-- Worldwide, **tuberculosis** remains a leading cause: according to the **WHO Global Tuberculosis Report 2024**, about **10.8 million people** fell ill with tuberculosis in 2023 and **1.25 million** died.
+- Worldwide, **tuberculosis** remains a leading cause: according to the **WHO Global Tuberculosis Report 2026**, about **10.6 million people** fell ill with tuberculosis in 2025 and around **1.1 million** died.
 - **Lung cancer** was the most commonly diagnosed cancer in the world in 2022, with about **2.5 million new cases** and around **1.8 million deaths** (GLOBOCAN 2022, Bray and colleagues, *CA Cancer J Clin*, 2024). In Spain it is the **leading cause of cancer death** (SEOM), and the same is true in the UK and the US.
 - In countries with low tuberculosis rates, the most common causes are **bronchiectasis**, **lung cancer** and bronchial **infections**.
 
@@ -199,8 +199,8 @@ Some people with bronchiectasis, cystic fibrosis or old tuberculosis have **repe
 
 **Recent guidelines and documents (2022-2026)**
 
-8. World Health Organization. [Global tuberculosis report 2024](https://www.who.int/teams/global-tuberculosis-programme/tb-reports). Geneva: WHO; 2024.
+8. World Health Organization. [Global tuberculosis report 2026](https://www.who.int/teams/global-tuberculosis-programme/tb-reports). Geneva: WHO; November 2026.
 9. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63.
-10. World Health Organization. WHO consolidated guidelines on tuberculosis. Module 4: treatment. Drug-susceptible tuberculosis treatment, 2022 update. Geneva: WHO; 2022.
+10. World Health Organization. [WHO consolidated guidelines on tuberculosis. Module 4: treatment and care](https://www.who.int/publications/i/item/9789240107243). Geneva: WHO; 2025.
 
 *Sources reviewed and updated in November 2026.*

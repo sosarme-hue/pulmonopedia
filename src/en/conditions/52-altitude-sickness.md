@@ -33,7 +33,7 @@ When oxygen is short, the lung's arterioles **constrict** (hypoxic pulmonary vas
 
 ## In numbers
 
-- AMS affects about **25%** of visitors sleeping between **2,000 and 3,000 metres** (Colorado ski resorts) and more than half of those who climb quickly above **4,000-4,500 metres**, as on some Kilimanjaro routes, according to the CDC review (*Yellow Book*, 2024).
+- AMS affects about **25%** of visitors sleeping between **2,000 and 3,000 metres** (Colorado ski resorts) and more than half of those who climb quickly above **4,000-4,500 metres**, as on some Kilimanjaro routes, according to the CDC review (*Yellow Book*, 2026).
 - **HAPE** affects between **0.2% and 6%** of people at 4,500 metres, and up to **15%** with very rapid ascents or in people with a previous episode.
 - **HACE** is less common, at **0.5-1%** at 4,000-5,000 metres.
 - About **80 million people** live above 2,500 metres worldwide (Andes, Tibet, Ethiopia), and millions of tourists travel to high altitude every year: Cusco (3,400 m), La Paz (about 3,600 m), Lhasa (3,650 m) or, in Spain, the Sierra Nevada (up to 3,479 m at Mulhacén).
@@ -173,7 +173,7 @@ People with **COPD, pulmonary fibrosis or pulmonary hypertension** may need **ox
 
 1. Luks AM, et al. Wilderness Medical Society Clinical Practice Guidelines for the Prevention, Diagnosis, and Treatment of Acute Altitude Illness: 2024 Update. *Wilderness Environ Med*. 2024;35(1 suppl). [doi:10.1016/j.wem.2023.05.013](https://doi.org/10.1016/j.wem.2023.05.013)
 2. Roach RC, et al. The 2018 Lake Louise Acute Mountain Sickness Score. *High Alt Med Biol*. 2018;19:4-6.
-3. Centers for Disease Control and Prevention. High elevation travel and altitude illness. CDC Yellow Book 2024. [cdc.gov](https://wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/high-elevation-travel-and-altitude-illness).
+3. Centers for Disease Control and Prevention. High-altitude travel and altitude illness. CDC Yellow Book 2026. [cdc.gov](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html).
 4. Bärtsch P, Swenson ER. Acute high-altitude illnesses. *N Engl J Med*. 2013;368:2294-302.
 5. Swenson ER, Bärtsch P. High-altitude pulmonary edema. *Compr Physiol*. 2012;2:2753-73.
 6. Luks AM, Swenson ER, Bärtsch P. Acute high-altitude sickness. *Eur Respir Rev*. 2017;26:160096.

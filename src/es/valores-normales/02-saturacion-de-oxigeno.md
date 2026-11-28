@@ -103,6 +103,6 @@ Más dudas resueltas en [¿qué saturación de oxígeno es normal?](../../pregun
 2. Siemieniuk RAC, Chu DK, Kim LH, et al. Oxygen therapy for acutely ill medical patients: a clinical practice guideline. *BMJ*. 2018;363:k4169.
 3. Sjoding MW, Dickson RP, Iwashyna TJ, et al. Racial bias in pulse oximetry measurement. *N Engl J Med*. 2020;383:2477-8.
 4. U.S. Food and Drug Administration. [Pulse oximeters for medical purposes: non-clinical and clinical performance testing, labeling, and premarket submission recommendations (borrador de guía), enero de 2025](https://www.fda.gov/).
-5. Global Initiative for Chronic Obstructive Lung Disease. [Informe GOLD 2025](https://goldcopd.org/).
-6. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/).
+5. Global Initiative for Chronic Obstructive Lung Disease. [Informe GOLD 2026](https://goldcopd.org/).
+6. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2026](https://ginasthma.org/).
 7. MedlinePlus. [Oximetría de pulso](https://medlineplus.gov/spanish/).

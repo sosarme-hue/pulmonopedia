@@ -54,7 +54,7 @@ Los dos pulmones **no son iguales**. El corazón está desplazado hacia la izqui
 | Particularidad | más ancho y corto, por el hígado debajo | tiene la **língula**, equivalente al lóbulo medio |
 | Parte de la función total | alrededor del 55 % | alrededor del 45 % |
 
-Cada lóbulo se divide en **segmentos broncopulmonares**, unidades con su propio bronquio y su propia arteria. Esto tiene una enorme importancia práctica: permite al cirujano extirpar solo un segmento enfermo ([segmentectomía](../../tratamientos/cirugia-del-cancer-de-pulmon/)), al radiólogo localizar con precisión una lesión en la [TC de tórax](../../diagnostico/tc-de-torax/) y al broncoscopista saber por qué rama avanzar en una [broncoscopia](../../diagnostico/broncoscopia/).
+Cada lóbulo se divide en **segmentos broncopulmonares**, unidades con su propio bronquio y su propia arteria. Esto tiene una enorme importancia práctica: permite al cirujano extirpar solo un segmento enfermo ([segmentectomía](../../tratamientos/cirugia-del-cancer-de-pulmon/)), al radiólogo localizar con precisión una lesión en la [TC de tórax](../../diagnostico/tc-de-torax/) y al broncoscopista saber por qué rama avanzar en una [broncoscopia](../../diagnostico/broncoscopia/). Para que todos hablen el mismo idioma, los radiólogos usan un vocabulario común, cuya versión vigente es el glosario de términos de imagen torácica de la Sociedad Fleischner, actualizado en 2024.
 
 En la cara interna de cada pulmón está el **hilio**, la «puerta» por donde entran y salen el bronquio principal, la arteria pulmonar, las dos venas pulmonares, las arterias bronquiales, los nervios y los vasos linfáticos. En la [radiografía de tórax](../../diagnostico/radiografia-de-torax/) los hilios se ven como dos sombras a ambos lados del corazón, formadas sobre todo por las arterias pulmonares.
 
@@ -93,7 +93,7 @@ Cada parte del aparato respiratorio tiene sus propias enfermedades:
 
 ## Fuentes
 
-1. Standring S, ed. *Gray's Anatomy: The Anatomical Basis of Clinical Practice*. 42.ª ed. Elsevier; 2020.
+1. Standring S, Tubbs RS, eds. *Gray's Anatomy: The Anatomical Basis of Clinical Practice*. 43.ª ed. Elsevier; 2026.
 2. West JB, Luks AM. *West's Respiratory Physiology: The Essentials*. 11.ª ed. Wolters Kluwer; 2021.
 3. Ochs M, Nyengaard JR, Jung A, et al. The number of alveoli in the human lung. *Am J Respir Crit Care Med*. 2004;169:120-124.
 4. Weibel ER. *Morphometry of the Human Lung*. Springer; 1963.
@@ -101,3 +101,4 @@ Cada parte del aparato respiratorio tiene sus propias enfermedades:
 6. Bowerman C, Bhakta NR, Brazzale D, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023;207:768-774.
 7. National Heart, Lung, and Blood Institute. [How the lungs work](https://www.nhlbi.nih.gov/health/lungs).
 8. MedlinePlus. [Lung diseases / Pulmones](https://medlineplus.gov/spanish/lungdiseases.html).
+9. Bankier AA, et al. Fleischner Society: glossary of terms for thoracic imaging. *Radiology*. 2024;310(2):e232558. [doi:10.1148/radiol.232558](https://doi.org/10.1148/radiol.232558).

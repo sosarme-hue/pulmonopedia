@@ -103,8 +103,8 @@ Nunca cambies ni suspendas tu tratamiento de mantenimiento por tu cuenta: los aj
 
 ## Fuentes
 
-1. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/).
-2. GEMA 5.4. Guía Española para el Manejo del Asma. Madrid: Luzán 5; 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2026](https://ginasthma.org/).
+2. GEMA 5.5. Guía Española para el Manejo del Asma. Madrid: Luzán 5; 2025. [gemasma.com](https://www.gemasma.com/).
 3. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
 4. British Thoracic Society, Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). 2019.
 5. National Heart, Lung, and Blood Institute. [Asthma action plan](https://www.nhlbi.nih.gov/).

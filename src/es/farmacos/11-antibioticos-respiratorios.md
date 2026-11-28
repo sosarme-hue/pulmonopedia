@@ -49,7 +49,7 @@ Según la normativa **SEPAR** y la guía **ATS/IDSA 2019**, en adultos sin facto
 
 ### Agudización de la EPOC
 
-Según **GOLD 2025** y **GesEPOC**, se usan amoxicilina-clavulánico, doxiciclina, un macrólido o, en agudizaciones graves con riesgo de *Pseudomonas*, ciprofloxacino o levofloxacino, durante **5 días**. La proteína C reactiva ayuda a decidir: en el ensayo PACE (Butler y cols., *N Engl J Med*, 2019), medirla en atención primaria redujo la prescripción de antibióticos sin empeorar la evolución. Ver [agudización de la EPOC](../../guias-de-actuacion/agudizacion-de-la-epoc/).
+Según **GOLD 2026** y **GesEPOC**, se usan amoxicilina-clavulánico, doxiciclina, un macrólido o, en agudizaciones graves con riesgo de *Pseudomonas*, ciprofloxacino o levofloxacino, durante **5 días**. La proteína C reactiva ayuda a decidir: en el ensayo PACE (Butler y cols., *N Engl J Med*, 2019), medirla en atención primaria redujo la prescripción de antibióticos sin empeorar la evolución. Ver [agudización de la EPOC](../../guias-de-actuacion/agudizacion-de-la-epoc/).
 
 ### Bronquiectasias
 
@@ -104,7 +104,7 @@ Pautas habituales: **azitromicina 250 mg al día o 500 mg tres veces por semana*
 ## Fuentes
 
 1. Metlay JP, et al. Diagnosis and treatment of adults with community-acquired pneumonia. An official clinical practice guideline of the ATS and IDSA. *Am J Respir Crit Care Med*. 2019;200:e45-e67.
-2. GOLD. *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informes 2025 y 2026. [goldcopd.org](https://goldcopd.org/).
+2. GOLD. *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informes 2026 y 2026. [goldcopd.org](https://goldcopd.org/).
 3. Polverino E, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
 4. Martínez-García MA, et al. Normativa SEPAR: tratamiento de las bronquiectasias en el adulto. *Arch Bronconeumol*. 2018;54:88-98.
 5. Albert RK, et al. Azithromycin for prevention of exacerbations of COPD. *N Engl J Med*. 2011;365:689-98.

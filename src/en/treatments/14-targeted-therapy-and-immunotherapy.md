@@ -146,7 +146,7 @@ Treatment usually means pausing immunotherapy and giving **corticosteroids**; in
 
 1. Hendriks LE, et al. Oncogene-addicted metastatic non-small-cell lung cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up. *Ann Oncol*. 2023;34:339-57.
 2. Hendriks LE, et al. Non-oncogene-addicted metastatic non-small-cell lung cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up. *Ann Oncol*. 2023;34:358-76.
-3. National Comprehensive Cancer Network. NCCN Clinical Practice Guidelines in Oncology: Non-Small Cell Lung Cancer. Version 2025.
+3. National Comprehensive Cancer Network. NCCN Clinical Practice Guidelines in Oncology: Non-Small Cell Lung Cancer. Version 2026.
 4. Rosell R, et al. Screening for epidermal growth factor receptor mutations in lung cancer. *N Engl J Med*. 2009;361:958-67.
 5. Soria JC, et al. Osimertinib in untreated EGFR-mutated advanced non-small-cell lung cancer (FLAURA). *N Engl J Med*. 2018;378:113-25.
 6. Wu YL, et al. Osimertinib in resected EGFR-mutated non-small-cell lung cancer (ADAURA). *N Engl J Med*. 2020;383:1711-23.

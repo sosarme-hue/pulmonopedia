@@ -181,5 +181,5 @@ Spirometry is **very safe**. The most common effects are brief **light-headednes
 4. Quanjer PH, Stanojevic S, Cole TJ, et al. Multi-ethnic reference values for spirometry for the 3-95-yr age range: the global lung function 2012 equations. *Eur Respir J*. 2012;40(6):1324-1343.
 5. García-Río F, Calle M, Burgos F, et al. Normativa SEPAR: Espirometría. *Arch Bronconeumol*. 2013;49(9):388-401.
 6. Soriano JB, Alfageme I, Miravitlles M, et al. Prevalence and Determinants of COPD in Spain: EPISCAN II. *Arch Bronconeumol*. 2021;57(1):61-69.
-7. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2025 report](https://goldcopd.org/).
+7. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 8. MedlinePlus. [Pulmonary function tests](https://medlineplus.gov/ency/article/003853.htm).

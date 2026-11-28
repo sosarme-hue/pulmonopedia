@@ -118,9 +118,9 @@ Los efectos dependen de la **dosis acumulada**: un estudio con registros britán
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2024 y 2025. [ginasthma.org](https://ginasthma.org/reports/).
-2. GOLD. *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informe 2025. [goldcopd.org](https://goldcopd.org/).
-3. GEMA 5.4. *Guía Española para el Manejo del Asma*. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2026. [ginasthma.org](https://ginasthma.org/reports/).
+2. GOLD. *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informe 2026. [goldcopd.org](https://goldcopd.org/).
+3. GEMA 5.5. *Guía Española para el Manejo del Asma*. 2025. [gemasma.com](https://www.gemasma.com/).
 4. Leuppi JD, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. *JAMA*. 2013;309:2223-31.
 5. RECOVERY Collaborative Group. Dexamethasone in hospitalized patients with Covid-19. *N Engl J Med*. 2021;384:693-704.
 6. Dequin PF, et al. Hydrocortisone in severe community-acquired pneumonia. *N Engl J Med*. 2023;388:1931-41.

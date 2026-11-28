@@ -120,6 +120,6 @@ A reference value is only useful if the test is done well. According to the **20
 4. Bowerman C, Bhakta NR, Brazzale D, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023;207:768-74.
 5. Bhakta NR, Bime C, Kaminsky DA, et al. Race and ethnicity in pulmonary function test interpretation: an official American Thoracic Society statement. *Am J Respir Crit Care Med*. 2023;207:978-95.
 6. García-Río F, Calle M, Burgos F, et al. Espirometría. Normativa SEPAR. *Arch Bronconeumol*. 2013;49:388-401.
-7. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
+7. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
 8. National Institute for Health and Care Excellence. [Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)](https://www.nice.org.uk/guidance/ng115).
 9. Roca J, Sanchis J, Agustí-Vidal A, et al. Spirometric reference values from a Mediterranean population. *Bull Eur Physiopathol Respir*. 1986.

@@ -99,8 +99,8 @@ That daily variability is then **averaged** over 1-2 weeks.
 
 | Guideline | Variability supporting asthma |
 |---|---|
-| GINA 2024-2025 | Average daily >10% in adults; >13% in children |
-| GEMA 5.4 (2024, Spain) | Daily variability ≥20% |
+| GINA 2026 | Average daily >10% in adults; >13% in children |
+| GEMA 5.5 (2025, Spain) | Daily variability ≥20% |
 | BTS/NICE/SIGN 2024 | Variability ≥20% over 2 weeks of recording |
 
 Other criteria that also indicate variable obstruction:
@@ -183,8 +183,8 @@ Clean it according to the manufacturer's instructions (many can be soaked in war
 
 ## Sources
 
-1. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2024 and 2025 reports. [ginasthma.org](https://ginasthma.org/).
-2. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2026 report. [ginasthma.org](https://ginasthma.org/).
+2. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/).
 3. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024. [NICE](https://www.nice.org.uk/guidance/ng245).
 4. Louis R, Satia I, Ojanguren I, et al. European Respiratory Society guidelines for the diagnosis of asthma in adults. *Eur Respir J*. 2022;60:2101585.
 5. British Thoracic Society, Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). 2019.

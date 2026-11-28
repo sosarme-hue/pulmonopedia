@@ -119,6 +119,8 @@ El objetivo es **aliviar los síntomas**, **reexpandir el pulmón** si hace falt
 | Síntomas que requieren intervención, sin alto riesgo | **Aspiración con aguja**, **dispositivo de drenaje ambulatorio** (válvula unidireccional de un solo sentido) o drenaje torácico fino, según la preferencia del paciente y la experiencia del centro |
 | Rasgos de alto riesgo o fracaso de lo anterior | **Drenaje torácico** con ingreso |
 
+La **guía europea conjunta ERS/EACTS/ESTS de 2024** va en la misma línea: propone el tratamiento conservador en personas estables con pocos síntomas, prefiere la **aspiración con aguja** al drenaje torácico como primer procedimiento y acepta el manejo ambulatorio y, en quien prioriza evitar recaídas, la cirugía precoz.
+
 Dos ensayos cambiaron la práctica:
 
 - El ensayo **PSP** (Brown y colaboradores, *N Engl J Med*, 2020) aleatorizó a 316 personas con neumotórax espontáneo primario moderado o grande a observación o drenaje. A las 8 semanas, el pulmón se había reexpandido en el **94,4 %** del grupo conservador frente al 98,5 % del grupo con drenaje, con **menos complicaciones y menos recurrencias** en el grupo conservador. La observación resultó no inferior en el análisis principal, aunque el resultado era sensible a cómo se trataban los datos perdidos.
@@ -196,5 +198,6 @@ Complicaciones posibles: **neumotórax a tensión**, **fuga aérea persistente**
 
 9. Coker RK, Armstrong A, Church AC, et al. BTS Clinical Statement on air travel for passengers with respiratory disease. *Thorax*. 2022;77:329-50.
 10. National Institute for Health and Care Excellence. Clinical Knowledge Summaries: Pneumothorax – spontaneous. NICE CKS, revisión vigente.
+11. Walker S, Hallifax R, Ricciardi S, et al. Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax. *Eur Respir J*. 2024;63:2300797. [doi:10.1183/13993003.00797-2023](https://doi.org/10.1183/13993003.00797-2023)
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

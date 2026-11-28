@@ -209,7 +209,7 @@ Complicaciones:
 
 ## Fuentes
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Prevention, Diagnosis and Management of COPD: 2025 Report](https://goldcopd.org/).
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 2. Miravitlles M, et al. European Respiratory Society statement: diagnosis and treatment of pulmonary disease in α1-antitrypsin deficiency. *Eur Respir J*. 2017;50:1700610.
 3. Casas F, et al. Indications for active case searches and intravenous alpha-1 antitrypsin treatment for patients with alpha-1 antitrypsin deficiency chronic pulmonary obstructive disease: an update (SEPAR). *Arch Bronconeumol*. 2015;51:185-92.
 4. Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
@@ -219,5 +219,6 @@ Complicaciones:
 8. National Emphysema Treatment Trial Research Group. A randomized trial comparing lung-volume-reduction surgery with medical therapy for severe emphysema. *N Engl J Med*. 2003;348:2059-73.
 9. Organización Mundial de la Salud. Alpha 1-antitrypsin deficiency: memorandum from a WHO meeting. *Bull World Health Organ*. 1997;75:397-415.
 10. MedlinePlus. [Deficiencia de alfa-1 antitripsina](https://medlineplus.gov/spanish/alpha1antitrypsindeficiency.html).
+11. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82. doi:10.1016/j.arbres.2025.10.008. Incluye la indicación del tratamiento con alfa-1 antitripsina.
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

@@ -10,7 +10,7 @@ rel: enfermedades/tos-cronica, diagnostico/espirometria, diagnostico/fraccion-ex
 ---
 **En resumen**
 
-- **Guía de referencia:** la guía de la **European Respiratory Society (ERS) de 2020** sobre diagnóstico y tratamiento de la tos crónica en adultos y niños, la **declaración clínica de la British Thoracic Society (BTS) de 2023** y, en España, las recomendaciones SEPAR de 2015.
+- **Guía de referencia:** la guía de la **European Respiratory Society (ERS) de 2020** sobre diagnóstico y tratamiento de la tos crónica en adultos y niños (sigue siendo la versión vigente en 2026), la **declaración clínica de la British Thoracic Society (BTS) de 2023**, la **guía de la Sociedad Alemana de Neumología (DGP) de 2025** y, en España, las recomendaciones SEPAR de 2015.
 - **Primer paso:** descartar signos de alarma, revisar tabaco y fármacos (sobre todo **IECA**), y hacer **radiografía de tórax** y **espirometría** (con FeNO o eosinófilos si es posible).
 - **Cuándo escalar:** tratar los **rasgos tratables** (asma o bronquitis eosinofílica, rinosinusitis, reflujo); si la tos persiste pese a ello, es **tos crónica refractaria**: logopedia o fisioterapia, **morfina en dosis bajas**, gabapentina o pregabalina, o gefapixant.
 - **Cuándo derivar o ir a urgencias:** deriva si hay signos de alarma, radiografía anormal o tos refractaria. Llama al **112** si toses sangre en cantidad, tienes ahogo intenso o dolor torácico.
@@ -24,7 +24,10 @@ Esta ficha es un **resumen divulgativo** de las guías vigentes, pensado para pa
 | **ERS guidelines on the diagnosis and treatment of chronic cough in adults and children** (Morice y colaboradores) | ERS | 2020 | Concepto de **hipersensibilidad tusígena**; recomendaciones GRADE sobre pruebas y fármacos |
 | **BTS clinical statement on chronic cough in adults** (Parker y colaboradores) | BTS | 2023 | Algoritmo práctico para primaria y consulta especializada |
 | CHEST guidelines and expert panel reports (Irwin y colaboradores) | ACCP (CHEST) | 2018 | Enfoque por causas; tos crónica inexplicada (2016) |
+| **Guía de la Sociedad Alemana de Neumología (DGP) sobre diagnóstico y tratamiento de la tos en adultos** | DGP | 2025 (traducción inglesa en *Respiration*, 2026) | La guía nacional europea más reciente: 12 preguntas clave para el especialista, incluida la tos crónica refractaria |
 | Tos crónica: recomendaciones SEPAR (Pacheco y colaboradores) | SEPAR | 2015 | Referencia española; actualizó la normativa SEPAR de 2002 |
+
+A noviembre de 2026, la ERS y el ACCP (CHEST) no han publicado guías nuevas sobre la tos crónica, de modo que la ERS 2020 y la BTS 2023 siguen siendo la referencia; la guía alemana de 2025 y las revisiones recientes (como el editorial de Domingo y colaboradores en *Archivos de Bronconeumología*, 2025) mantienen el mismo enfoque de hipersensibilidad tusígena y rasgos tratables.
 
 En niños la tos crónica se define a partir de **4 semanas** y su estudio es distinto (ERS 2020); esta guía se centra en adultos. La enfermedad se explica en la ficha de [tos crónica](../../enfermedades/tos-cronica/).
 
@@ -95,10 +98,10 @@ Se habla de **tos crónica refractaria** cuando persiste pese a estudiar y trata
 | **Logopedia o fisioterapia de supresión de la tos** | ERS 2020: recomendación condicional a favor | Técnicas de control de la tos, hidratación, respiración nasal, abordaje de la laringe; sin efectos adversos |
 | **Morfina de liberación lenta en dosis bajas** (5-10 mg dos veces al día) | ERS 2020: recomendación condicional a favor (ensayo de Morice, 2007) | Valorar respuesta a la semana; vigilar estreñimiento y somnolencia. No se recomienda codeína |
 | **Gabapentina o pregabalina** | ERS 2020: recomendación condicional a favor | Inicio progresivo; mareo, somnolencia; vigilar en mayores y en insuficiencia renal |
-| **Gefapixant** (antagonista del receptor P2X3), 45 mg dos veces al día | Ensayos **COUGH-1 y COUGH-2** (*Lancet*, 2022): reducción modesta de la frecuencia de tos frente a placebo | Autorizado por la **EMA en septiembre de 2023** para la tos crónica refractaria o inexplicada; la FDA no lo ha aprobado. Efecto adverso típico: **alteración del gusto**. Comprueba su comercialización y financiación en España en [CIMA](https://cima.aemps.es/) |
+| **Gefapixant** (antagonista del receptor P2X3), 45 mg dos veces al día | Ensayos **COUGH-1 y COUGH-2** (*Lancet*, 2022): reducción modesta de la frecuencia de tos frente a placebo | Autorizado por la **EMA en septiembre de 2023** para la tos crónica refractaria o inexplicada, y sigue autorizado en la UE en 2026; la FDA no lo ha aprobado. Efecto adverso típico: **alteración del gusto**. Comprueba su comercialización y financiación en España en [CIMA](https://cima.aemps.es/) |
 | Amitriptilina en dosis bajas | Evidencia limitada | Alternativa en algunos centros |
 
-Los **antitusivos de venta libre** (dextrometorfano, jarabes) tienen poca eficacia en la tos crónica; se tratan en [mucolíticos y antitusivos](../../farmacos/mucoliticos-y-antitusivos/). En investigación están otros antagonistas P2X3 (como camlipixant) y fármacos de acción central.
+Los **antitusivos de venta libre** (dextrometorfano, jarabes) tienen poca eficacia en la tos crónica; se tratan en [mucolíticos y antitusivos](../../farmacos/mucoliticos-y-antitusivos/). El **camlipixant**, otro antagonista P2X3, tuvo resultados dispares en los ensayos de fase 3 **CALM-1** (eficaz en la frecuencia de tos a las 12 semanas) y **CALM-2** (sin diferencia frente a placebo a las 24 semanas), y en **julio de 2026** GSK abandonó su desarrollo en la tos crónica refractaria por su eficacia limitada. Siguen en investigación otros fármacos de acción central o periférica.
 
 La tos refractaria suele coexistir con [respiración disfuncional u obstrucción laríngea inducible](../../enfermedades/respiracion-disfuncional-y-obstruccion-laringea-inducible/), que mejoran con logopedia.
 
@@ -133,6 +136,8 @@ La tos refractaria suele coexistir con [respiración disfuncional u obstrucción
 - Desaconseja tratar empíricamente el reflujo con IBP sin síntomas de reflujo ácido y el uso prolongado de macrólidos.
 - Avala la **morfina en dosis bajas** y la **logopedia** en la tos refractaria.
 - Llegaron los primeros fármacos específicos: **gefapixant** (UE, 2023).
+- En **2025** la Sociedad Alemana de Neumología actualizó su guía (cuarta edición), con el mismo enfoque de rasgos tratables y tos refractaria.
+- En **2026** se abandonó el desarrollo del **camlipixant** tras resultados dispares en fase 3: por ahora, el gefapixant es el único antagonista P2X3 autorizado en Europa.
 - La declaración BTS 2023 recomienda **FeNO o eosinófilos** desde el inicio y la creación de **unidades de tos** especializadas.
 
 ## Errores frecuentes
@@ -165,3 +170,7 @@ Ver también [¿cuándo hay que preocuparse por una tos?](../../preguntas-frecue
 6. Song WJ, Chang YS, Faruqi S, et al. The global epidemiology of chronic cough in adults: a systematic review and meta-analysis. *Eur Respir J*. 2015;45(5):1479-1481.
 7. Morice AH, Menon MS, Mulrennan SA, et al. Opiate therapy in chronic cough. *Am J Respir Crit Care Med*. 2007;175(4):312-315.
 8. Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica de Lyfnua (gefapixant). CIMA. [cima.aemps.es](https://cima.aemps.es/)
+9. European Medicines Agency. Lyfnua (gefapixant): EPAR. [ema.europa.eu](https://www.ema.europa.eu/es/medicines/human/EPAR/lyfnua)
+10. Deutsche Gesellschaft für Pneumologie und Beatmungsmedizin (DGP). Fachärztliche Diagnostik und Therapie von erwachsenen Patienten mit Husten (S2k). *Pneumologie*. 2025;79(5):329-357. doi:10.1055/a-2550-3738. Traducción inglesa: *Respiration*. 2026;105:998-1028. doi:10.1159/000549999
+11. Domingo C, Crespo-Lessmann A, McGarvey L. A new horizon for an old disease: modern strategies for approaching chronic cough. *Arch Bronconeumol*. 2025. doi:10.1016/j.arbres.2025.07.020
+12. GSK. Comunicado sobre los resultados de fase 3 de camlipixant (CALM-1 y CALM-2) y la decisión de no continuar su desarrollo en la tos crónica refractaria. 17 de julio de 2026.

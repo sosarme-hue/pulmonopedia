@@ -80,7 +80,7 @@ Una revisión sistemática de 144 estudios con más de 54.000 personas (Sanchis 
 | No aguantar la respiración | Todos | Menos tiempo para que las partículas se depositen |
 | Inhalador caducado o vacío | Todos | Un cartucho «vacío» puede seguir soltando propelente sin fármaco |
 
-La revisión de la técnica en **cada consulta** es una recomendación de todas las guías: [GEMA 5.4](https://www.gemasma.com/), GINA 2025 y GOLD 2025. Pide que te vean usarlo: no basta con decir que sabes.
+La revisión de la técnica en **cada consulta** es una recomendación de todas las guías: [GEMA 5.5](https://www.gemasma.com/), GINA 2026 y GOLD 2026-2027. Pide que te vean usarlo: no basta con decir que sabes.
 
 ## Cómo se elige el inhalador
 
@@ -132,9 +132,9 @@ Los propelentes de los cartuchos presurizados (HFA-134a y HFA-227ea) son **poten
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2025. [ginasthma.org](https://ginasthma.org/).
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informe 2025. [goldcopd.org](https://goldcopd.org/).
-3. GEMA 5.4. *Guía Española para el Manejo del Asma*. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2026. [ginasthma.org](https://ginasthma.org/).
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management and Prevention of COPD*. Informe 2026; informe 2027 presentado en noviembre de 2026. [goldcopd.org](https://goldcopd.org/).
+3. GEMA 5.5. *Guía Española para el Manejo del Asma*. 2025. [gemasma.com](https://www.gemasma.com/).
 4. Plaza V, Fernández-Rodríguez C, Melero C, et al. Validation of the «Test of the Adherence to Inhalers» (TAI) for asthma and COPD patients. *J Aerosol Med Pulm Drug Deliv*. 2016;29:142-52.
 5. Plaza V, Giner J, Rodrigo GJ, Dolovich MB, Sanchis J. Errors in the use of inhalers by health care professionals: a systematic review. *J Allergy Clin Immunol Pract*. 2018;6:987-95.
 6. Sanchis J, Gich I, Pedersen S; ADMIT Team. Systematic review of errors in inhaler use: has patient technique improved over time? *Chest*. 2016;150:394-406.

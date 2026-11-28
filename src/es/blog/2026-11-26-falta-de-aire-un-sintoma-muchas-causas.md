@@ -101,6 +101,6 @@ Si la falta de aire es persistente o va a más, aunque no sea urgente, pide una 
 1. Parshall MB, Schwartzstein RM, Adams L, et al. An official American Thoracic Society statement: update on the mechanisms, assessment, and management of dyspnea. *Am J Respir Crit Care Med*. 2012;185(4):435-452.
 2. Bestall JC, Paul EA, Garrod R, et al. Usefulness of the Medical Research Council (MRC) dyspnoea scale as a measure of disability in patients with chronic obstructive pulmonary disease. *Thorax*. 1999;54(7):581-586.
 3. Sjoding MW, Dickson RP, Iwashyna TJ, et al. Racial bias in pulse oximetry measurement. *N Engl J Med*. 2020;383(25):2477-2478.
-4. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD](https://goldcopd.org/). Informe 2025.
+4. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD](https://goldcopd.org/). Informe 2026.
 5. National Heart, Lung, and Blood Institute. [Respiratory failure](https://www.nhlbi.nih.gov/health/respiratory-failure) y [Lung function tests](https://www.nhlbi.nih.gov/health/lung-tests).
 6. MedlinePlus. [Problemas respiratorios](https://medlineplus.gov/spanish/breathingproblems.html). Biblioteca Nacional de Medicina de EE. UU.

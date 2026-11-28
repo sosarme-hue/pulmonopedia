@@ -21,7 +21,7 @@ El [asma](../../enfermedades/asma/) es **variable**: un día los bronquios está
 
 Se piden sobre todo para:
 
-- **Confirmar o descartar el asma** cuando los síntomas sugieren asma pero la espirometría, la prueba broncodilatadora, la variabilidad del [pico flujo](../medidor-de-pico-flujo/) y el [FeNO](../fraccion-exhalada-de-oxido-nitrico/) no son concluyentes (GEMA 5.4 y GINA 2024-2025).
+- **Confirmar o descartar el asma** cuando los síntomas sugieren asma pero la espirometría, la prueba broncodilatadora, la variabilidad del [pico flujo](../medidor-de-pico-flujo/) y el [FeNO](../fraccion-exhalada-de-oxido-nitrico/) no son concluyentes (GEMA 5.5 y GINA 2026).
 - **Estudiar la [tos crónica](../../enfermedades/tos-cronica/)**, que puede ser la única manifestación del asma.
 - **Diagnosticar el broncoespasmo inducido por el ejercicio**, especialmente en deportistas. Ver [¿puedo hacer deporte si tengo asma o EPOC?](../../preguntas-frecuentes/puedo-hacer-deporte-con-asma-o-epoc/)
 - **Estudiar el [asma ocupacional](../../enfermedades/asma-ocupacional-y-otras-neumopatias-laborales/)**, comparando la respuesta en periodos de trabajo y de baja, o con pruebas de provocación específica con el agente sospechoso.
@@ -190,7 +190,7 @@ Son pruebas **seguras** cuando se hacen en un laboratorio de función pulmonar c
 2. Hallstrand TS, Leuppi JD, Joos G, et al. ERS technical standard on bronchial challenge testing: pathophysiology and methodology of indirect airway challenge testing. *Eur Respir J*. 2018;52:1801033.
 3. Parsons JP, Hallstrand TS, Mastronarde JG, et al. An official American Thoracic Society clinical practice guideline: exercise-induced bronchoconstriction. *Am J Respir Crit Care Med*. 2013;187:1016-27.
 4. Crapo RO, Casaburi R, Coates AL, et al. Guidelines for methacholine and exercise challenge testing-1999. *Am J Respir Crit Care Med*. 2000;161:309-29.
-5. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention, 2025. [ginasthma.org](https://ginasthma.org/).
-6. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/).
+5. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention, 2026. [ginasthma.org](https://ginasthma.org/).
+6. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
 7. Aaron SD, Vandemheen KL, FitzGerald JM, et al. Reevaluation of Diagnosis in Adults With Physician-Diagnosed Asthma. *JAMA*. 2017;317:269-79.
 8. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. *Am J Respir Crit Care Med*. 2019;200:e70-e88.

@@ -196,6 +196,6 @@ Con un tratamiento adecuado, la mayoría de las estenosis benignas se controlan,
 **Guías y documentos recientes (2022-2026)**
 
 9. Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
-10. GEMA 5.4. Guía Española para el Manejo del Asma (diagnóstico diferencial del asma). 2024. [gemasma.com](https://www.gemasma.com/)
+10. GEMA 5.5. Guía Española para el Manejo del Asma (diagnóstico diferencial del asma). 2025. [gemasma.com](https://www.gemasma.com/)
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

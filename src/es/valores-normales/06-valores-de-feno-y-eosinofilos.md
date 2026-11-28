@@ -36,9 +36,9 @@ Umbrales que usan otras guías:
 | Guía | Umbral | Uso |
 |---|---|---|
 | **BTS/NICE/SIGN 2024** | ≥40 ppb en adultos; ≥35 ppb en niños de 5 a 16 años | Apoya el diagnóstico de asma |
-| **GEMA 5.4** | ≥40 ppb en adultos sin corticoides | Apoya el diagnóstico de asma |
-| **GINA 2025** | ≥20 ppb | Uno de los criterios de inflamación de tipo 2 en el asma grave |
-| **GINA 2025** | ≥25 ppb | Uno de los criterios orientativos (junto con eosinófilos de 150 a 1.500 células/µl) para valorar dupilumab en el asma grave |
+| **GEMA 5.5** | ≥40 ppb en adultos sin corticoides | Apoya el diagnóstico de asma |
+| **GINA 2026** | ≥20 ppb | Uno de los criterios de inflamación de tipo 2 en el asma grave |
+| **GINA 2026** | ≥25 ppb | Uno de los criterios orientativos (junto con eosinófilos de 150 a 1.500 células/µl) para valorar dupilumab en el asma grave |
 
 ### Cambios a lo largo del tiempo
 
@@ -64,7 +64,7 @@ Los eosinófilos son normalmente el **1-6 %** de los glóbulos blancos. El valor
 
 **Unidades**: muchos laboratorios lo expresan en **×10⁹/l**. Para pasar a células/µl, se multiplica por 1.000: **0,3 × 10⁹/l = 300 células/µl**.
 
-### Umbrales en la EPOC (GOLD 2025)
+### Umbrales en la EPOC (GOLD 2026)
 
 | Eosinófilos | Qué indica |
 |---|---|
@@ -125,10 +125,10 @@ No todo eosinófilo alto es asma. Cuando el recuento supera los 500 y, sobre tod
 ## Fuentes
 
 1. Dweik RA, Boggs PB, Erzurum SC, et al. An official ATS clinical practice guideline: interpretation of exhaled nitric oxide levels (FeNO) for clinical applications. *Am J Respir Crit Care Med*. 2011;184:602-15.
-2. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/).
-3. Global Initiative for Chronic Obstructive Lung Disease. [Informe GOLD 2025](https://goldcopd.org/).
+2. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2026](https://ginasthma.org/).
+3. Global Initiative for Chronic Obstructive Lung Disease. [Informe GOLD 2026](https://goldcopd.org/).
 4. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
-5. GEMA 5.4. Guía Española para el Manejo del Asma. Madrid: Luzán 5; 2024. [gemasma.com](https://www.gemasma.com/).
+5. GEMA 5.5. Guía Española para el Manejo del Asma. Madrid: Luzán 5; 2025. [gemasma.com](https://www.gemasma.com/).
 6. Bhatt SP, Rabe KF, Hanania NA, et al. Dupilumab for COPD with type 2 inflammation indicated by eosinophil counts (BOREAS). *N Engl J Med*. 2023;389:205-14.
 7. Bhatt SP, Rabe KF, Hanania NA, et al. Dupilumab for COPD with blood eosinophil evidence of type 2 inflammation (NOTUS). *N Engl J Med*. 2024;390:2274-83.
 8. Sciurba FC, Criner GJ, Christenson SA, et al. Mepolizumab to prevent exacerbations of COPD with an eosinophilic phenotype (MATINEE). *N Engl J Med*. 2025.

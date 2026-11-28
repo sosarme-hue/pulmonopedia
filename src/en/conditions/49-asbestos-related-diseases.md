@@ -137,8 +137,8 @@ Lung cancer and mesothelioma are treated according to type and stage with surger
 
 ## Prevention
 
-- **Do not handle asbestos-containing materials yourself**. In Spain, removal may only be done by **companies listed in the Register of Companies at Risk from Asbestos (RERA)** with an approved work plan, under **Royal Decree 396/2006**. In Great Britain the **Control of Asbestos Regulations 2012** require most removal work to be done by licensed contractors.
-- **Directive (EU) 2023/2668** lowered the occupational exposure limit from 0.1 to **0.01 fibres/cm³**, applicable from 21 December 2025, and requires measurement by electron microscopy from 2029.
+- **Do not handle asbestos-containing materials yourself**. In Spain, removal may only be done by **companies listed in the Register of Companies at Risk from Asbestos (RERA)** with an approved work plan, under **Royal Decree 847/2026**, which replaced Royal Decree 396/2006 in October 2026. In Great Britain the **Control of Asbestos Regulations 2012** require most removal work to be done by licensed contractors.
+- **Directive (EU) 2023/2668** lowered the occupational exposure limit from 0.1 to **0.01 fibres/cm³**, applicable from 21 December 2025, and requires measurement by electron microscopy from 2029. Spain transposed it through Royal Decree 847/2026, which sets the same 0.01 fibres/cm³ limit.
 - Spain's **Law 7/2022 on waste and contaminated soils** requires local councils to draw up an inventory of facilities and sites containing asbestos and a timetable for its removal, prioritising the most sensitive locations.
 - If you are going to carry out building work in a building constructed before the ban, ask whether there is asbestos before you start.
 - **Stopping smoking** is the most effective individual measure to reduce lung cancer risk in exposed people.
@@ -180,7 +180,7 @@ In Spain, workers who have been exposed are entitled to lifelong **post-occupati
 4. Directive (EU) 2023/2668 of the European Parliament and of the Council of 22 November 2023 on the protection of workers from the risks related to exposure to asbestos at work. [EUR-Lex](https://eur-lex.europa.eu/eli/dir/2023/2668/oj).
 5. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-47.
 6. Roberts M, et al. British Thoracic Society guideline for pleural disease. *Thorax*. 2023;78:s1-42.
-7. Real Decreto 396/2006, de 31 de marzo (Spain), on work with risk of asbestos exposure. BOE.
+7. Real Decreto 847/2026, de 21 de octubre (Spain), on minimum health and safety requirements for work with risk of asbestos exposure (repeals Royal Decree 396/2006). [BOE-A-2026-22081](https://www.boe.es/boe/dias/2026/10/23/pdfs/BOE-A-2026-22081.pdf).
 8. Ley 7/2022, de 8 de abril, de residuos y suelos contaminados para una economía circular (Spain). BOE.
 9. Ley 21/2022, de 19 de octubre, de creación de un fondo de compensación para las víctimas del amianto (Spain). BOE.
 10. Hammond EC, Selikoff IJ, Seidman H. Asbestos exposure, cigarette smoking and death rates. *Ann N Y Acad Sci*. 1979;330:473-90.

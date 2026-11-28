@@ -49,7 +49,7 @@ Under the Spanish **SEPAR** guidance and the **ATS/IDSA 2019** guideline, adults
 
 ### COPD exacerbation
 
-According to **GOLD 2025**, **NICE NG114** and the Spanish **GesEPOC**, options are co-amoxiclav, doxycycline, a macrolide or, in severe exacerbations with *Pseudomonas* risk, ciprofloxacin or levofloxacin, for **5 days**. C-reactive protein helps: in the PACE trial (Butler et al., *N Engl J Med*, 2019), point-of-care CRP testing in UK general practice reduced antibiotic prescribing without worse outcomes. See [COPD exacerbation](../../guias-de-actuacion/agudizacion-de-la-epoc/).
+According to **GOLD 2026**, **NICE NG114** and the Spanish **GesEPOC**, options are co-amoxiclav, doxycycline, a macrolide or, in severe exacerbations with *Pseudomonas* risk, ciprofloxacin or levofloxacin, for **5 days**. C-reactive protein helps: in the PACE trial (Butler et al., *N Engl J Med*, 2019), point-of-care CRP testing in UK general practice reduced antibiotic prescribing without worse outcomes. See [COPD exacerbation](../../guias-de-actuacion/agudizacion-de-la-epoc/).
 
 ### Bronchiectasis
 
@@ -104,7 +104,7 @@ Usual regimens: **azithromycin 250 mg daily or 500 mg three times a week**. Befo
 ## Sources
 
 1. Metlay JP, et al. Diagnosis and treatment of adults with community-acquired pneumonia. An official clinical practice guideline of the ATS and IDSA. *Am J Respir Crit Care Med*. 2019;200:e45-e67.
-2. GOLD. *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2025 and 2026 reports. [goldcopd.org](https://goldcopd.org/).
+2. GOLD. *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2026 and 2026 reports. [goldcopd.org](https://goldcopd.org/).
 3. Polverino E, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
 4. Martínez-García MA, et al. SEPAR guidelines: treatment of bronchiectasis in adults. *Arch Bronconeumol*. 2018;54:88-98.
 5. Albert RK, et al. Azithromycin for prevention of exacerbations of COPD. *N Engl J Med*. 2011;365:689-98.

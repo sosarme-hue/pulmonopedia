@@ -36,7 +36,7 @@ According to the WHO, about a quarter of the world's population has been infecte
 
 ## In numbers
 
-The WHO **Global Tuberculosis Report 2024** estimated **10.8 million** people fell ill and **1.25 million** died in 2023, making TB once again the infectious disease that kills the most people worldwide. Incidence in Spain is **low**, under 10 cases per 100,000 people a year, according to its National Epidemiological Surveillance Network. England also has a low incidence, of around 5,000 notified cases a year, although numbers have risen in recent years according to the UK Health Security Agency (UKHSA).
+The WHO **Global Tuberculosis Report 2025** estimated **10.7 million** people fell ill and **1.23 million** died in 2024, making TB once again the infectious disease that kills the most people worldwide. Incidence in Spain is **low**, under 10 cases per 100,000 people a year, according to its National Epidemiological Surveillance Network. England also has a low incidence, of around 5,000 notified cases a year, although numbers have risen in recent years according to the UK Health Security Agency (UKHSA).
 
 ## What to do if you have been in contact
 
@@ -66,7 +66,7 @@ Book an appointment if you have a **cough for more than 2-3 weeks**, unexplained
 
 ## Sources
 
-1. World Health Organization. *Global Tuberculosis Report 2024*. Geneva: WHO; 2024.
+1. World Health Organization. *Global Tuberculosis Report 2025*. Geneva: WHO; 2025.
 2. World Health Organization. *WHO consolidated guidelines on tuberculosis. Module 1: prevention – tuberculosis preventive treatment*. 2nd ed. Geneva: WHO; 2024.
 3. World Health Organization. *WHO consolidated guidelines on tuberculosis. Module 2: screening*. Geneva: WHO; 2021.
 4. Spanish Ministry of Health. *Plan para la prevención y control de la tuberculosis en España*. Madrid; 2019.

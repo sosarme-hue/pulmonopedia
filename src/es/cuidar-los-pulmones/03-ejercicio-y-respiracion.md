@@ -91,7 +91,7 @@ Ver también [¿puedo hacer deporte si tengo asma o EPOC?](../../preguntas-frecu
 1. Organización Mundial de la Salud. Directrices de la OMS sobre actividad física y hábitos sedentarios. 2020.
 2. Organización Mundial de la Salud. Actividad física: nota descriptiva. 2024.
 3. McCarthy B y cols. Pulmonary rehabilitation for chronic obstructive pulmonary disease. *Cochrane Database Syst Rev*. 2015.
-4. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2025.
-5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. Informe 2025.
+4. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 6. Spruit MA y cols. An official ATS/ERS statement: key concepts and advances in pulmonary rehabilitation. *Am J Respir Crit Care Med*. 2013.
 7. Tainio M y cols. Can air pollution negate the health benefits of cycling and walking? *Prev Med*. 2016.

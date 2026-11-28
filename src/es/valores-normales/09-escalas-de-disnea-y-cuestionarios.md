@@ -135,10 +135,10 @@ Ocho preguntas de sí o no: ronquido fuerte (**S**nore), cansancio (**T**ired), 
 
 ## Fuentes
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD. Informe 2025](https://goldcopd.org/).
-2. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention. Informe 2025](https://ginasthma.org/).
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD. Informe 2026](https://goldcopd.org/).
+2. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention. Informe 2026](https://ginasthma.org/).
 3. Miravitlles M, Calle M, Molina J, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
-4. GEMA 5.4. Guía Española para el Manejo del Asma. Madrid: Luzán 5; 2024.
+4. GEMA 5.5. Guía Española para el Manejo del Asma. Madrid: Luzán 5; 2025.
 5. Jones PW, Harding G, Berry P, et al. Development and first validation of the COPD Assessment Test. *Eur Respir J*. 2009;34:648-54.
 6. Nathan RA, Sorkness CA, Kosinski M, et al. Development of the Asthma Control Test. *J Allergy Clin Immunol*. 2004;113:59-65.
 7. Johns MW. A new method for measuring daytime sleepiness: the Epworth sleepiness scale. *Sleep*. 1991;14:540-5.

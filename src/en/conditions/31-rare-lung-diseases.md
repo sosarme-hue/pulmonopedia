@@ -134,7 +134,7 @@ The alveoli produce **surfactant**, a mixture of fats and proteins that stops th
 ### Treatment
 
 - **Whole-lung lavage**: under general anaesthesia, one lung is ventilated while the other is filled and emptied with saline, tens of litres, until the fluid comes out clear. It is the reference treatment for forms with symptoms or hypoxaemia, and many patients improve for years.
-- **Inhaled GM-CSF**: the **PAGE** trial with sargramostim (Tazawa and colleagues, *N Engl J Med*, 2019) and the **IMPALA** trial with molgramostim (Trapnell and colleagues, *N Engl J Med*, 2020) showed improved gas exchange. Its approval status in Europe, the UK and the US should be checked with the EMA, MHRA or FDA.
+- **Inhaled GM-CSF**: the **PAGE** trial with sargramostim (Tazawa and colleagues, *N Engl J Med*, 2019) and the **IMPALA** trial with molgramostim (Trapnell and colleagues, *N Engl J Med*, 2020) showed improved gas exchange; the phase 3 **IMPALA-2** trial (*N Engl J Med*, 2025), with 164 adults, confirmed that inhaled molgramostim improves gas transfer (DLCO) compared with placebo at 24 and 48 weeks. Its approval status in Europe, the UK and the US should be checked with the EMA, MHRA or FDA.
 - Stop smoking and avoid dust exposure.
 - In secondary forms, treat the cause (for example, the blood disorder).
 
@@ -224,5 +224,6 @@ Unlike LAM, **lung function is usually normal** and the cysts hardly progress: t
 9. Harknett EC, et al. Use of variability in national and regional data to estimate the prevalence of lymphangioleiomyomatosis. *QJM*. 2011;104:971-9.
 10. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-47.
 11. Orphanet. [The portal for rare diseases and orphan drugs](https://www.orpha.net/).
+12. Trapnell BC, Inoue Y, Bonella F, et al. Phase 3 trial of inhaled molgramostim in autoimmune pulmonary alveolar proteinosis (IMPALA-2). *N Engl J Med*. 2025;393(8):764-73.
 
 *Sources reviewed and updated in November 2026.*

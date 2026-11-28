@@ -129,7 +129,7 @@ Las personas cuidadoras de alguien con enfermedad respiratoria avanzada soportan
 
 1. Holland AE, et al. European Respiratory Society clinical practice guideline on symptom management for adults with serious respiratory illness. *Eur Respir J*. 2024;63:2400335.
 2. Sullivan DR, et al. Palliative care early in the care continuum among patients with serious respiratory illness: an official ATS/AAHPM/HPNA/SWHPN policy statement. *Am J Respir Crit Care Med*. 2022;206:e44-e69.
-3. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Prevention, Diagnosis and Management of COPD. Informe 2025.
+3. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Prevention, Diagnosis and Management of COPD. Informe 2026; informe 2027 presentado en noviembre de 2026.
 4. Temel JS, et al. Early palliative care for patients with metastatic non-small-cell lung cancer. *N Engl J Med*. 2010;363:733-42.
 5. Ekström M, et al. Effect of regular, low-dose, extended-release morphine on chronic breathlessness in chronic obstructive pulmonary disease: the BEAMS randomized clinical trial. *JAMA*. 2022;328:2022-32.
 6. Abernethy AP, et al. Effect of palliative oxygen versus room air in relief of breathlessness in patients with refractory dyspnoea. *Lancet*. 2010;376:784-93.

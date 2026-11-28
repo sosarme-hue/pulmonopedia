@@ -11,7 +11,7 @@ rel: enfermedades/bronquiectasias, enfermedades/fibrosis-quistica, tratamientos/
 **In brief**
 
 - **What it is:** A set of breathing and coughing techniques and simple devices that help move mucus out of the airways.
-- **Who it is for:** People who produce a lot of sputum every day, especially with [bronchiectasis](../../enfermedades/bronquiectasias/) or [cystic fibrosis](../../enfermedades/fibrosis-quistica/), some people with mucus-producing COPD, and people with a weak cough due to neuromuscular disease.
+- **Who it is for:** People who produce a lot of sputum every day, especially with [bronchiectasis](../../enfermedades/bronquiectasias/) (the 2025 ERS guideline recommends teaching it to everyone with this condition) or [cystic fibrosis](../../enfermedades/fibrosis-quistica/), some people with mucus-producing COPD, and people with a weak cough due to neuromuscular disease.
 - **How it is done:** A respiratory physiotherapist teaches it; it is then practised at home once or twice a day for 10 to 30 minutes.
 - **When to get help:** If mucus increases, changes colour or comes with fever or breathlessness, or if you cough up blood.
 
@@ -31,7 +31,7 @@ Respiratory physiotherapy is broader than airway clearance: it also includes bre
 
 | Situation | Role of airway clearance |
 |---|---|
-| [Bronchiectasis](../../enfermedades/bronquiectasias/) with daily sputum | Recommended by all guidelines (ERS 2017, BTS 2019, SEPAR 2018); a cornerstone of treatment |
+| [Bronchiectasis](../../enfermedades/bronquiectasias/) with daily sputum | Recommended by all guidelines (ERS 2025, BTS 2019, SEPAR 2018); ERS 2025 strongly recommends it for **everyone** with bronchiectasis, not only those with daily sputum; a cornerstone of treatment |
 | [Cystic fibrosis](../../enfermedades/fibrosis-quistica/) | An essential part of daily treatment from diagnosis, although CFTR modulators have reduced mucus in many people |
 | [Primary ciliary dyskinesia](../../enfermedades/discinesia-ciliar-primaria/) | Essential, because the cilia do not work |
 | [COPD](../../enfermedades/epoc/) with a lot of sputum | Useful in selected people; not routinely in everyone |
@@ -92,13 +92,15 @@ When the respiratory muscles are weak, the cough lacks force. This is measured w
 - **Inhaled mannitol** and **dornase alfa** (the latter only in cystic fibrosis; in bronchiectasis from other causes it does not work and may be harmful).
 - **Oral mucolytics** such as carbocisteine or N-acetylcysteine: modest effect (see [mucolytics and cough medicines](../../farmacos/mucoliticos-y-antitusivos/)).
 
+In bronchiectasis, the 2025 ERS guideline suggests adding these mucoactive treatments (hypertonic saline, mannitol, mucolytics) **only when airway clearance on its own does not control symptoms**, as a conditional recommendation, because the evidence is of very low certainty.
+
 ## What the evidence says
 
 Trials of chest physiotherapy are small and hard to blind, so the quality of the evidence is moderate or low. Even so, guidelines agree in recommending it:
 
-- The **2017 ERS bronchiectasis guideline** recommends that people with chronic productive cough or difficulty expectorating learn an airway clearance technique with a physiotherapist and practise it once or twice a day.
+- The **2025 ERS bronchiectasis guideline** (Chalmers and colleagues), which replaces the 2017 version, strengthens the recommendation from conditional to **strong** and extends it to **everyone with bronchiectasis**, not only those with chronic productive cough or difficulty expectorating. It stresses using the techniques especially during exacerbations, and also recommends [pulmonary rehabilitation](../rehabilitacion-respiratoria/) for people with reduced exercise capacity.
 - The **2019 BTS bronchiectasis guideline** recommends teaching airway clearance to everyone with bronchiectasis and reviewing it regularly.
-- The **2023 ERS statement** on airway clearance techniques in adults with bronchiectasis (Herrero-Cortina and colleagues) concludes that they improve sputum clearance, cough and quality of life, and should be tailored to each person.
+- The **2023 ERS statement** on airway clearance techniques in adults with bronchiectasis (Herrero-Cortina and colleagues) reviewed 30 trials and concludes that they improve sputum clearance, reduce the impact of cough and the risk of exacerbations and improve quality of life, and should be tailored to each person.
 - A Spanish trial of ELTGOL (Muñoz and colleagues, 2018) found fewer exacerbations and better quality of life after one year compared with a placebo of stretching exercises.
 - In cystic fibrosis, Cochrane reviews show short-term benefits on sputum clearance, with no clearly superior technique.
 
@@ -132,10 +134,12 @@ These techniques are safe. Tiredness, some bronchospasm with hypertonic saline o
 
 ## Sources
 
-1. Polverino E, Goeminne PC, McDonnell MJ, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
-2. Hill AT, Sullivan AL, Chalmers JD, et al. British Thoracic Society guideline for bronchiectasis in adults. *Thorax*. 2019;74(Suppl 1):1-69.
-3. Herrero-Cortina B, Lee AL, Oliveira A, et al. European Respiratory Society statement on airway clearance techniques in adults with bronchiectasis. *Eur Respir J*. 2023.
-4. Martínez-García MA, Máiz L, Olveira C, et al. Normativa sobre el tratamiento de las bronquiectasias en el adulto (SEPAR). *Arch Bronconeumol*. 2018;54:88-98.
-5. Muñoz G, de Gracia J, Buxó M, Álvarez A, Vendrell M. Long-term benefits of airway clearance in bronchiectasis: a randomised placebo-controlled trial. *Eur Respir J*. 2018;51:1701926.
-6. Toussaint M, Chatwin M, Gonzales J, Berlowitz DJ. 228th ENMC International Workshop: Airway clearance techniques in neuromuscular disorders. *Neuromuscul Disord*. 2018;28:289-298.
-7. McIlwaine M, Button B, Nevitt SJ. Positive expiratory pressure physiotherapy for airway clearance in people with cystic fibrosis. *Cochrane Database Syst Rev*. 2019.
+1. Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society clinical practice guideline for the management of adult bronchiectasis. *Eur Respir J*. 2025;66(6):2501126. doi:10.1183/13993003.01126-2025
+2. The European Respiratory Society guideline for management of adult bronchiectasis: clinical summary. *Breathe*. 2026;22(2):260001.
+3. Polverino E, Goeminne PC, McDonnell MJ, et al. European Respiratory Society guidelines for the management of adult bronchiectasis. *Eur Respir J*. 2017;50:1700629.
+4. Hill AT, Sullivan AL, Chalmers JD, et al. British Thoracic Society guideline for bronchiectasis in adults. *Thorax*. 2019;74(Suppl 1):1-69.
+5. Herrero-Cortina B, Lee AL, Oliveira A, et al. European Respiratory Society statement on airway clearance techniques in adults with bronchiectasis. *Eur Respir J*. 2023;62(1):2202053. doi:10.1183/13993003.02053-2022
+6. Martínez-García MA, Máiz L, Olveira C, et al. Normativa sobre el tratamiento de las bronquiectasias en el adulto (SEPAR). *Arch Bronconeumol*. 2018;54:88-98.
+7. Muñoz G, de Gracia J, Buxó M, Álvarez A, Vendrell M. Long-term benefits of airway clearance in bronchiectasis: a randomised placebo-controlled trial. *Eur Respir J*. 2018;51:1701926.
+8. Toussaint M, Chatwin M, Gonzales J, Berlowitz DJ. 228th ENMC International Workshop: Airway clearance techniques in neuromuscular disorders. *Neuromuscul Disord*. 2018;28:289-298.
+9. McIlwaine M, Button B, Nevitt SJ. Positive expiratory pressure physiotherapy for airway clearance in people with cystic fibrosis. *Cochrane Database Syst Rev*. 2019.

@@ -25,7 +25,7 @@ Between the lung and the chest wall there are two thin membranes, the visceral a
 
 ## What it is for
 
-- **Pleural effusion of unknown cause**: the main indication. The British Thoracic Society (**BTS, 2023**) pleural disease guideline recommends sampling a unilateral effusion unless the cause is clear (for example, typical heart failure with bilateral effusions that improve with diuretics).
+- **Pleural effusion of unknown cause**: the main indication. The British Thoracic Society (**BTS, 2023**) pleural disease guideline recommends sampling a unilateral effusion unless the cause is clear (for example, typical heart failure with bilateral effusions that improve with diuretics). At the end of 2026 the BTS 2023 guideline is still the current version. The European Respiratory Society statement on benign effusions (**ERS, 2024**) points out that most effusions are **not malignant** (heart failure, cirrhosis, kidney disease, recent surgery) and sets out a structured approach to transudates, so that other causes are not missed when the picture is atypical.
 - **Suspected pleural infection** (parapneumonic effusion or [empyema](../../enfermedades/absceso-pulmonar-y-empiema/)) in someone with [pneumonia](../../enfermedades/neumonia-adquirida-en-la-comunidad/): the pH of the fluid decides whether a drain is needed.
 - **Suspected cancer**: pleural metastases (lung, breast, lymphoma, ovary) or [mesothelioma](../../enfermedades/mesotelioma-pleural/).
 - **Suspected pleural [tuberculosis](../../enfermedades/tuberculosis/)**.
@@ -41,7 +41,7 @@ Between the lung and the chest wall there are two thin membranes, the visceral a
 ## What happens, step by step
 
 1. You sit on the edge of the bed, **leaning forward** and resting on a table with pillows. If you cannot sit, it is done lying on your side.
-2. **Ultrasound** is used to find the fluid and mark the puncture site, usually on the back or side, **just above the upper edge of a rib** (the intercostal vessels and nerves run under each rib). Ultrasound markedly reduces the risk of pneumothorax and of a failed tap (see [chest ultrasound](../ecografia-toracica/)).
+2. **Ultrasound** is used to find the fluid and mark the puncture site, usually on the back or side, **just above the upper edge of a rib** (the intercostal vessels and nerves run under each rib). Ultrasound markedly reduces the risk of pneumothorax and of a failed tap (see [chest ultrasound](../ecografia-toracica/)), and the BTS clinical statement on pleural procedures (2023) treats it as standard practice for any pleural aspiration.
 3. The skin is cleaned and **local anaesthetic** is injected: this is the part you feel most, a prick and stinging for a few seconds.
 4. The needle or a fine catheter is advanced into the fluid, which is drawn off with a syringe or through a drainage system.
 5. If it is a therapeutic tap, the fluid drains slowly. **Coughing or tightness** in the chest towards the end is normal, because the lung is re-expanding. Say if you feel severe pain, a lot of coughing, dizziness or breathlessness: the procedure will be stopped.
@@ -112,7 +112,7 @@ Fluid cytology detects cancer in about **60%** of malignant effusions (BTS 2023)
 | **Local anaesthetic (medical) thoracoscopy** | Under sedation and local anaesthetic, a camera is inserted through a 1 cm incision | Very high (over **90%**) | Allows targeted biopsies and **talc pleurodesis** at the same time; 1-3 days in hospital |
 | **Video-assisted thoracoscopic surgery (VATS)** | Under general anaesthetic, in theatre | Very high | Also allows breaking down septations (empyema), pleurodesis and other procedures |
 
-After a thoracoscopy, a **[chest drain](../../tratamientos/drenaje-toracico-y-pleurodesis/)** is left in for a few days. For malignant effusions that keep coming back, an **indwelling pleural catheter** can be inserted at the same time so the fluid can be drained at home.
+After a thoracoscopy, a **[chest drain](../../tratamientos/drenaje-toracico-y-pleurodesis/)** is left in for a few days. For malignant effusions that keep coming back, an **indwelling pleural catheter** can be inserted at the same time so the fluid can be drained at home. For recurrent **benign** effusions, an international statement from the bronchology and interventional pulmonology societies (WABIP/AABIP, 2026) considers thoracoscopy with talc an equivalent option to talc given through a chest drain, and prefers medical thoracoscopy to surgery when suspected tuberculous pleurisy needs a biopsy.
 
 ## Risks
 
@@ -169,3 +169,6 @@ What it means: this is an exudate containing tumour cells. It will be followed b
 4. Bertoglio P, Brandolini J, Rabanus L, et al. ERS/EACTS statement on the management of malignant pleural effusions. *Eur Respir J*. 2018;52:1800349.
 5. Feller-Kopman D, Light R. Pleural disease. *N Engl J Med*. 2018;378:740-51.
 6. MedlinePlus. [Thoracentesis](https://medlineplus.gov/ency/article/003420.htm).
+7. Asciak R, Bedawi EO, Bhatnagar R, et al. British Thoracic Society Clinical Statement on pleural procedures. *Thorax*. 2023;78(Suppl 3):s43-s68.
+8. Sundaralingam A, Grabczak EM, Burra P, et al. ERS statement on benign pleural effusions in adults. *Eur Respir J*. 2024;64(6):2302307. [doi:10.1183/13993003.02307-2023](https://doi.org/10.1183/13993003.02307-2023).
+9. World Association for Bronchology and Interventional Pulmonology, American Association for Bronchology and Interventional Pulmonology. WABIP/AABIP statement on therapeutic indications of medical thoracoscopy for benign pleural disease. *Eur Respir Rev*. 2026;35(180):250327. [doi:10.1183/16000617.0327-2025](https://doi.org/10.1183/16000617.0327-2025).

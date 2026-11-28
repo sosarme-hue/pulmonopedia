@@ -58,7 +58,7 @@ It is caught by **inhaling aerosols** of contaminated water: cooling towers, hot
 
 ## In numbers
 
-- According to the **European Centre for Disease Prevention and Control** (ECDC), in **2021** the European Union and European Economic Area reported **10,723 cases** of legionellosis, a rate of **2.4 per 100,000 population**, the highest recorded up to then. About **70%** of cases are reported by four countries: **Italy, France, Spain and Germany**. **Mortality** is around **8-10%**, and higher in older people, immunocompromised people or hospital-acquired infection.
+- According to the **European Centre for Disease Prevention and Control** (ECDC), the reported rate of legionellosis in the European Union and European Economic Area keeps rising: in **2024** it reached **3.4 cases per 100,000 population**, the highest recorded to date. About **70%** of cases are reported by four countries: **Italy, France, Spain and Germany**. **Mortality** is around **8-10%**, and higher in older people, immunocompromised people or hospital-acquired infection.
 - Spain reports in the order of **a thousand or more** cases of legionellosis each year; it is a **notifiable disease**, as it is in the UK and the US. The **Murcia outbreak of July 2001**, linked to cooling towers, is one of the **largest in the world**, with about **450 confirmed cases** and some 800 suspected.
 - In most studies, Legionella causes **2-9%** of community-acquired pneumonias admitted to hospital, and a larger share of those needing **intensive care**.
 - *Mycoplasma pneumoniae* causes a substantial share of pneumonias in school-age children and young adults, rising sharply in epidemic years.
@@ -113,7 +113,7 @@ No symptom reliably identifies the organism causing a pneumonia, but there are *
 
 ## Treatment
 
-Treatment follows **community-acquired pneumonia** guidelines (ATS/IDSA 2019, SEPAR in Spain and NICE NG138 in the UK), adapted to the organism when it is known. See the [community-acquired pneumonia treatment guide](../../guias-de-actuacion/neumonia-adquirida-en-la-comunidad/) and [antibiotics for respiratory infections](../../farmacos/antibioticos-respiratorios/).
+Treatment follows **community-acquired pneumonia** guidelines (ATS/IDSA 2019, updated by the ATS in 2025, SEPAR in Spain and NICE NG138 in the UK), adapted to the organism when it is known. See the [community-acquired pneumonia treatment guide](../../guias-de-actuacion/neumonia-adquirida-en-la-comunidad/) and [antibiotics for respiratory infections](../../farmacos/antibioticos-respiratorios/).
 
 | Organism | Antibiotics of choice | Approximate duration |
 |---|---|---|
@@ -181,9 +181,10 @@ Most **mycoplasma** and **chlamydia** pneumonias recover well, although **cough 
 
 **Recent guidelines and documents (2022-2026)**
 
-9. European Centre for Disease Prevention and Control. Legionnaires' disease. Annual Epidemiological Report for 2021. Stockholm: ECDC; 2023.
+9. European Centre for Disease Prevention and Control. Legionnaires' disease. Annual Epidemiological Report for 2024. Stockholm: ECDC; 2026. [ecdc.europa.eu](https://www.ecdc.europa.eu/en/publications-data/legionnaires-disease-annual-epidemiological-report-2024)
 10. Royal Decree 487/2022 of 21 June establishing the health requirements for the prevention and control of legionellosis (Spain). *BOE*. 2022.
 11. World Health Organization. Disease Outbreak News: Psittacosis – European region. 5 March 2024.
 12. European Centre for Disease Prevention and Control. Reports on the increase in *Mycoplasma pneumoniae* infections in Europe. December 2023.
+13. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and management of community-acquired pneumonia: an official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2025. [doi:10.1164/rccm.202507-1692ST](https://doi.org/10.1164/rccm.202507-1692ST)
 
 *Sources reviewed and updated in November 2026.*

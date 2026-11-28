@@ -109,4 +109,4 @@ If you have smoked for a long time, ask about [spirometry](../../diagnostico/esp
 7. Aubin HJ et al. Weight gain in smokers after quitting cigarettes: meta-analysis. *BMJ*. 2012.
 8. Office for National Statistics. Adult smoking habits in the UK: 2023. 2024.
 9. Spanish Ministry of Health. European Health Survey in Spain 2020.
-10. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. 2025 report.
+10. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).

@@ -25,7 +25,7 @@ A substantial proportion of people with asthma, especially when it starts in chi
 - Assess some **biologic medicines** for severe asthma, such as omalizumab, which requires proven sensitisation to a perennial allergen. See [biologics for asthma](../../farmacos/biologicos-del-asma/).
 - Investigate [occupational asthma](../../enfermedades/asma-ocupacional-y-otras-neumopatias-laborales/) and conditions such as [allergic bronchopulmonary aspergillosis](../../enfermedades/enfermedades-pulmonares-eosinofilas/).
 
-The GINA 2025 and GEMA 5.4 guidelines recommend assessing allergic sensitisation in everyone with asthma, particularly if it is persistent or severe.
+The GINA 2026 and GEMA 5.5 guidelines recommend assessing allergic sensitisation in everyone with asthma, particularly if it is persistent or severe.
 
 ## The commonest respiratory allergens in Spain
 
@@ -158,8 +158,8 @@ An invented teaching example: Paul, 22, living in Andalusia, has rhinitis and wh
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2025 report.
-2. GEMA 5.4. *Spanish Guidelines for the Management of Asthma*. 2024.
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2026 report.
+2. GEMA 5.5. *Spanish Guidelines for the Management of Asthma*. 2025.
 3. Dramburg S, Hilger C, Santos AF, et al. EAACI Molecular Allergology User's Guide 2.0. *Pediatr Allergy Immunol*. 2023;34(Suppl 28):e13854.
 4. Heinzerling L, Mari A, Bergmann KC, et al. The skin prick test – European standards. *Clin Transl Allergy*. 2013;3:3.
 5. Bousquet J, Heinzerling L, Bachert C, et al. Practical guide to skin prick tests in allergy to aeroallergens. *Allergy*. 2012;67:18-24.

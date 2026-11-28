@@ -107,7 +107,7 @@ La **[espirometría](../../diagnostico/espirometria/)** y los [volúmenes pulmon
 
 ## Tratamiento
 
-Se basa en la **guía BTS 2023 de enfermedad pleural** (Roberts y colaboradores, *Thorax*, 2023) y en los protocolos de trauma (ATLS).
+Se basa en la **guía BTS 2023 de enfermedad pleural** (Roberts y colaboradores, *Thorax*, 2023) y en los protocolos de trauma (ATLS, 11.ª edición de 2025).
 
 ### Hemotórax
 
@@ -171,7 +171,7 @@ Se basa en la **guía BTS 2023 de enfermedad pleural** (Roberts y colaboradores,
 
 1. Roberts ME, et al. British Thoracic Society Guideline for pleural disease. *Thorax*. 2023;78(Suppl 3):s1-s42.
 2. Bibby AC, et al. ERS/EACTS statement on the management of malignant pleural effusions. *Eur Respir J*. 2018;52:1800349.
-3. American College of Surgeons. *Advanced Trauma Life Support (ATLS), 10.ª edición*. Chicago: ACS; 2018.
+3. American College of Surgeons. *Advanced Trauma Life Support (ATLS), 11.ª edición*. Chicago: ACS; 2025.
 4. Light RW. *Pleural Diseases*. 6.ª ed. Filadelfia: Lippincott Williams & Wilkins; 2013.
 5. McGrath EE, Blades Z, Anderson PB. Chylothorax: aetiology, diagnosis and therapeutic options. *Respir Med*. 2010;104:1-8.
 6. Kulvatunyou N, et al. 14 French pigtail catheters versus 32-40 French chest tubes in the management of traumatic hemothorax: a prospective randomized trial. *J Trauma Acute Care Surg*. 2021.

@@ -36,6 +36,8 @@ No todos los estudios de sueño son iguales. Se clasifican según el número de 
 
 La **poligrafía respiratoria** es hoy la prueba más usada en España para diagnosticar la AOS, porque es más barata, más accesible y puede hacerse en casa. El Documento Internacional de Consenso sobre apnea obstructiva del sueño (2022), promovido por la Sociedad Española de Sueño (SES) y SEPAR, la considera adecuada en personas con **sospecha clínica moderada o alta** y sin enfermedades que la compliquen. La **polisomnografía** se reserva para cuando la poligrafía es negativa pero la sospecha sigue alta, cuando hay enfermedades cardiacas, pulmonares o neuromusculares importantes, insomnio intenso, sospecha de otros trastornos del sueño o necesidad de valorar la calidad del sueño.
 
+Este consenso de 2022 sigue siendo, a finales de 2026, el documento de referencia en España, y coincide con las demás guías vigentes: la de la Academia Americana de Medicina del Sueño (AASM, 2017), la norma técnica de la European Respiratory Society sobre poligrafía (ERS, 2023) y la guía estadounidense VA/DoD de 2025. Todas aceptan la prueba domiciliaria en personas bien seleccionadas, y la AASM y la guía VA/DoD insisten en que **si la poligrafía es negativa, no concluyente o técnicamente insuficiente y la sospecha persiste, hay que hacer una polisomnografía**. Los cuestionarios por sí solos no sirven para diagnosticar.
+
 ## Cómo prepararse
 
 - Mantén tu **rutina habitual**: acuéstate a tu hora y toma tu medicación de siempre, salvo que te indiquen lo contrario.
@@ -73,7 +75,7 @@ Una noche completa; para que el estudio sea válido se piden al menos **4-6 hora
 | Apnea **obstructiva** | Hay esfuerzo respiratorio (el pecho y el abdomen se mueven), pero el aire no pasa porque la garganta se cierra |
 | Apnea **central** | No hay esfuerzo: el cerebro deja de mandar la orden de respirar |
 | Apnea **mixta** | Empieza como central y termina como obstructiva |
-| **Hipopnea** | Caída del flujo de al menos un **30 %** durante 10 segundos o más, acompañada de una **desaturación del 3 %** o de un microdespertar (regla recomendada; algunos sistemas usan el 4 % sin microdespertar) |
+| **Hipopnea** | Caída del flujo de al menos un **30 %** durante 10 segundos o más, acompañada de una **desaturación del 3 %** o de un microdespertar (regla recomendada; desde la versión 3 del manual, de 2023, la regla del 4 % sin microdespertar es solo opcional, aunque algunos sistemas y aseguradoras la siguen usando) |
 | **Microdespertar (arousal)** | Cambio brusco del EEG de 3 segundos o más; solo se ve en la polisomnografía |
 
 ### Los índices principales
@@ -135,7 +137,7 @@ Ejemplo didáctico inventado: varón de 54 años, roncador, con hipertensión y 
 - **Variabilidad entre noches**: el IAH puede cambiar bastante de una noche a otra, sobre todo en formas leves y si cambia la postura o el alcohol.
 - La poligrafía **puede dar falsos negativos** si se duerme poco o mal: un resultado normal con síntomas claros obliga a repetir o a hacer una polisomnografía.
 - Distintas reglas de puntuación (3 % frente a 4 %) dan IAH distintos: compara siempre con el mismo criterio.
-- Los **relojes y aplicaciones** que detectan ronquido o apneas pueden orientar, pero no están validados para diagnosticar.
+- Los **relojes y aplicaciones** que detectan ronquido o apneas pueden orientar, pero no diagnostican. Desde 2024 algunos relojes inteligentes tienen una función de aviso de posible apnea autorizada en Estados Unidos por la FDA, pero como herramienta para **estimar el riesgo**, no como diagnóstico: un aviso obliga a consultar, y la ausencia de aviso no descarta una apnea si hay síntomas.
 - Un IAH alto en una persona mayor sin síntomas no siempre significa que necesite tratamiento: el contexto manda.
 
 **Importante:** si tienes somnolencia que te hace dar cabezadas al volante, no conduzcas hasta que te valoren. La somnolencia por apnea no tratada multiplica el riesgo de accidentes de tráfico.
@@ -158,3 +160,6 @@ Ejemplo didáctico inventado: varón de 54 años, roncador, con hipertensión y 
 5. Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. *Sleep*. 2004;27:1255-73.
 6. Azarbarzin A, et al. The hypoxic burden of sleep apnoea predicts cardiovascular disease-related mortality. *Eur Heart J*. 2019;40:1149-57.
 7. MedlinePlus en español. Polisomnografía. Biblioteca Nacional de Medicina de EE. UU.
+8. European Respiratory Society. ERS technical standards for using type III devices (limited channel studies) in the diagnosis of sleep disordered breathing in adults and children. *Eur Respir J*. 2023;61(1):2200422. [Texto completo](https://publications.ersnet.org/content/erj/61/1/2200422).
+9. U.S. Department of Veterans Affairs y Department of Defense. [VA/DoD Clinical Practice Guideline for the Management of Chronic Insomnia and Obstructive Sleep Apnea](https://www.healthquality.va.gov/guidelines/CD/insomnia/). 2025.
+10. American Academy of Sleep Medicine. [Samsung Galaxy Watch sleep apnea feature receives FDA authorization](https://aasm.org/samsung-galaxy-watch-sleep-apnea-feature-receives-fda-authorization/). 2024.

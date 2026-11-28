@@ -141,7 +141,7 @@ Un estudio de Sjoding y colaboradores, publicado en *New England Journal of Medi
 ## Fuentes
 
 1. O'Driscoll BR, Howard LS, Earis J, Mak V; BTS Emergency Oxygen Guideline Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. Informe 2025. [goldcopd.org](https://goldcopd.org).
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. Informe 2026. [goldcopd.org](https://goldcopd.org).
 3. Sjoding MW, Dickson RP, Iwashyna TJ, Gay SE, Valley TS. Racial bias in pulse oximetry measurement. *N Engl J Med*. 2020;383:2477-8.
 4. Department of Health and Social Care (Reino Unido). Equity in medical devices: independent review. Final report. 2024.
 5. Food and Drug Administration (FDA). Pulse oximeters for medical purposes: non-clinical and clinical performance testing, labeling, and premarket submission recommendations. Borrador de guía, 2025.

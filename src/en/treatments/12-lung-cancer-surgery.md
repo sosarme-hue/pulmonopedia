@@ -130,5 +130,5 @@ After surgery, check-ups with chest CT are usually done every 6 months for the f
 4. Brunelli A, Charloux A, Bolliger CT, et al. ERS/ESTS clinical guidelines on fitness for radical therapy in lung cancer patients. *Eur Respir J*. 2009;34:17-41.
 5. Forde PM, Spicer J, Lu S, et al. Neoadjuvant nivolumab plus chemotherapy in resectable lung cancer (CheckMate 816). *N Engl J Med*. 2022;386:1973-1985.
 6. Wu YL, Dziadziuszko R, Ahn JS, et al. Alectinib in resected ALK-positive non-small-cell lung cancer (ALINA). *N Engl J Med*. 2024;390:1265-1276.
-7. National Comprehensive Cancer Network (NCCN). Clinical Practice Guidelines in Oncology: Non-Small Cell Lung Cancer. Version 2025.
+7. National Comprehensive Cancer Network (NCCN). Clinical Practice Guidelines in Oncology: Non-Small Cell Lung Cancer. Version 2026.
 8. National Institute for Health and Care Excellence (NICE). Lung cancer: diagnosis and management (NG122). 2019, with later updates. [nice.org.uk](https://www.nice.org.uk/guidance/ng122)

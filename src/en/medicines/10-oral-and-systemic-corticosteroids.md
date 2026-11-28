@@ -118,8 +118,8 @@ Effects depend on the **cumulative dose**: a study using UK records (Price et al
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2024 and 2025. [ginasthma.org](https://ginasthma.org/reports/).
-2. GOLD. *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2025 report. [goldcopd.org](https://goldcopd.org/).
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2026. [ginasthma.org](https://ginasthma.org/reports/).
+2. GOLD. *Global Strategy for the Diagnosis, Management and Prevention of COPD*. 2026 report. [goldcopd.org](https://goldcopd.org/).
 3. NICE. *Chronic obstructive pulmonary disease in over 16s: diagnosis and management* (NG115). [nice.org.uk](https://www.nice.org.uk/guidance/ng115).
 4. Leuppi JD, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. *JAMA*. 2013;309:2223-31.
 5. RECOVERY Collaborative Group. Dexamethasone in hospitalized patients with Covid-19. *N Engl J Med*. 2021;384:693-704.

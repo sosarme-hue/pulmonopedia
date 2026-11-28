@@ -134,7 +134,7 @@ Los alvéolos producen **surfactante**, una mezcla de grasas y proteínas que im
 ### Tratamiento
 
 - **Lavado pulmonar total**: bajo anestesia general, se ventila un pulmón mientras el otro se llena y vacía con suero salino, decenas de litros, hasta que el líquido sale claro. Es el tratamiento de referencia en las formas con síntomas o hipoxemia, y muchos pacientes mejoran durante años.
-- **GM-CSF inhalado**: el ensayo **PAGE** con sargramostim (Tazawa y colaboradores, *N Engl J Med*, 2019) y el ensayo **IMPALA** con molgramostim (Trapnell y colaboradores, *N Engl J Med*, 2020) mostraron mejoría del intercambio de gases. Su situación de aprobación en Europa y en España debe consultarse en la EMA y en CIMA.
+- **GM-CSF inhalado**: el ensayo **PAGE** con sargramostim (Tazawa y colaboradores, *N Engl J Med*, 2019) y el ensayo **IMPALA** con molgramostim (Trapnell y colaboradores, *N Engl J Med*, 2020) mostraron mejoría del intercambio de gases; el ensayo de fase 3 **IMPALA-2** (*N Engl J Med*, 2025), con 164 adultos, confirmó que el molgramostim inhalado mejora la difusión (DLCO) frente a placebo a las 24 y 48 semanas. Su situación de aprobación en Europa y en España debe consultarse en la EMA y en CIMA.
 - Dejar de fumar y evitar la exposición a polvos.
 - En las formas secundarias, tratar la causa (por ejemplo, la enfermedad hematológica).
 
@@ -224,5 +224,6 @@ A diferencia de la LAM, la **función pulmonar suele ser normal** y los quistes 
 9. Harknett EC, et al. Use of variability in national and regional data to estimate the prevalence of lymphangioleiomyomatosis. *QJM*. 2011;104:971-9.
 10. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-47.
 11. Orphanet. [Portal de enfermedades raras y medicamentos huérfanos](https://www.orpha.net/).
+12. Trapnell BC, Inoue Y, Bonella F, et al. Phase 3 trial of inhaled molgramostim in autoimmune pulmonary alveolar proteinosis (IMPALA-2). *N Engl J Med*. 2025;393(8):764-73.
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

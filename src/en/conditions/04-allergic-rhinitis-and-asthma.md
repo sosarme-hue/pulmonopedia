@@ -180,8 +180,8 @@ Allergic rhinitis is not dangerous, but it **reduces quality of life**, sleep an
 1. Sousa-Pinto B, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines: 2024-2025 Revision. Part I: intranasal treatments. *Allergy*. 2025-2026.
 2. Sousa-Pinto B, et al. Allergic Rhinitis and its Impact on Asthma (ARIA)-EAACI Guidelines: 2024-2025 Revision. Part II: oral and ocular treatments. *Allergy*. 2026.
 3. Bousquet J, et al. Allergic Rhinitis and its Impact on Asthma (ARIA) 2008 update (in collaboration with the World Health Organization, GA²LEN and AllerGen). *Allergy*. 2008;63 Suppl 86:8-160.
-4. GEMA 5.4. Spanish Guideline on the Management of Asthma (chapter on rhinitis and nasal polyps). 2024. [gemasma.com](https://www.gemasma.com/)
-5. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2025 report. [ginasthma.org](https://ginasthma.org/reports/)
+4. GEMA 5.5. Spanish Guideline on the Management of Asthma (chapter on rhinitis and nasal polyps). 2025. [gemasma.com](https://www.gemasma.com/)
+5. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2026 report (published 5 May 2026). [ginasthma.org](https://ginasthma.org/reports/)
 6. Bauchau V, Durham SR. Prevalence and rate of diagnosis of allergic rhinitis in Europe. *Eur Respir J*. 2004;24:758-64.
 7. Shaaban R, et al. Rhinitis and onset of asthma: a longitudinal population-based study. *Lancet*. 2008;372:1049-57.
 8. Virchow JC, et al. Efficacy of a house dust mite sublingual allergen immunotherapy tablet in adults with allergic asthma: a randomized clinical trial (MT-04). *JAMA*. 2016;315:1715-25.

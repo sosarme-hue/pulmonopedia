@@ -146,8 +146,8 @@ El salbutamol puede producir **temblor de manos, palpitaciones, taquicardia** o 
 2. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. *Am J Respir Crit Care Med*. 2019;200(8):e70-e88.
 3. Pellegrino R, Viegi G, Brusasco V, et al. Interpretative strategies for lung function tests. *Eur Respir J*. 2005;26(5):948-968.
 4. Ward H, Cooper BG, Miller MR. Improved criterion for assessing lung function reversibility. *Chest*. 2015;148(4):877-886.
-5. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/).
-6. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD, informe 2025](https://goldcopd.org/).
+5. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2026](https://ginasthma.org/).
+6. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD, informe 2026](https://goldcopd.org/).
 7. BTS, NICE, SIGN. [Asthma: diagnosis, monitoring and chronic asthma management (NG245), 2024](https://www.nice.org.uk/guidance/ng245).
 8. NICE. [Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)](https://www.nice.org.uk/guidance/ng115).
-9. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/).
+9. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).

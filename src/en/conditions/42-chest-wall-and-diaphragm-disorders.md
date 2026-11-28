@@ -164,5 +164,6 @@ Mild deformities and unilateral paralysis have an **excellent outlook**. In seve
 8. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
 9. Khan A, Frazer-Green L, Amin R, et al. Respiratory management of patients with neuromuscular weakness: an American College of Chest Physicians clinical practice guideline and expert panel report. *Chest*. 2023;164:394-413.
 10. Bowerman C, Bhakta NR, Brazzale D, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023;207:768-74.
+11. Dunning J, Burdett C, Child A, et al. The pectus care guidelines: best practice consensus guidelines from the joint specialist societies SCTS/MF/CWIG/BOA/BAPS for the treatment of patients with pectus abnormalities. *Eur J Cardiothorac Surg*. 2024;66:ezae166. [doi:10.1093/ejcts/ezae166](https://doi.org/10.1093/ejcts/ezae166)
 
 *Sources reviewed and updated in November 2026.*

@@ -104,5 +104,5 @@ Para leer tu informe con más detalle, tienes la guía [cómo interpretar una es
 3. Quanjer PH, Stanojevic S, Cole TJ, et al. Multi-ethnic reference values for spirometry for the 3-95-yr age range: the global lung function 2012 equations. *Eur Respir J*. 2012;40(6):1324-1343.
 4. Bowerman C, Bhakta NR, Brazzale D, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023;207(6):768-774.
 5. García-Río F, Calle M, Burgos F, et al. Espirometría. *Arch Bronconeumol*. 2013;49(9):388-401. Normativa SEPAR.
-6. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD](https://goldcopd.org/). Informe 2025.
+6. Global Initiative for Chronic Obstructive Lung Disease. [Global Strategy for the Diagnosis, Management, and Prevention of COPD](https://goldcopd.org/). Informe 2026.
 7. National Heart, Lung, and Blood Institute. [Lung function tests](https://www.nhlbi.nih.gov/health/lung-tests).

@@ -63,7 +63,7 @@ In [asthma](../../enfermedades/asma/), [COPD](../../enfermedades/epoc/), [bronch
 | Effort required | None: quiet breathing | Maximal breath in and out |
 | Practical minimum age | About 3 years | About 5-6 years (preschool children with special protocols) |
 | Sensitivity to small airways | High | Low |
-| Standardisation | ERS 2020; reference equations less established | ATS/ERS 2019; universal GLI equations |
+| Standardisation | ERS 2020 technical standard (still current); reference equations less established | ATS/ERS 2019; universal GLI equations |
 | Diagnosing COPD and its severity | Does not replace spirometry | Reference test |
 | Availability | Limited to some laboratories | Universal |
 
@@ -112,7 +112,7 @@ A useful conversion: **1 kPa·s/L ≈ 10.2 cmH2O·s/L**. In a healthy adult, R5 
 
 ### Reference values
 
-Unlike spirometry, which has the universal [GLI](../../valores-normales/valores-de-referencia-de-la-espirometria/) equations, oscillometry **does not yet have a single set of reference equations** for the whole world: each device and population uses its own, and results from different systems (IOS versus multi-frequency FOT) **are not interchangeable**. Traditionally, a practical rule was that R5 was abnormal above **150% of predicted** and X5 if it was more negative than **predicted minus 0.15 kPa·s/L**. Today the trend, as the 2022 ERS/ATS interpretation standard recommends for lung function tests, is to express results as **z-scores** and to use the upper or lower limit of normal where the equations allow.
+Unlike spirometry, which has the universal [GLI](../../valores-normales/valores-de-referencia-de-la-espirometria/) equations, oscillometry **does not yet have a single set of reference equations** for the whole world: each device and population uses its own, and results from different systems (IOS versus multi-frequency FOT) **are not interchangeable**. Traditionally, a practical rule was that R5 was abnormal above **150% of predicted** and X5 if it was more negative than **predicted minus 0.15 kPa·s/L**. Today the trend, as the 2022 ERS/ATS interpretation standard recommends for lung function tests, is to express results as **z-scores** and to use the upper or lower limit of normal where the equations allow. New equations for adults and children continue to be published, but an international expert consensus (Delphi, 2025) found that there are still no widely adopted reference equations for the R5-R20 difference, so it is rarely expressed as a z-score, and named better reference equations as a research priority.
 
 ### Bronchodilator response
 
@@ -124,7 +124,7 @@ The 2020 ERS technical standard proposes these changes in adults as a **signific
 | X5 | Rise (becoming less negative) of **50%** or more |
 | AX | Fall of **80%** or more |
 
-In children similar or slightly different thresholds are used depending on the study; many laboratories consider a fall in R5 of around 40% significant.
+In children similar or slightly different thresholds are used depending on the study; many laboratories consider a fall in R5 of around 40% significant. In the 2025 Delphi consensus on adults with asthma or COPD, experts did not agree on new thresholds, and the most widely used remain those of the 2020 standard.
 
 ### Typical patterns (a guide)
 
@@ -195,3 +195,5 @@ There are no significant risks. The vibration may feel odd or slightly unpleasan
 4. Oostveen E, MacLeod D, Lorino H, et al. The forced oscillation technique in clinical practice: methodology, recommendations and future developments. *Eur Respir J*. 2003;22:1026-41.
 5. Dellacà RL, Santus P, Aliverti A, et al. Detection of expiratory flow limitation in COPD using the forced oscillation technique. *Eur Respir J*. 2004;23:232-40.
 6. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of spirometry 2019 update. An official ATS/ERS technical statement. *Am J Respir Crit Care Med*. 2019;200:e70-88.
+7. Chung LP, Thompson B, King G, et al.; Respiratory Oscillometry Delphi Study Group. Interpreting respiratory oscillometry in adults with asthma or COPD: findings of an international Delphi study. *ERJ Open Res*. 2025;11(6):00398-2025. doi:10.1183/23120541.00398-2025.
+8. Alvarado-Amador I, Flores-Valadez MA, Gochicoa-Rangel L. Technical aspects and interpretation of oscillometry. *J Bras Pneumol*. 2025:e20250163. doi:10.36416/1806-3756/e20250163.

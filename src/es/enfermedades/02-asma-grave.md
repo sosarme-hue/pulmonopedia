@@ -17,7 +17,7 @@ rel: farmacos/biologicos-del-asma, enfermedades/asma, guias-de-actuacion/asma-en
 
 ## Qué es
 
-La mayoría de las personas con [asma](../asma/) consiguen un buen control con dosis bajas o medias de corticoide inhalado. Pero una minoría sigue teniendo síntomas frecuentes, crisis o necesidad de corticoides orales pese al tratamiento. Las guías (GINA 2024-2025, GEMA 5.4 de 2024 y la declaración ERS/ATS de 2014) distinguen dos situaciones:
+La mayoría de las personas con [asma](../asma/) consiguen un buen control con dosis bajas o medias de corticoide inhalado. Pero una minoría sigue teniendo síntomas frecuentes, crisis o necesidad de corticoides orales pese al tratamiento. Las guías (GINA 2026, GEMA 5.5 de 2025 y la declaración ERS/ATS de 2014) distinguen dos situaciones:
 
 - **Asma de difícil control (o de difícil tratamiento)**: asma no controlada con dosis medias o altas de corticoide inhalado más un segundo fármaco controlador, o que necesita dosis altas para mantener el control. **No significa que sea grave**: muchas veces se debe a **factores corregibles**.
 - **Asma grave**: el subgrupo de asma de difícil control que **sigue sin controlarse pese a una adherencia correcta**, una buena técnica, el tratamiento de los factores contribuyentes y dosis altas optimizadas de corticoide inhalado con LABA, **o que empeora al intentar reducir** esas dosis altas.
@@ -165,9 +165,9 @@ El asma grave se asocia a **más mortalidad**, ingresos y pérdida acelerada de 
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). Difficult-to-treat & severe asthma: diagnosis and management. Guía de bolsillo, 2024. [ginasthma.org](https://ginasthma.org/reports/)
-2. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2025. [ginasthma.org](https://ginasthma.org/reports/)
-3. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/)
+1. Global Initiative for Asthma (GINA). Difficult-to-treat & severe asthma: diagnosis and management. Guía de bolsillo, 2026 (publicada en junio de 2026). [ginasthma.org](https://ginasthma.org/reports/)
+2. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2026 (publicado el 5 de mayo de 2026). [ginasthma.org](https://ginasthma.org/reports/)
+3. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/)
 4. Chung KF, et al. International ERS/ATS guidelines on definition, evaluation and treatment of severe asthma. *Eur Respir J*. 2014;43:343-73.
 5. Holguin F, et al. Management of severe asthma: a European Respiratory Society/American Thoracic Society guideline. *Eur Respir J*. 2020;55:1900588.
 6. Hekking PW, et al. The prevalence of severe refractory asthma. *J Allergy Clin Immunol*. 2015;135:896-902.

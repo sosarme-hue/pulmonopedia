@@ -67,7 +67,7 @@ If tozorakimab is approved, it would be the **first COPD biologic not limited to
 - **Mepolizumab (Nucala)**: approved by the **FDA** on **22 May 2025**; the EMA's CHMP gave a positive opinion in **December 2025** and the European Commission authorised it in **early 2026** as add-on treatment for adults with uncontrolled COPD and raised eosinophils. It is also authorised for COPD in the UK.
 - **Spain and other countries**: European authorisation applies in Spain, but use in the public system depends on **reimbursement** and on the criteria of the AEMPS therapeutic positioning report. At the time of writing, check the status of each indication in [CIMA](https://cima.aemps.es) and BIFIMED; in England, check NICE guidance. They are usually prescribed from hospital respiratory clinics.
 
-In the guidelines, the **GOLD 2025** report added dupilumab and **GOLD 2026** added mepolizumab as options for people with persistent exacerbations despite triple therapy and eosinophils ≥300/µL (see [stable COPD](../../guias-de-actuacion/epoc-estable/)).
+In the guidelines, the **GOLD 2025** report added dupilumab and **GOLD 2026** added mepolizumab as options for people with persistent exacerbations despite triple therapy and eosinophils ≥300/µL; **GOLD 2027**, presented in November 2026, leaves these recommendations unchanged (its only drug change is to prefer a LAMA in group A) (see [stable COPD](../../guias-de-actuacion/epoc-estable/)).
 
 ## Who it is for
 
@@ -101,7 +101,7 @@ For the asthma context, see [towards asthma remission](../hacia-la-remision-del-
 
 ## Sources
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management, and Prevention of COPD*. 2025 and 2026 reports. goldcopd.org
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). *Global Strategy for the Diagnosis, Management, and Prevention of COPD*. 2025, 2026 and 2027 reports (the latter presented in November 2026). goldcopd.org
 2. Bhatt SP, Rabe KF, Hanania NA, et al. Dupilumab for COPD with type 2 inflammation indicated by eosinophil counts (BOREAS). *N Engl J Med*. 2023;389:205-214.
 3. Bhatt SP, Rabe KF, Hanania NA, et al. Dupilumab for COPD with blood eosinophil evidence of type 2 inflammation (NOTUS). *N Engl J Med*. 2024;390:2274-2283.
 4. Sciurba FC, Criner GJ, Christenson SA, et al. Mepolizumab to prevent exacerbations of COPD with an eosinophilic phenotype (MATINEE). *N Engl J Med*. 2025.

@@ -36,8 +36,8 @@ Se calcula que alrededor de **un 5-10 %** de las personas con infección latente
 
 ## En cifras
 
-- Según el **Informe mundial de la tuberculosis 2024 de la OMS**, en 2023 enfermaron **10,8 millones de personas** y murieron **1,25 millones** (incluidas unas 161.000 con VIH). La tuberculosis volvió a ser, probablemente, la **enfermedad infecciosa más mortal del mundo**, por delante de la COVID-19.
-- Ese año se diagnosticaron y notificaron **8,2 millones** de casos nuevos, la cifra más alta desde que la OMS empezó a registrarlos en 1995, en parte por la recuperación de los servicios tras la pandemia.
+- Según el **Informe mundial de la tuberculosis 2025 de la OMS**, en 2024 enfermaron unos **10,7 millones de personas** y murieron **1,23 millones**, un descenso de casi el 2 % en los casos y del 3 % en las muertes respecto a 2023. La tuberculosis volvió a ser, probablemente, la **enfermedad infecciosa más mortal del mundo**, por delante de la COVID-19.
+- Ese año se diagnosticaron y notificaron **8,3 millones** de casos nuevos, un nuevo récord desde que la OMS empezó a registrarlos en 1995, en parte por la recuperación de los servicios tras la pandemia.
 - Se estima que **una cuarta parte de la población mundial** está infectada (Houben y Dodd, *PLoS Med*, 2016).
 - Unas **400.000 personas** al año enferman de tuberculosis **resistente a la rifampicina o multirresistente**, y solo una parte se diagnostica y trata.
 - En **España**, la Red Nacional de Vigilancia Epidemiológica (RENAVE) notifica en los últimos años **entre 3.000 y 4.000 casos anuales**, con una tasa de alrededor de **7-8 por 100.000 habitantes**, una de las más bajas de nuestra historia pero todavía por encima de la de varios países del norte de Europa.
@@ -199,7 +199,7 @@ La OMS mantiene la **Estrategia Fin de la Tuberculosis**, que aspira a reducir l
 
 **Guías y documentos recientes (2022-2026)**
 
-8. World Health Organization. Global tuberculosis report 2024. Ginebra: OMS; 2024.
+8. World Health Organization. [Global tuberculosis report 2025](https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-tuberculosis-report-2025). Ginebra: OMS; 12 de noviembre de 2025.
 9. World Health Organization. WHO consolidated guidelines on tuberculosis. Module 4: treatment and care. Ginebra: OMS; 2025.
 10. World Health Organization. WHO consolidated guidelines on tuberculosis. Module 1: prevention – tuberculosis preventive treatment. Ginebra: OMS; 2024.
 11. Red Nacional de Vigilancia Epidemiológica (RENAVE), Instituto de Salud Carlos III. Informe epidemiológico sobre la situación de la tuberculosis en España (informes anuales recientes).

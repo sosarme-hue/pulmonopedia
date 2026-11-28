@@ -45,7 +45,7 @@ Four large trials changed the guidelines:
 | **PRACTICAL** | *Lancet*, 2019 | Compared with daily budesonide plus salbutamol, **31% fewer severe attacks** |
 | **MANDALA** | *NEJM*, 2022 | Salbutamol + budesonide reliever, **27% fewer severe attacks** than salbutamol alone |
 
-That is why, since 2019, **GINA advises against treating adults and adolescents with salbutamol alone**, and its **2024 and 2025** reports recommend as the preferred track **budesonide-formoterol** (or beclometasone-formoterol), both as needed in mild asthma (**AIR**, anti-inflammatory reliever) and as maintenance and reliever therapy in moderate and severe asthma (**MART**). The UK **BTS/NICE/SIGN 2024** guideline took the same step. Spain's **GEMA** also includes as-needed use of the combination in mild asthma (see [asthma in adults](../../guias-de-actuacion/asma-en-el-adulto/)).
+That is why, since 2019, **GINA advises against treating adults and adolescents with salbutamol alone**, and its reports, including the current **2026** edition, recommend as the preferred track **budesonide-formoterol** (or beclometasone-formoterol), both as needed in mild asthma (**AIR**, anti-inflammatory reliever) and as maintenance and reliever therapy in moderate and severe asthma (**MART**). The UK **BTS/NICE/SIGN 2024** guideline took the same step. Spain's **GEMA** also includes as-needed use of the combination in mild asthma (see [asthma in adults](../../guias-de-actuacion/asma-en-el-adulto/)).
 
 **Important**: not every combination inhaler can be used as a reliever; only those containing **formoterol**, which acts within minutes. Talk to your healthcare team before changing how you use your inhalers. In children under 12 the approach is different (see [asthma in children](../../guias-de-actuacion/asma-en-el-nino/)).
 
@@ -100,7 +100,7 @@ Before considering a biologic, the basics need checking: that the diagnosis is r
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2024 and 2025 reports. ginasthma.org
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2026 report (May 2026). ginasthma.org
 2. GEMA 5.5. Spanish Guideline on the Management of Asthma. SEPAR and other societies, 2025. gemasma.com
 3. British Thoracic Society, NICE and SIGN. *Asthma: diagnosis, monitoring and chronic asthma management* (NG245), 2024.
 4. Menzies-Gow A, Bafadhel M, Busse WW, et al. An expert consensus framework for asthma remission as a treatment goal. *J Allergy Clin Immunol*. 2020;145:757-765.

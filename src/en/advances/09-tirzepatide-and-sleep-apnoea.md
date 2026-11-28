@@ -12,7 +12,7 @@ rel: enfermedades/apnea-obstructiva-del-sueno, tratamientos/cpap, guias-de-actua
 
 - **What it is:** **Tirzepatide** is a weekly injectable medicine that mimics two gut hormones (GIP and GLP-1), reduces appetite and leads to a weight loss of about 20%. With weight loss, the airway collapses less during sleep.
 - **What it has shown:** In the **SURMOUNT-OSA** trials (*New England Journal of Medicine*, 2024), in adults with obesity and moderate or severe apnoea, it reduced the **apnoea-hypopnoea index by 25-29 events per hour** (about half or more) versus 5 with placebo, over one year.
-- **Approval status:** The FDA approved Zepbound for moderate to severe obstructive sleep apnoea with obesity in **December 2024**. The **EMA did not grant a separate indication**: it considered that this use is already covered by the weight-management indication and added the data to the Mounjaro product information. In Spain, at the time of writing, it is **not publicly funded** for obesity; check CIMA.
+- **Approval status:** The FDA approved Zepbound for moderate to severe obstructive sleep apnoea with obesity in **December 2024**. The **EMA did not grant a separate indication** (December 2024): it considered that this use is already covered by the weight-management indication and added the data to the Mounjaro product information. In Spain, at the time of writing, it is **not publicly funded** for obesity; check CIMA.
 - **Who it is for:** Adults with **obesity** (BMI ≥30) and **moderate or severe apnoea**, alongside diet, exercise and, in most cases, CPAP. It **does not automatically replace** CPAP.
 
 ## What it is and how it works
@@ -55,7 +55,7 @@ In trial 2, CPAP was stopped for a few days before each sleep study to measure t
 ## Approval status
 
 - **FDA:** approved Zepbound on **20 December 2024** for **moderate to severe OSA in adults with obesity**, together with diet and exercise. It was the **first medicine** approved for this condition.
-- **EMA:** Lilly applied to extend the Mounjaro indication to OSA. The Committee for Medicinal Products for Human Use (CHMP) acknowledged that it **improves apnoea**, but **did not recommend a new indication**, because use in people with obesity and OSA is already covered by the **weight-management** indication. The results were added to the product information (section 5.1). In **December 2025**, the CHMP extended the weight-management indication to adults with a BMI of 27 to under 30 with at least one weight-related condition, OSA among them.
+- **EMA:** Lilly applied to extend the Mounjaro indication to OSA. The Committee for Medicinal Products for Human Use (CHMP) acknowledged that it **improves apnoea**, but **did not recommend a new indication**, because use in people with obesity and OSA is already covered by the **weight-management** indication. It reached this decision in **December 2024** and added the results to the product information (section 5.1). In **December 2025**, the CHMP updated the wording of the weight-management indication to name OSA explicitly among the weight-related conditions that, with a BMI of 27 to under 30, allow its use. There is still no stand-alone OSA indication in the European Union.
 - **Spain:** tirzepatide is marketed, but at the time of writing **the obesity indication is not funded** by the national health system and the patient pays; scientific societies have called for funding in specific groups. Check [CIMA](https://cima.aemps.es) and your health service.
 - **UK:** NICE recommends tirzepatide for weight management in defined groups, with a phased NHS roll-out since 2025.
 
@@ -100,8 +100,9 @@ In trial 2, CPAP was stopped for a few days before each sleep study to measure t
 
 **Recent guidelines and documents (2024-2026)**
 
-7. European Medicines Agency. Questions and answers: outcome of assessment of the use of Mounjaro for the treatment of obstructive sleep apnoea.
-8. U.S. Food and Drug Administration. FDA approves first medication for obstructive sleep apnea. News release, 20 December 2024.
-9. Spanish scientific societies (SED, SEEN, SEMG, SEMI, SEN). Statement on funding of tirzepatide in type 2 diabetes. 2026.
+7. European Medicines Agency. Questions and answers: outcome of assessment of the use of Mounjaro for the treatment of obstructive sleep apnoea (EMA/576853/2024). December 2024.
+8. European Medicines Agency. CHMP: summary of positive opinion (post-authorisation) for Mounjaro, 11 December 2025. [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/mounjaro)
+9. U.S. Food and Drug Administration. FDA approves first medication for obstructive sleep apnea. News release, 20 December 2024.
+10. Spanish scientific societies (SED, SEEN, SEMG, SEMI, SEN). Statement on funding of tirzepatide in type 2 diabetes. 2026.
 
 *Sources reviewed and updated in November 2026.*

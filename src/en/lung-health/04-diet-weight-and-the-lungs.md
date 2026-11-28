@@ -78,8 +78,8 @@ In [COPD](../../enfermedades/epoc/) and other advanced lung conditions the oppos
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2025 report.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. 2025 report.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 3. Peppard PE et al. Longitudinal study of moderate weight change and sleep-disordered breathing. *JAMA*. 2000.
 4. Malhotra A et al. Tirzepatide for the treatment of obstructive sleep apnea and obesity. *N Engl J Med*. 2024.
 5. Ferreira IM et al. Nutritional supplementation for stable chronic obstructive pulmonary disease. *Cochrane Database Syst Rev*. 2012.

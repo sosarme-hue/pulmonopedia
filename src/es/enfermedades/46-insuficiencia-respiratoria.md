@@ -204,6 +204,6 @@ El pronóstico depende de la **causa** y de la **reserva previa**. Una insuficie
 
 12. Oczkowski S, Ergan B, Bos L, et al. ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure. *Eur Respir J*. 2022;59:2101574.
 13. Grasselli G, Calfee CS, Camporota L, et al. ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies. *Intensive Care Med*. 2023;49:727-59.
-14. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2025 Report. GOLD; 2024.
+14. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

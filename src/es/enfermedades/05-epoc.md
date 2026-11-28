@@ -35,7 +35,7 @@ El resultado es que **el aire sale con dificultad**: la persona tarda más en va
 
 ## Clasificación
 
-### Por el origen (etiotipos, GOLD 2023-2025)
+### Por el origen (etiotipos, GOLD 2023-2026)
 
 GOLD reconoce que la EPOC no es solo «la enfermedad del fumador» y propone clasificarla por su causa principal:
 
@@ -49,7 +49,7 @@ GOLD reconoce que la EPOC no es solo «la enfermedad del fumador» y propone cla
 | **EPOC-A** | Asma, sobre todo de larga evolución |
 | **EPOC-U** | Causa desconocida |
 
-GOLD también describe dos situaciones «previas»: la **pre-EPOC** (síntomas o alteraciones en la TC sin obstrucción en la espirometría) y el patrón **PRISm** (FEV1 y FVC bajos con cociente normal), que se asocian a mayor riesgo de desarrollar EPOC.
+GOLD también describe dos situaciones «previas»: la **pre-EPOC** (síntomas o alteraciones en la TC sin obstrucción en la espirometría) y el patrón **PRISm** (FEV1 y FVC bajos con cociente normal), que se asocian a mayor riesgo de desarrollar EPOC. El informe **GOLD 2027**, presentado en noviembre de 2026, redefine la pre-EPOC e introduce definiciones de **EPOC temprana, leve y del adulto joven**.
 
 ### Por la gravedad de la obstrucción (GOLD)
 
@@ -65,7 +65,7 @@ En personas con cociente FEV1/FVC < 0,70 tras broncodilatador, el FEV1 expresado
 ### Por los síntomas y las exacerbaciones
 
 - **GOLD (grupos A, B y E)**: **A**, pocos síntomas (mMRC 0-1 o CAT < 10) y como mucho una exacerbación moderada al año sin ingreso; **B**, más síntomas (mMRC ≥ 2 o CAT ≥ 10) con el mismo bajo número de exacerbaciones; **E**, dos o más exacerbaciones moderadas o al menos una con ingreso en el último año. Las escalas se explican en [escalas de disnea y cuestionarios](../../valores-normales/escalas-de-disnea-y-cuestionarios/).
-- **GesEPOC 2021 (guía española)**: distingue **bajo riesgo** (FEV1 ≥ 50 %, disnea mMRC 0-1, o 2 con tratamiento, y como mucho una exacerbación moderada sin ingreso) y **alto riesgo**. En el alto riesgo define **rasgos tratables** y fenotipos: **no agudizador**, **agudizador eosinofílico** y **agudizador no eosinofílico**.
+- **GesEPOC (guía española; versión de 2021, actualizada en 2025)**: distingue **bajo riesgo** (FEV1 ≥ 50 %, disnea mMRC 0-1, o 2 con tratamiento, y como mucho una exacerbación moderada sin ingreso) y **alto riesgo**. En el alto riesgo define **rasgos tratables** y fenotipos: **no agudizador**, **agudizador eosinofílico** y **agudizador no eosinofílico**.
 
 ## Causas y factores de riesgo
 
@@ -150,7 +150,7 @@ Puntos clave:
 - **[Roflumilast](../../farmacos/roflumilast-teofilina-y-ensifentrina/)** (oral): en personas con FEV1 < 50 %, bronquitis crónica y exacerbaciones pese al tratamiento inhalado. Efectos frecuentes: diarrea, náuseas, pérdida de peso.
 - **Azitromicina** de mantenimiento: reduce exacerbaciones, sobre todo en exfumadores; requiere vigilar el ECG (QT), la audición y las resistencias. Ver [antibióticos respiratorios](../../farmacos/antibioticos-respiratorios/).
 - **Mucolíticos** (carbocisteína, N-acetilcisteína a dosis altas) en algunos casos con bronquitis crónica: ver [mucolíticos y antitusivos](../../farmacos/mucoliticos-y-antitusivos/).
-- **Fármacos biológicos**: el **dupilumab** fue autorizado por la Comisión Europea en julio de 2024 para la EPOC con eosinófilos elevados (≥ 300/µL) y exacerbaciones pese a la triple terapia, tras los ensayos BOREAS y NOTUS. El **mepolizumab** fue aprobado por la FDA para la EPOC en 2025. Ver [biológicos en la EPOC](../../farmacos/biologicos-en-la-epoc/).
+- **Fármacos biológicos**: el **dupilumab** fue autorizado por la Comisión Europea en julio de 2024 para la EPOC con eosinófilos elevados (≥ 300/µL) y exacerbaciones pese a la triple terapia, tras los ensayos BOREAS y NOTUS. El **mepolizumab** fue aprobado por la FDA para la EPOC en 2025 y por la Comisión Europea a comienzos de 2026, añadido a la triple terapia en la EPOC no controlada con eosinófilos elevados (ensayo MATINEE). Ver [biológicos en la EPOC](../../farmacos/biologicos-en-la-epoc/).
 - La **ensifentrina**, un nuevo broncodilatador nebulizado, se aprobó en EE. UU. en 2024; su situación en Europa y España debe consultarse en CIMA.
 
 ### Fases avanzadas
@@ -210,7 +210,7 @@ Complicaciones y enfermedades asociadas:
 
 ## Fuentes
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Prevention, Diagnosis and Management of COPD: 2025 Report](https://goldcopd.org/).
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 2. Miravitlles M, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
 3. Soriano JB, et al. Prevalencia y determinantes de la EPOC en España: EPISCAN II. *Arch Bronconeumol*. 2021;57:61-9.
 4. Boers E, et al. Global burden of chronic obstructive pulmonary disease through 2050. *JAMA Netw Open*. 2023;6:e2346598.
@@ -222,5 +222,6 @@ Complicaciones y enfermedades asociadas:
 10. Bhatt SP, et al. Dupilumab for COPD with type 2 inflammation indicated by eosinophil counts (BOREAS). *N Engl J Med*. 2023;389:205-14.
 11. Bhatt SP, et al. Dupilumab for COPD with blood eosinophil evidence of type 2 inflammation (NOTUS). *N Engl J Med*. 2024;390:2274-83.
 12. MedlinePlus. [EPOC](https://medlineplus.gov/spanish/copd.html).
+13. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82. doi:10.1016/j.arbres.2025.10.008.
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

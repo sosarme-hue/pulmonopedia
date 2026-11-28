@@ -1,6 +1,6 @@
 ---
 title: Neumonía adquirida en la comunidad
-desc: Infección aguda del pulmón que se contrae fuera del hospital. Causas (neumococo, virus, gérmenes atípicos), síntomas, escalas CURB-65 y PSI para decidir el ingreso, antibióticos según la guía ATS/IDSA 2019 y SEPAR, corticoides en la neumonía grave y vacunas.
+desc: Infección aguda del pulmón que se contrae fuera del hospital. Causas (neumococo, virus, gérmenes atípicos), síntomas, escalas CURB-65 y PSI para decidir el ingreso, antibióticos según las guías ATS 2025, NICE 2025 y SEPAR, corticoides en la neumonía grave y vacunas.
 img: neumonia
 img_alt: Radiografía de tórax con una neumonía en el lóbulo inferior
 img_pie: En la neumonía, la radiografía de tórax muestra una zona blanca (consolidación) donde los alvéolos se han llenado de pus y líquido.
@@ -12,7 +12,7 @@ rel: guias-de-actuacion/neumonia-adquirida-en-la-comunidad, farmacos/antibiotico
 
 - **Qué es:** Infección aguda del tejido pulmonar contraída fuera del hospital; los alvéolos se llenan de pus y líquido. El germen más frecuente es el neumococo, seguido de los virus respiratorios.
 - **Cómo se diagnostica:** Por los síntomas (fiebre, tos, falta de aire, dolor al respirar) y la exploración, confirmados con una radiografía de tórax o una ecografía pulmonar. Escalas como CURB-65 ayudan a decidir si hace falta ingresar.
-- **Cómo se trata:** Antibióticos (en España, amoxicilina a dosis altas en la mayoría de los casos leves), durante unos 5 a 7 días, y oxígeno, sueros o ingreso en los casos graves.
+- **Cómo se trata:** Antibióticos (en España, amoxicilina a dosis altas en la mayoría de los casos leves), durante unos 3 a 7 días según la evolución, y oxígeno, sueros o ingreso en los casos graves.
 - **Cuándo pedir ayuda:** Llama al **112** si hay mucha dificultad para respirar, labios azulados, confusión, tensión muy baja o una saturación de oxígeno por debajo del 92 %.
 
 ## Qué es
@@ -83,7 +83,7 @@ En las **personas mayores** la neumonía puede presentarse de forma engañosa: *
 El diagnóstico se basa en **síntomas y signos compatibles** (el médico puede oír crepitantes o un soplo tubárico con el fonendoscopio) más una **imagen** que muestre un **infiltrado nuevo**:
 
 - **[Radiografía de tórax](../../diagnostico/radiografia-de-torax/)**: es la prueba de referencia. Muestra la consolidación, su extensión (un lóbulo o varios) y complicaciones como el [derrame pleural](../derrame-pleural/).
-- **[Ecografía pulmonar](../../diagnostico/ecografia-toracica/)**: cada vez más usada a pie de cama, en urgencias y en atención primaria; es tan sensible o más que la radiografía en manos expertas.
+- **[Ecografía pulmonar](../../diagnostico/ecografia-toracica/)**: cada vez más usada a pie de cama, en urgencias y en atención primaria; es tan sensible o más que la radiografía en manos expertas, y la guía ATS 2025 la acepta como alternativa a la radiografía en centros con experiencia.
 - **[TC de tórax](../../diagnostico/tc-de-torax/)**: solo en casos dudosos, cuando no hay mejoría o se sospechan complicaciones.
 
 En atención primaria, si no se dispone de radiografía, el diagnóstico puede hacerse por la clínica, y la **proteína C reactiva (PCR)** ayuda a decidir si dar antibiótico: según la guía NICE, por encima de **100 mg/L** se recomienda; por debajo de **20 mg/L** es poco probable una neumonía bacteriana.
@@ -147,14 +147,14 @@ Como no se conoce el germen al inicio, se elige un antibiótico que cubra los m�
 
 En **España**, la resistencia del neumococo a los macrólidos ronda el **20-25 %**, por lo que la guía SEPAR desaconseja usarlos solos y prefiere la **amoxicilina a dosis altas** en atención primaria. Las **fluoroquinolonas** se reservan por sus efectos adversos (tendinopatía, alteraciones del ritmo, aneurisma aórtico, efectos neurológicos), sobre los que la Agencia Europea de Medicamentos ha emitido avisos.
 
-**Duración:** las guías actuales recomiendan un **mínimo de 5 días**, y suspender cuando la persona lleva 48-72 horas **estable** (sin fiebre, frecuencia cardiaca ≤ 100, respiratoria ≤ 24, saturación ≥ 90 %, tensión normal, come y está consciente). La mayoría de las NAC se curan con **5-7 días**. Tratar más tiempo no mejora el resultado y aumenta las resistencias. Pasar del antibiótico intravenoso al oral en cuanto hay estabilidad es seguro.
+**Duración:** se suspende cuando la persona lleva 48-72 horas **estable** (sin fiebre, frecuencia cardiaca ≤ 100, respiratoria ≤ 24, saturación ≥ 90 %, tensión normal, come y está consciente). La guía ATS de 2025 acorta la duración: **3-5 días** en la neumonía no grave que se estabiliza (con un mínimo de 3 días en personas sin otras enfermedades tratadas en casa) y **al menos 5 días** en la neumonía grave; la SEPAR (2020) aconseja un mínimo de 5 días. La mayoría de las NAC se curan con **3-7 días**. Tratar más tiempo no mejora el resultado y aumenta las resistencias. Pasar del antibiótico intravenoso al oral en cuanto hay estabilidad es seguro.
 
 ### Otras medidas
 
 - **Oxígeno** si la saturación es baja (objetivo habitual 92-96 %, o 88-92 % si hay riesgo de retención de CO2; ver [guía de oxigenoterapia](../../guias-de-actuacion/oxigenoterapia/)).
 - **Líquidos**, control de la fiebre con paracetamol y **movilización precoz**: levantarse de la cama el primer día acorta el ingreso.
 - **Antivirales** si se confirma gripe (oseltamivir) o COVID-19 con criterios (ver [antivirales](../../farmacos/antivirales-y-anticuerpos-respiratorios/)).
-- **Corticoides** en la **NAC grave**: el ensayo **CAPE COD** (Dequin y colaboradores, *N Engl J Med*, 2023) mostró que la **hidrocortisona** administrada pronto en la UCI redujo la mortalidad a 28 días del **11,9 % al 6,2 %**. La guía europea de la NAC grave de 2023 (ERS/ESICM/ESCMID/ALAT) los sugiere cuando hay shock. **No se recomiendan** en la neumonía leve o moderada, salvo que haya otra indicación (asma, EPOC).
+- **Corticoides** en la **NAC grave**: el ensayo **CAPE COD** (Dequin y colaboradores, *N Engl J Med*, 2023) mostró que la **hidrocortisona** administrada pronto en la UCI redujo la mortalidad a 28 días del **11,9 % al 6,2 %**. La guía europea de la NAC grave de 2023 (ERS/ESICM/ESCMID/ALAT) los sugiere cuando hay shock, y la guía ATS de 2025 sugiere corticoides en la **NAC grave** (salvo si la causa es la gripe). **No se recomiendan** en la neumonía no grave, salvo que haya otra indicación (asma, EPOC).
 - **Ventilación**: en la insuficiencia respiratoria, oxígeno de alto flujo, [ventilación no invasiva](../../tratamientos/ventilacion-mecanica-no-invasiva/) o [ventilación mecánica](../../tratamientos/ventilacion-mecanica-y-ecmo/). La neumonía es la causa más frecuente de [SDRA](../sindrome-de-distres-respiratorio-agudo/).
 - **Drenaje** del líquido pleural si se forma un empiema (ver [drenaje torácico](../../tratamientos/drenaje-toracico-y-pleurodesis/)).
 
@@ -195,7 +195,7 @@ Si **no hay mejoría** en 72 horas, hay que pensar en un germen resistente o no 
 | Mito | Realidad |
 |---|---|
 | «Una neumonía siempre da fiebre alta» | En mayores puede no dar fiebre y debutar con confusión o caídas. |
-| «Cuantos más días de antibiótico, mejor» | En la mayoría bastan 5-7 días; alargarlo no mejora y favorece las resistencias. |
+| «Cuantos más días de antibiótico, mejor» | En la mayoría bastan 3-7 días; alargarlo no mejora y favorece las resistencias. |
 | «Si las flemas son verdes, es neumonía» | El color no distingue entre bronquitis vírica y neumonía. |
 | «La vacuna de la neumonía protege de todas las neumonías» | Protege frente al neumococo, la causa bacteriana más frecuente y grave, no frente a virus ni otras bacterias. |
 
@@ -209,14 +209,15 @@ Si **no hay mejoría** en 72 horas, hay que pensar en un germen resistente o no 
 
 ## Fuentes
 
-1. Metlay JP, et al. Diagnosis and treatment of adults with community-acquired pneumonia. An official clinical practice guideline of the American Thoracic Society and Infectious Diseases Society of America. *Am J Respir Crit Care Med*. 2019;200:e45-e67.
+1. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and management of community-acquired pneumonia. An official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2026;212(1):24-44 (publicada en línea el 18 de julio de 2025). doi:10.1164/rccm.202507-1692ST.
 2. Martin-Loeches I, et al. ERS/ESICM/ESCMID/ALAT guidelines for the management of severe community-acquired pneumonia. *Intensive Care Med*. 2023;49:615-32.
-3. Menéndez R, et al. Neumonía adquirida en la comunidad. Nueva normativa de la Sociedad Española de Neumología y Cirugía Torácica (SEPAR). *Arch Bronconeumol*. 2010;46:543-58.
-4. National Institute for Health and Care Excellence. Pneumonia in adults: diagnosis and management (CG191), actualizada en 2023; y Pneumonia (community-acquired): antimicrobial prescribing (NG138).
+3. Menéndez R, et al. Community-acquired pneumonia. Spanish Society of Pulmonology and Thoracic Surgery (SEPAR) guidelines. 2020 update. *Arch Bronconeumol*. 2020;56(Suppl 1):1-10.
+4. National Institute for Health and Care Excellence. [Pneumonia: diagnosis and management (NG250)](https://www.nice.org.uk/guidance/ng250). 2 de septiembre de 2025. Sustituye a CG191, NG138 y NG139.
 5. Dequin PF, et al. Hydrocortisone in severe community-acquired pneumonia (CAPE COD). *N Engl J Med*. 2023;388:1931-41.
 6. Jain S, et al. Community-acquired pneumonia requiring hospitalization among U.S. adults (EPIC). *N Engl J Med*. 2015;373:415-27.
 7. Lim WS, et al. Defining community acquired pneumonia severity on presentation to hospital: an international derivation and validation study (CURB-65). *Thorax*. 2003;58:377-82.
 8. GBD 2021 Lower Respiratory Infections and Antimicrobial Resistance Collaborators. Global, regional, and national incidence and mortality burden of non-COVID-19 lower respiratory infections and aetiologies, 1990-2021. *Lancet Infect Dis*. 2024.
 9. MedlinePlus. [Neumonía](https://medlineplus.gov/spanish/pneumonia.html).
+10. Metlay JP, et al. Diagnosis and treatment of adults with community-acquired pneumonia. ATS/IDSA guideline. *Am J Respir Crit Care Med*. 2019;200:e45-e67 (criterios de NAC grave y pautas antibióticas no revisadas en 2025).
 
 *Fuentes revisadas en noviembre de 2026.*

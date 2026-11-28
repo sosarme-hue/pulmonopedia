@@ -123,7 +123,7 @@ In emergency departments a **venous blood gas** is often used, as it does not re
 1. O'Driscoll BR, Howard LS, Earis J, Mak V. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-90.
 2. ARDS Definition Task Force. Acute respiratory distress syndrome: the Berlin Definition. *JAMA*. 2012;307:2526-33.
 3. Matthay MA, Arabi Y, Arroliga AC, et al. A new global definition of acute respiratory distress syndrome. *Am J Respir Crit Care Med*. 2024;209:37-47.
-4. Global Initiative for Chronic Obstructive Lung Disease. [GOLD 2025 report](https://goldcopd.org/).
+4. Global Initiative for Chronic Obstructive Lung Disease. [GOLD 2026 report](https://goldcopd.org/).
 5. Davidson AC, Banham S, Elliott M, et al. BTS/ICS guideline for the ventilatory management of acute hypercapnic respiratory failure in adults. *Thorax*. 2016;71(Suppl 2):ii1-35.
 6. Spanish Society of Pulmonology and Thoracic Surgery (SEPAR). Gasometría arterial. Normativa SEPAR. *Arch Bronconeumol*. 1998.
 7. MedlinePlus. [Blood gases](https://medlineplus.gov/).

@@ -99,6 +99,6 @@ Ver también [enfermedades de la pared torácica y del diafragma](../../enfermed
 3. Standring S, ed. *Gray's Anatomy: The Anatomical Basis of Clinical Practice*. 42.ª ed. Elsevier; 2020.
 4. West JB, Luks AM. *West's Respiratory Physiology: The Essentials*. 11.ª ed. Wolters Kluwer; 2021.
 5. Ricoy J, Rodríguez-Núñez N, Álvarez-Dobaño JM, et al. Diaphragmatic dysfunction. *Pulmonology*. 2019;25:223-235.
-6. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [2025 report](https://goldcopd.org/).
+6. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 7. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
 8. National Heart, Lung, and Blood Institute. [How the lungs work](https://www.nhlbi.nih.gov/health/lungs).

@@ -116,8 +116,8 @@ Los síntomas de la neumonitis por fármacos son **tos seca, ahogo progresivo, f
 ## Fuentes
 
 1. Morice AH, et al. ERS guidelines on the diagnosis and treatment of chronic cough in adults and children. *Eur Respir J*. 2020;55:1901136.
-2. Global Initiative for Asthma. *Global Strategy for Asthma Management and Prevention*. GINA; 2024.
-3. Guía Española para el Manejo del Asma (GEMA 5.4). Madrid: Luzán 5; 2024.
+2. Global Initiative for Asthma. *Global Strategy for Asthma Management and Prevention*. GINA; 2026.
+3. Guía Española para el Manejo del Asma (GEMA 5.5). Madrid: Luzán 5; 2025.
 4. Spagnolo P, et al. Drug-induced interstitial lung disease. *Eur Respir J*. 2022;60:2102776.
 5. Camus P. [Pneumotox online: the drug-induced respiratory disease website](https://www.pneumotox.com/).
 6. Kowalski ML, et al. Diagnosis and management of NSAID-exacerbated respiratory disease (N-ERD): a EAACI position paper. *Allergy*. 2019;74:28-39.

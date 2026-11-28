@@ -48,9 +48,9 @@ The short-acting antimuscarinic is **ipratropium bromide**, covered in the page 
 
 ### COPD
 
-Together with [LABAs](../agonistas-beta2-de-accion-larga/), LAMAs are the **backbone of drug treatment** for COPD, according to **GOLD 2025**, the Spanish **GesEPOC 2021** and **NICE NG115**:
+Together with [LABAs](../agonistas-beta2-de-accion-larga/), LAMAs are the **backbone of drug treatment** for COPD, according to **GOLD 2026**, the Spanish **GesEPOC 2025** and **NICE NG115**:
 
-- In COPD with few symptoms, **LAMA monotherapy** is a good option. It prevents exacerbations somewhat better than a LABA: in the **POET-COPD** trial (Vogelmeier and colleagues, *N Engl J Med*, 2011), tiotropium delayed the first exacerbation and cut their number by 17% compared with salmeterol.
+- In COPD with few symptoms, **LAMA monotherapy** is a good option; the GOLD 2027 report, presented in November 2026, makes it the preferred initial treatment in group A. It prevents exacerbations somewhat better than a LABA: in the **POET-COPD** trial (Vogelmeier and colleagues, *N Engl J Med*, 2011), tiotropium delayed the first exacerbation and cut their number by 17% compared with salmeterol.
 - Most people with significant symptoms receive **dual LAMA + LABA bronchodilation**.
 - If exacerbations continue and **eosinophils are high**, treatment moves to **triple therapy**.
 
@@ -58,7 +58,7 @@ The large **UPLIFT** trial (Tashkin and colleagues, *N Engl J Med*, 2008), with 
 
 ### Asthma
 
-In [asthma](../../enfermedades/asma/), **tiotropium via Respimat** is licensed as add-on treatment for adults and children aged 6 and over whose asthma is uncontrolled despite an inhaled corticosteroid and a LABA (steps 4-5 in **GINA 2025**, steps 5-6 in the Spanish **GEMA 5.4**). In the **PrimoTinA-asthma** trials (Kerstjens and colleagues, *N Engl J Med*, 2012) it improved lung function and reduced the risk of a severe attack by 21%. **Triple therapy** inhalers are also licensed for asthma (beclometasone/formoterol/glycopyrronium and mometasone/indacaterol/glycopyrronium). They are considered before [biologics](../biologicos-del-asma/) in [severe asthma](../../enfermedades/asma-grave/).
+In [asthma](../../enfermedades/asma/), **tiotropium via Respimat** is licensed as add-on treatment for adults and children aged 6 and over whose asthma is uncontrolled despite an inhaled corticosteroid and a LABA (steps 4-5 in **GINA 2026**, steps 5-6 in the Spanish **GEMA 5.5**). In the **PrimoTinA-asthma** trials (Kerstjens and colleagues, *N Engl J Med*, 2012) it improved lung function and reduced the risk of a severe attack by 21%. **Triple therapy** inhalers are also licensed for asthma (beclometasone/formoterol/glycopyrronium and mometasone/indacaterol/glycopyrronium). They are considered before [biologics](../biologicos-del-asma/) in [severe asthma](../../enfermedades/asma-grave/).
 
 ### Other uses
 
@@ -118,11 +118,11 @@ Have your technique checked at your practice or pharmacy, and see [inhalers and 
 
 ## Sources
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-2. Miravitlles M, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+2. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61:766-82.
 3. NICE. [Chronic obstructive pulmonary disease in over 16s: diagnosis and management (NG115)](https://www.nice.org.uk/guidance/ng115).
-4. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-5. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/).
+4. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+5. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/).
 6. Tashkin DP, et al. A 4-year trial of tiotropium in chronic obstructive pulmonary disease (UPLIFT). *N Engl J Med*. 2008;359:1543-54.
 7. Vogelmeier C, et al. Tiotropium versus salmeterol for the prevention of exacerbations of COPD (POET-COPD). *N Engl J Med*. 2011;364:1093-103.
 8. Wise RA, et al. Tiotropium Respimat inhaler and the risk of death in COPD (TIOSPIR). *N Engl J Med*. 2013;369:1491-501.

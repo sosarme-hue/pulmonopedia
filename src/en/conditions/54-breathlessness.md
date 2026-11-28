@@ -126,7 +126,7 @@ In **chronic breathlessness**, **lung and heart** diseases account for about two
 | **D-dimer** | Below the age-adjusted threshold (age × 10 µg/L from age 50) | Below it, with low or intermediate clinical probability, rules out embolism |
 | **FEV1/FVC** | Above the LLN | Below: obstruction |
 
-The NT-proBNP thresholds come from the **European Society of Cardiology (ESC) 2021** heart failure guideline.
+The NT-proBNP thresholds come from the **European Society of Cardiology (ESC) 2021** heart failure guideline; the current version is the **2026 ESC guideline**, which simplifies heart failure into two types (reduced or preserved ejection fraction).
 
 ### Second stage
 
@@ -166,7 +166,7 @@ More information in [respiratory palliative care](../../tratamientos/cuidados-pa
 
 ## Outlook and complications
 
-The outlook **depends on the cause**. Chronic breathlessness itself is associated with **higher mortality**, poorer quality of life, isolation, depression, muscle loss and more hospital admissions. In COPD, an mMRC score ≥ 2 marks more symptomatic disease and is used to choose treatment (**GOLD 2025** report). If the cause is treated well, breathlessness can improve a great deal; if not, people can **learn to live with it** using good strategies.
+The outlook **depends on the cause**. Chronic breathlessness itself is associated with **higher mortality**, poorer quality of life, isolation, depression, muscle loss and more hospital admissions. In COPD, an mMRC score ≥ 2 marks more symptomatic disease and is used to choose treatment (**GOLD 2026** report). If the cause is treated well, breathlessness can improve a great deal; if not, people can **learn to live with it** using good strategies.
 
 ## Prevention
 
@@ -215,6 +215,7 @@ The outlook **depends on the cause**. Chronic breathlessness itself is associate
 
 10. Ekström M, Ferreira D, Chang S, et al. Effect of regular, low-dose, extended-release morphine on chronic breathlessness in chronic obstructive pulmonary disease: the BEAMS randomized clinical trial. *JAMA*. 2022;328:2022-32.
 11. Humbert M, Kovacs G, Hoeper MM, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. *Eur Heart J*. 2022;43:3618-731.
-12. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
+12. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
+13. Køber L, Adamo M, et al. 2026 ESC Guidelines for the management of heart failure. *Eur Heart J*. 2026. [doi:10.1093/eurheartj/ehag100](https://doi.org/10.1093/eurheartj/ehag100)
 
 *Sources reviewed and updated in November 2026.*

@@ -50,7 +50,7 @@ After an effective bronchodilator, the post-bronchodilator curve sits **outside*
 
 ## Quality according to the ATS/ERS 2019 standard
 
-The ATS/ERS 2019 technical standard (Graham et al.) distinguishes between **acceptable** manoeuvres, which meet all the criteria, and **usable** ones, which are valid only for some values. A manoeuvre may be valid for FEV1 and not for FVC, or vice versa.
+The ATS/ERS 2019 technical standard (Graham et al.), which is still the current version in 2026, distinguishes between **acceptable** manoeuvres, which meet all the criteria, and **usable** ones, which are valid only for some values. A manoeuvre may be valid for FEV1 and not for FVC, or vice versa.
 
 | Criterion | For FEV1 | For FVC |
 |---|---|---|
@@ -125,7 +125,7 @@ Regular **saw-tooth** oscillations on the expiratory or inspiratory limb may be 
 
 ## Limitations
 
-The shape of the curve **points the way** but does not diagnose: a concave curve occurs in asthma, COPD or [bronchiectasis](../../enfermedades/bronquiectasias/); a small curve may be restriction, air trapping or poor effort, and restriction can only be confirmed by measuring [lung volumes](../volumenes-pulmonares-y-pletismografia/). Interpreting the values is explained in [how to read a spirometry report](../como-interpretar-una-espirometria/), in line with the ERS/ATS 2022 standard (LLN, z-score and GLI Global 2023 equations).
+The shape of the curve **points the way** but does not diagnose: a concave curve occurs in asthma, COPD or [bronchiectasis](../../enfermedades/bronquiectasias/); a small curve may be restriction, air trapping or poor effort, and restriction can only be confirmed by measuring [lung volumes](../volumenes-pulmonares-y-pletismografia/). Interpreting the values is explained in [how to read a spirometry report](../como-interpretar-una-espirometria/), in line with the ERS/ATS 2022 standard, which is still current (LLN, z-score and GLI Global 2023 equations). The GLI Global equations do not use race or ethnicity: the ATS has recommended them since 2023 (endorsed by the ERS) and the UK respiratory physiology society (ARTP) since 2025. A large 2024 study showed that they predict respiratory outcomes as well as the old ethnicity-specific equations, although they change how some people are classified. In Spain, SEPAR published new spirometry recommendations in 2026 that replace its 2013 standard and are aligned with the ATS/ERS 2019 standard and the GLI equations.
 
 ## Questions to ask
 
@@ -140,6 +140,10 @@ The shape of the curve **points the way** but does not diagnose: a concave curve
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60(1):2101499.
 3. Miller MR, Hankinson J, Brusasco V, et al. Standardisation of spirometry. *Eur Respir J*. 2005;26(2):319-338.
 4. Empey DW. Assessment of upper airways obstruction. *Br Med J*. 1972;3(5824):503-505.
-5. García-Río F, Calle M, Burgos F, et al. Normativa SEPAR: Espirometría. *Arch Bronconeumol*. 2013;49(9):388-401.
+5. García-Río F, Calle M, Burgos F, et al. Normativa SEPAR: Espirometría. *Arch Bronconeumol*. 2013;49(9):388-401 (superseded by the 2026 SEPAR recommendations).
 6. Bowerman C, Bhakta NR, Brazzale D, et al. A Race-neutral Approach to the Interpretation of Lung Function Measurements. *Am J Respir Crit Care Med*. 2023;207(6):768-774.
-7. MedlinePlus. [Pulmonary function tests](https://medlineplus.gov/ency/article/003853.htm).
+7. Bhakta NR, et al. Race and Ethnicity in Pulmonary Function Test Interpretation: An Official American Thoracic Society Statement. *Am J Respir Crit Care Med*. 2023;207(8):978-995. doi:10.1164/rccm.202302-0310ST.
+8. Diao JA, et al. Implications of Race Adjustment in Lung-Function Equations. *N Engl J Med*. 2024;390:2083-2097. doi:10.1056/NEJMsa2311809.
+9. Association for Respiratory Technology and Physiology (ARTP). Race neutral position statement: GLI Global. June 2025. [respiratoryfutures.org.uk](https://www.respiratoryfutures.org.uk/whats-new/artp-releases-new-race-neutral-position-statement/).
+10. Spanish Society of Pulmonology and Thoracic Surgery (SEPAR). Recommendations for Performing Spirometry. *Arch Bronconeumol*. 2026 (published online February 2026). [archbronconeumol.org](https://www.archbronconeumol.org/es-recommendations-for-performing-spirometry-articulo-S0300289626000128).
+11. MedlinePlus. [Pulmonary function tests](https://medlineplus.gov/ency/article/003853.htm).

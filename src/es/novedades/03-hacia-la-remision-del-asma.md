@@ -45,7 +45,7 @@ Cuatro grandes ensayos cambiaron las guías:
 | **PRACTICAL** | *Lancet*, 2019 | Frente a budesonida diaria más salbutamol, **31 % menos crisis graves** |
 | **MANDALA** | *NEJM*, 2022 | Salbutamol + budesonida de rescate, **27 % menos crisis graves** que salbutamol solo |
 
-Por eso, desde 2019, **GINA desaconseja tratar a adultos y adolescentes solo con salbutamol**, y sus informes de **2024 y 2025** recomiendan como vía preferente el **budesonida-formoterol** (o beclometasona-formoterol) tanto a demanda en el asma leve (**AIR**, rescate antiinflamatorio) como de mantenimiento y rescate en el asma moderada y grave (**MART**). La guía británica **BTS/NICE/SIGN de 2024** dio el mismo paso. La **GEMA** también incluye el uso a demanda de la combinación en el asma leve (ver [asma en el adulto](../../guias-de-actuacion/asma-en-el-adulto/)).
+Por eso, desde 2019, **GINA desaconseja tratar a adultos y adolescentes solo con salbutamol**, y sus informes, incluido el vigente de **2026**, recomiendan como vía preferente el **budesonida-formoterol** (o beclometasona-formoterol) tanto a demanda en el asma leve (**AIR**, rescate antiinflamatorio) como de mantenimiento y rescate en el asma moderada y grave (**MART**). La guía británica **BTS/NICE/SIGN de 2024** dio el mismo paso. La **GEMA** también incluye el uso a demanda de la combinación en el asma leve (ver [asma en el adulto](../../guias-de-actuacion/asma-en-el-adulto/)).
 
 **Importante**: no todos los inhaladores combinados sirven como rescate; solo los que llevan **formoterol**, que actúa en minutos. Habla con tu equipo antes de cambiar la forma de usar tus inhaladores. En niños menores de 12 años las pautas son distintas (ver [asma en el niño](../../guias-de-actuacion/asma-en-el-nino/)).
 
@@ -100,7 +100,7 @@ Antes de pensar en un biológico hay que revisar lo básico: que el diagnóstico
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informes 2024 y 2025. ginasthma.org
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2026 (mayo de 2026). ginasthma.org
 2. GEMA 5.5. Guía Española para el Manejo del Asma. SEPAR y otras sociedades, 2025. gemasma.com
 3. British Thoracic Society, NICE y SIGN. *Asthma: diagnosis, monitoring and chronic asthma management* (NG245), 2024.
 4. Menzies-Gow A, Bafadhel M, Busse WW, et al. An expert consensus framework for asthma remission as a treatment goal. *J Allergy Clin Immunol*. 2020;145:757-765.

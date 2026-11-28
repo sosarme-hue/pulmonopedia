@@ -244,5 +244,6 @@ It depends on the drug and the severity. After **grade 1-2 immunotherapy pneumon
 8. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-47.
 9. Pneumotox. [The drug-induced respiratory disease website](https://www.pneumotox.com/).
 10. MHRA. [Yellow Card scheme](https://yellowcard.mhra.gov.uk/).
+11. Ryerson CJ, Adegunsoye A, Piciucchi S, Hariri LP, Wells AU, et al. Update of the international multidisciplinary classification of the interstitial pneumonias: an ERS/ATS statement. *Eur Respir J*. 2025;66(6):2500158. Includes secondary interstitial pneumonias.
 
 *Sources reviewed and updated in November 2026.*

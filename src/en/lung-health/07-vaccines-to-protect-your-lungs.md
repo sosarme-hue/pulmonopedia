@@ -17,7 +17,7 @@ rel: tratamientos/vacunas-respiratorias, enfermedades/gripe, enfermedades/neumon
 
 ## Why vaccines matter so much for the lungs
 
-Respiratory infections are one of the main causes of hospital admission in winter. In people with [COPD](../../enfermedades/epoc/), [asthma](../../enfermedades/asma/), [bronchiectasis](../../enfermedades/bronquiectasias/), [pulmonary fibrosis](../../enfermedades/fibrosis-pulmonar-idiopatica/) or heart failure, a virus can trigger an [exacerbation](../../enfermedades/exacerbaciones-de-la-epoc/), [pneumonia](../../enfermedades/neumonia-adquirida-en-la-comunidad/) or [respiratory failure](../../enfermedades/insuficiencia-respiratoria/), and many people never fully return to how they were before. Being vaccinated **does not guarantee you will not be infected**, but it greatly lowers the chance of becoming seriously ill. The GOLD 2025 and GINA 2025 reports recommend reviewing vaccinations in everyone with COPD and asthma.
+Respiratory infections are one of the main causes of hospital admission in winter. In people with [COPD](../../enfermedades/epoc/), [asthma](../../enfermedades/asma/), [bronchiectasis](../../enfermedades/bronquiectasias/), [pulmonary fibrosis](../../enfermedades/fibrosis-pulmonar-idiopatica/) or heart failure, a virus can trigger an [exacerbation](../../enfermedades/exacerbaciones-de-la-epoc/), [pneumonia](../../enfermedades/neumonia-adquirida-en-la-comunidad/) or [respiratory failure](../../enfermedades/insuficiencia-respiratoria/), and many people never fully return to how they were before. Being vaccinated **does not guarantee you will not be infected**, but it greatly lowers the chance of becoming seriously ill. The GOLD 2026 and GINA 2026 reports recommend reviewing vaccinations in everyone with COPD and asthma.
 
 Technical information on each vaccine (composition, doses, contraindications) is in [respiratory vaccines](../../tratamientos/vacunas-respiratorias/). Here we focus on **what you are due and why**.
 
@@ -80,8 +80,8 @@ If you have COPD, asthma, bronchiectasis, interstitial lung disease, [cystic fib
 
 ## Sources
 
-1. Global Initiative for Chronic Obstructive Lung Disease. *Global strategy for prevention, diagnosis and management of COPD: 2025 report*. GOLD; 2025.
-2. Global Initiative for Asthma. *Global strategy for asthma management and prevention, 2025 update*. GINA; 2025.
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
+2. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 3. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Consejo Interterritorial del SNS; 2025.
 4. Kopsaftis Z, et al. Influenza vaccine for chronic obstructive pulmonary disease (COPD). *Cochrane Database Syst Rev*. 2018;6:CD002733.
 5. Fröbert O, et al. Influenza vaccination after myocardial infarction: a randomized, double-blind, placebo-controlled, multicenter trial (IAMI). *Circulation*. 2021;144:1476-84.

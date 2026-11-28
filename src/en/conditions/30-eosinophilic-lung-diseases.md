@@ -198,7 +198,7 @@ Depending on the subtype: corticosteroids, **imatinib** (in the variant with the
 6. Cottin V. Eosinophilic lung diseases. *Clin Chest Med*. 2016;37:535-56.
 7. Shorr AF, et al. Acute eosinophilic pneumonia among US military personnel deployed in or near Iraq. *JAMA*. 2004;292:2997-3005.
 8. Denning DW, Pleuvry A, Cole DC. Global burden of allergic bronchopulmonary aspergillosis with asthma and its complication chronic pulmonary aspergillosis in adults. *Med Mycol*. 2013;51:361-70.
-9. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/reports/).
+9. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2026](https://ginasthma.org/reports/).
 10. MedlinePlus. [Lung diseases](https://medlineplus.gov/lungdiseases.html).
 
 *Sources reviewed and updated in November 2026.*

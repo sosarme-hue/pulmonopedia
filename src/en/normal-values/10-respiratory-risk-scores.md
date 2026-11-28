@@ -139,5 +139,5 @@ These figures come from cohorts before antifibrotic drugs were available, so the
 6. Aujesky D, Obrosky DS, Stone RA, et al. Derivation and validation of a prognostic model for pulmonary embolism. *Am J Respir Crit Care Med*. 2005;172:1041-6.
 7. Ley B, Ryerson CJ, Vittinghoff E, et al. A multidimensional index and staging system for idiopathic pulmonary fibrosis. *Ann Intern Med*. 2012;156:684-91.
 8. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-47.
-9. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [2025 report](https://goldcopd.org/).
+9. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [2026 report](https://goldcopd.org/).
 10. NICE. [Pneumonia in adults: diagnosis and management (CG191)](https://www.nice.org.uk/guidance/cg191).

@@ -190,8 +190,8 @@ El pronóstico es **bueno**: la mayoría de las personas mejora mucho con reeduc
 
 **Guías y documentos recientes (2022-2026)**
 
-8. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/reports/). Capítulo sobre asma de difícil control y diagnóstico diferencial.
-9. GEMA 5.4. Guía Española para el Manejo del Asma. [gemasma.com](https://www.gemasma.com/). 2024.
+8. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026](https://ginasthma.org/reports/). Capítulo sobre asma de difícil control y diagnóstico diferencial.
+9. GEMA 5.5. Guía Española para el Manejo del Asma. [gemasma.com](https://www.gemasma.com/). 2025.
 10. BTS, NICE y SIGN. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

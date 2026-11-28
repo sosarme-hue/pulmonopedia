@@ -90,10 +90,10 @@ The **GOLD** report has listed it since its 2025 edition among medicines availab
 ## Sources
 
 1. Anzueto A, Barjaktarevic IZ, Siler TM, et al. Ensifentrine, a novel phosphodiesterase 3 and 4 inhibitor for the treatment of COPD: randomized, double-blind, placebo-controlled, multicenter phase III trials (the ENHANCE trials). *Am J Respir Crit Care Med*. 2023;208:406-416.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2025 and 2026 reports. goldcopd.org
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2025, 2026 and 2027 reports (the latter presented in November 2026). goldcopd.org
 3. U.S. Food and Drug Administration. Ohtuvayre (ensifentrine) inhalation suspension: prescribing information, 2024.
 4. European Medicines Agency. Ohtuvayre: withdrawal of the marketing authorisation application (EMEA/H/C/006742), 2025.
 5. Papi A, Chipps BE, Beasley R, et al. Albuterol-budesonide fixed-dose combination rescue inhaler for asthma (MANDALA). *N Engl J Med*. 2022;386:2071-2083.
-6. Miravitlles M, Calle M, Molina J, et al. Spanish COPD Guidelines (GesEPOC) 2021. *Arch Bronconeumol*. 2022;58:69-81.
+6. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82.
 7. Regulation (EU) 2024/573 on fluorinated greenhouse gases.
 8. AEMPS. Medicines Information Centre (CIMA). [cima.aemps.es](https://cima.aemps.es)

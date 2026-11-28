@@ -17,7 +17,7 @@ rel: tratamientos/vacunas-respiratorias, enfermedades/gripe, enfermedades/neumon
 
 ## Por qué las vacunas importan tanto al pulmón
 
-Las infecciones respiratorias son una de las principales causas de ingreso en invierno. En personas con [EPOC](../../enfermedades/epoc/), [asma](../../enfermedades/asma/), [bronquiectasias](../../enfermedades/bronquiectasias/), [fibrosis pulmonar](../../enfermedades/fibrosis-pulmonar-idiopatica/) o insuficiencia cardiaca, un virus puede desencadenar una [exacerbación](../../enfermedades/exacerbaciones-de-la-epoc/), una [neumonía](../../enfermedades/neumonia-adquirida-en-la-comunidad/) o una [insuficiencia respiratoria](../../enfermedades/insuficiencia-respiratoria/), y muchas personas no recuperan después el nivel previo. Vacunarse **no garantiza no infectarse**, pero reduce mucho la probabilidad de enfermar gravemente. Las guías GOLD 2025 y GINA 2025 recomiendan revisar las vacunas en todas las personas con EPOC y asma.
+Las infecciones respiratorias son una de las principales causas de ingreso en invierno. En personas con [EPOC](../../enfermedades/epoc/), [asma](../../enfermedades/asma/), [bronquiectasias](../../enfermedades/bronquiectasias/), [fibrosis pulmonar](../../enfermedades/fibrosis-pulmonar-idiopatica/) o insuficiencia cardiaca, un virus puede desencadenar una [exacerbación](../../enfermedades/exacerbaciones-de-la-epoc/), una [neumonía](../../enfermedades/neumonia-adquirida-en-la-comunidad/) o una [insuficiencia respiratoria](../../enfermedades/insuficiencia-respiratoria/), y muchas personas no recuperan después el nivel previo. Vacunarse **no garantiza no infectarse**, pero reduce mucho la probabilidad de enfermar gravemente. Las guías GOLD 2026 y GINA 2026 recomiendan revisar las vacunas en todas las personas con EPOC y asma.
 
 La información técnica de cada vacuna (composición, dosis, contraindicaciones) está en [vacunas respiratorias](../../tratamientos/vacunas-respiratorias/). Aquí nos centramos en **qué te corresponde y por qué**.
 
@@ -80,8 +80,8 @@ Si tienes EPOC, asma, bronquiectasias, enfermedad intersticial, [fibrosis quíst
 
 ## Fuentes
 
-1. Global Initiative for Chronic Obstructive Lung Disease. *Global strategy for prevention, diagnosis and management of COPD: 2025 report*. GOLD; 2025.
-2. Global Initiative for Asthma. *Global strategy for asthma management and prevention, 2025 update*. GINA; 2025.
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
+2. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 3. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Consejo Interterritorial del SNS; 2025.
 4. Kopsaftis Z, et al. Influenza vaccine for chronic obstructive pulmonary disease (COPD). *Cochrane Database Syst Rev*. 2018;6:CD002733.
 5. Fröbert O, et al. Influenza vaccination after myocardial infarction: a randomized, double-blind, placebo-controlled, multicenter trial (IAMI). *Circulation*. 2021;144:1476-84.

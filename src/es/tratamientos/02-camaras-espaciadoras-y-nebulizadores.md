@@ -29,7 +29,7 @@ Sus ventajas son:
 
 ### Para quién
 
-- **Todos los niños** que usan un cartucho presurizado. Según GINA 2025 y GEMA 5.4, en los **menores de 4 años** se usa cartucho con cámara y **mascarilla facial**; a partir de los **4-6 años**, cámara con **boquilla** en cuanto el niño sepa cerrar bien los labios. Ver [asma infantil](../../enfermedades/asma-infantil/).
+- **Todos los niños** que usan un cartucho presurizado. Según GINA 2026 y GEMA 5.5, en los **menores de 4 años** se usa cartucho con cámara y **mascarilla facial**; a partir de los **4-6 años**, cámara con **boquilla** en cuanto el niño sepa cerrar bien los labios. Ver [asma infantil](../../enfermedades/asma-infantil/).
 - **Adultos** que usan un cartucho presurizado, especialmente si tienen dificultad para coordinar, usan corticoides inhalados a dosis altas o están en una crisis.
 - **Crisis en urgencias, en el centro de salud y en casa**: el salbutamol con cámara es el tratamiento de elección de la crisis leve o moderada.
 
@@ -137,9 +137,9 @@ Una revisión Cochrane (Cates y colaboradores, 2013) que reunió 39 ensayos con 
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2025. [ginasthma.org](https://ginasthma.org/).
-2. GEMA 5.4. *Guía Española para el Manejo del Asma*. 2024. [gemasma.com](https://www.gemasma.com/).
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Informe 2025. [goldcopd.org](https://goldcopd.org/).
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2026. [ginasthma.org](https://ginasthma.org/).
+2. GEMA 5.5. *Guía Española para el Manejo del Asma*. 2025. [gemasma.com](https://www.gemasma.com/).
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Informe 2026; informe 2027 presentado en noviembre de 2026. [goldcopd.org](https://goldcopd.org/).
 4. Cates CJ, Welsh EJ, Rowe BH. Holding chambers (spacers) versus nebulisers for beta-agonist treatment of acute asthma. *Cochrane Database Syst Rev*. 2013;(9):CD000052.
 5. O'Driscoll BR, Howard LS, Earis J, Mak V; BTS Emergency Oxygen Guideline Development Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
 6. Plaza V, et al. Consenso SEPAR-ALAT sobre terapia inhalada. *Arch Bronconeumol*. 2013;49(Supl 1):2-14.

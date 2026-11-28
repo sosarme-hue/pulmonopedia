@@ -33,7 +33,7 @@ Cuando falta oxígeno, las arteriolas del pulmón se **contraen** (vasoconstricc
 
 ## En cifras
 
-- El MAM afecta a alrededor del **25 %** de los visitantes que duermen entre **2.000 y 3.000 metros** (estaciones de esquí de Colorado) y a más de la mitad de quienes suben rápido por encima de **4.000-4.500 metros**, como en algunas rutas al Kilimanjaro, según la revisión de los CDC (*Yellow Book*, 2024).
+- El MAM afecta a alrededor del **25 %** de los visitantes que duermen entre **2.000 y 3.000 metros** (estaciones de esquí de Colorado) y a más de la mitad de quienes suben rápido por encima de **4.000-4.500 metros**, como en algunas rutas al Kilimanjaro, según la revisión de los CDC (*Yellow Book*, 2026).
 - El **EPGA** afecta a entre el **0,2 % y el 6 %** de las personas a 4.500 metros, y puede llegar al **15 %** con ascensos muy rápidos o en personas con antecedentes.
 - El **ECGA** es menos frecuente, del **0,5-1 %** a 4.000-5.000 metros.
 - Unos **80 millones de personas** viven por encima de 2.500 metros en el mundo (Andes, Tíbet, Etiopía), y cada año millones de turistas viajan a gran altitud: Cuzco (3.400 m), La Paz (unos 3.600 m), Lhasa (3.650 m) o Sierra Nevada en España (hasta 3.479 m en el Mulhacén).
@@ -173,7 +173,7 @@ Personas con **EPOC, fibrosis o hipertensión pulmonar** pueden necesitar **oxí
 
 1. Luks AM, et al. Wilderness Medical Society Clinical Practice Guidelines for the Prevention, Diagnosis, and Treatment of Acute Altitude Illness: 2024 Update. *Wilderness Environ Med*. 2024;35(1 suppl). [doi:10.1016/j.wem.2023.05.013](https://doi.org/10.1016/j.wem.2023.05.013)
 2. Roach RC, et al. The 2018 Lake Louise Acute Mountain Sickness Score. *High Alt Med Biol*. 2018;19:4-6.
-3. Centers for Disease Control and Prevention. High elevation travel and altitude illness. CDC Yellow Book 2024. [cdc.gov](https://wwwnc.cdc.gov/travel/yellowbook/2024/environmental-hazards-risks/high-elevation-travel-and-altitude-illness).
+3. Centers for Disease Control and Prevention. High-altitude travel and altitude illness. CDC Yellow Book 2026. [cdc.gov](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html).
 4. Bärtsch P, Swenson ER. Acute high-altitude illnesses. *N Engl J Med*. 2013;368:2294-302.
 5. Swenson ER, Bärtsch P. High-altitude pulmonary edema. *Compr Physiol*. 2012;2:2753-73.
 6. Luks AM, Swenson ER, Bärtsch P. Acute high-altitude sickness. *Eur Respir Rev*. 2017;26:160096.

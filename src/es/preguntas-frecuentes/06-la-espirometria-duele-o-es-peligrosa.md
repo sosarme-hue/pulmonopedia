@@ -84,8 +84,8 @@ La mayoría de los niños a partir de **5-6 años** pueden hacerla bien con un t
 2. Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
 3. Bowerman C, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023;207:768-74.
 4. García-Río F, et al. Normativa SEPAR: espirometría. *Arch Bronconeumol*. 2013;49:388-401.
-5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Informe 2025.
-6. Global Initiative for Asthma (GINA). Informe 2025.
+5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
+6. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
 7. MedlinePlus. Pruebas de la función pulmonar (enciclopedia médica).
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

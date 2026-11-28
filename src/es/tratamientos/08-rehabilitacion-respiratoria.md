@@ -31,7 +31,7 @@ El entrenamiento rompe esa espiral. Tras varias semanas, el músculo tiene más 
 
 ## Para quién está indicada
 
-La indicación mejor estudiada es la **EPOC con síntomas** (disnea de grado 2 o más en la escala mMRC, o limitación en la vida diaria), con independencia de la gravedad de la espirometría. Las guías GOLD (informe de 2025), GesEPOC y la ATS (guía de 2023) la recomiendan con fuerza. También se ofrece en:
+La indicación mejor estudiada es la **EPOC con síntomas** (disnea de grado 2 o más en la escala mMRC, o limitación en la vida diaria), con independencia de la gravedad de la espirometría. Las guías GOLD (informes de 2026 y 2027), GesEPOC y la ATS (guía de 2023) la recomiendan con fuerza. También se ofrece en:
 
 | Situación | Comentario |
 |---|---|
@@ -145,9 +145,9 @@ En España la rehabilitación respiratoria está incluida en la cartera de servi
 
 1. Spruit MA, Singh SJ, Garvey C, et al. An official American Thoracic Society/European Respiratory Society statement: key concepts and advances in pulmonary rehabilitation. *Am J Respir Crit Care Med*. 2013;188:e13-e64.
 2. Rochester CL, Alison JA, Carlin B, et al. Pulmonary rehabilitation for adults with chronic respiratory disease: an official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2023;208:e7-e26.
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD, informe 2025. [goldcopd.org](https://goldcopd.org/)
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD, Informe 2026; informe 2027 presentado en noviembre de 2026. [goldcopd.org](https://goldcopd.org/)
 4. McCarthy B, Casey D, Devane D, et al. Pulmonary rehabilitation for chronic obstructive pulmonary disease. *Cochrane Database Syst Rev*. 2015.
 5. Puhan MA, Gimeno-Santos E, Cates CJ, Troosters T. Pulmonary rehabilitation following exacerbations of chronic obstructive pulmonary disease. *Cochrane Database Syst Rev*. 2016.
 6. Cox NS, Dal Corso S, Hansen H, et al. Telerehabilitation for chronic respiratory disease. *Cochrane Database Syst Rev*. 2021.
 7. Güell Rous MR, et al. Normativa SEPAR: rehabilitación respiratoria. *Arch Bronconeumol*. 2014.
-8. Miravitlles M, Calle M, Molina J, et al. Actualización 2021 de la Guía Española de la EPOC (GesEPOC). Tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2022;58:69-81.
+8. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82.

@@ -98,4 +98,4 @@ At rest, the breathing muscles use only **1-2 % of the body's total oxygen**. In
 5. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
 6. Bowerman C, Bhakta NR, Brazzale D, et al. A race-neutral approach to the interpretation of lung function measurements. *Am J Respir Crit Care Med*. 2023;207:768-774.
 7. O'Donnell DE, Revill SM, Webb KA. Dynamic hyperinflation and exercise intolerance in chronic obstructive pulmonary disease. *Am J Respir Crit Care Med*. 2001;164:770-777.
-8. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [2025 report](https://goldcopd.org/).
+8. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).

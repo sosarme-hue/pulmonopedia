@@ -93,7 +93,7 @@ Inhaled medicines act precisely on this wall: bronchodilators relax the smooth m
 2. West JB, Luks AM. *West's Respiratory Physiology: The Essentials*. 11th ed. Wolters Kluwer; 2021.
 3. Standring S, ed. *Gray's Anatomy: The Anatomical Basis of Clinical Practice*. 42nd ed. Elsevier; 2020.
 4. Hogg JC, Macklem PT, Thurlbeck WM. Site and nature of airway obstruction in chronic obstructive lung disease. *N Engl J Med*. 1968;278:1355-1360.
-5. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025](https://ginasthma.org/reports/).
-6. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
+5. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+6. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 7. King GG, Bates J, Berger KI, et al. Technical standards for respiratory oscillometry. *Eur Respir J*. 2020;55:1900753.
 8. MedlinePlus. [Lung diseases](https://medlineplus.gov/lungdiseases.html).

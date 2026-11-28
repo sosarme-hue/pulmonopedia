@@ -21,7 +21,7 @@ Muchas personas notan que, cuando dejan el inhalador, vuelven los síntomas, y l
 El [broncodilatador de acción corta](../../farmacos/broncodilatadores-de-accion-corta/) (salbutamol, terbutalina) alivia en minutos, pero **no trata la inflamación** de fondo. Usarlo a menudo **sin un corticoide inhalado** se asocia a más crisis graves y más mortalidad:
 
 - En el programa internacional **SABINA**, usar **3 o más cartuchos de salbutamol al año** se asoció a más agudizaciones graves, y el uso muy elevado, a más mortalidad (Nwaru y colaboradores, *Eur Respir J*, 2020; Bateman y colaboradores, *Eur Respir J*, 2022).
-- Por eso la guía **GINA**, desde 2019 y en sus informes de 2024 y 2025, **ya no recomienda tratar el asma de adolescentes y adultos solo con salbutamol**. El alivio preferido es una combinación de **corticoide inhalado y formoterol** (por ejemplo, budesonida-formoterol) a demanda, sola o como tratamiento de mantenimiento y rescate. La guía española GEMA va en la misma línea.
+- Por eso la guía **GINA**, desde 2019, **ya no recomienda tratar el asma de adolescentes y adultos solo con salbutamol**, y desde su informe de 2026 tampoco en los **niños de 6 a 11 años** (incluso en el escalón 1 el rescate debe llevar corticoide inhalado). En adolescentes y adultos, el alivio preferido es una combinación de **corticoide inhalado y formoterol** (por ejemplo, budesonida-formoterol) a demanda, sola o como tratamiento de mantenimiento y rescate. La guía española GEMA va en la misma línea.
 
 **Importante:** si necesitas el rescate **más de dos veces por semana**, te despiertas por el asma o has gastado varios cartuchos en pocos meses, pide cita: probablemente necesitas ajustar el tratamiento de fondo, no más salbutamol.
 
@@ -53,9 +53,9 @@ Dejar el corticoide inhalado cuando uno está bien es la causa más frecuente de
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informes 2024 y 2025.
-2. GEMA 5.4. *Guía Española para el Manejo del Asma*. 2024.
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Informe 2025.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. GEMA 5.5. *Guía Española para el Manejo del Asma*. 2025. [gemasma.com](https://www.gemasma.com/).
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 4. Nwaru BI, et al. Overuse of short-acting β2-agonists in asthma is associated with increased risk of exacerbation and mortality: a nationwide cohort study of the global SABINA programme. *Eur Respir J*. 2020;55:1901872.
 5. Bateman ED, et al. Short-acting β2-agonist prescriptions are associated with poor clinical outcomes of asthma: the multi-country, cross-sectional SABINA III study. *Eur Respir J*. 2022;59:2101402.
 6. Kelly HW, et al. Effect of inhaled glucocorticoids in childhood on adult height. *N Engl J Med*. 2012;367:904-912.

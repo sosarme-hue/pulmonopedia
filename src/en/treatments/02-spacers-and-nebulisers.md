@@ -29,7 +29,7 @@ Its advantages are:
 
 ### Who it is for
 
-- **All children** who use a pMDI. According to GINA 2025 and GEMA 5.4, **children under 4** use a pMDI with a spacer and a **face mask**; from **4-6 years**, a spacer with a **mouthpiece** as soon as the child can seal their lips properly. See [asthma in children](../../enfermedades/asma-infantil/).
+- **All children** who use a pMDI. According to GINA 2026 and GEMA 5.5, **children under 4** use a pMDI with a spacer and a **face mask**; from **4-6 years**, a spacer with a **mouthpiece** as soon as the child can seal their lips properly. See [asthma in children](../../enfermedades/asma-infantil/).
 - **Adults** using a pMDI, especially if they find coordination difficult, take high-dose inhaled corticosteroids or are having an attack.
 - **Attacks in the emergency department, GP surgery and at home**: salbutamol through a spacer is the treatment of choice for mild or moderate attacks.
 
@@ -137,9 +137,9 @@ A Cochrane review (Cates and colleagues, 2013) of 39 trials including more than 
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2025 report. [ginasthma.org](https://ginasthma.org/).
-2. GEMA 5.4. *Spanish Guidelines for the Management of Asthma*. 2024. [gemasma.com](https://www.gemasma.com/).
-3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2025 report. [goldcopd.org](https://goldcopd.org/).
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2026 report. [ginasthma.org](https://ginasthma.org/).
+2. GEMA 5.5. *Spanish Guidelines for the Management of Asthma*. 2025. [gemasma.com](https://www.gemasma.com/).
+3. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2026 report; 2027 report presented in November 2026. [goldcopd.org](https://goldcopd.org/).
 4. Cates CJ, Welsh EJ, Rowe BH. Holding chambers (spacers) versus nebulisers for beta-agonist treatment of acute asthma. *Cochrane Database Syst Rev*. 2013;(9):CD000052.
 5. O'Driscoll BR, Howard LS, Earis J, Mak V; BTS Emergency Oxygen Guideline Development Group. BTS guideline for oxygen use in adults in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
 6. Plaza V, et al. SEPAR-ALAT consensus on inhaled therapy. *Arch Bronconeumol*. 2013;49(Suppl 1):2-14.

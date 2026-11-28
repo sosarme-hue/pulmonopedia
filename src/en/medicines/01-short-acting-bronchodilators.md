@@ -45,7 +45,7 @@ In recent years another type of reliever has emerged: an **inhaled corticosteroi
 
 For decades salbutamol was the first, and sometimes the only, treatment for mild asthma. That has changed:
 
-- Since 2019, **GINA** no longer recommends treating asthma with **SABA alone**, even in mild asthma. The **GINA 2024 and 2025** reports, the Spanish **GEMA 5.4 (2024)** and the **BTS/NICE/SIGN 2024** guideline prefer an **inhaled corticosteroid with formoterol** as reliever (AIR or MART) or, if salbutamol is used, that it is always accompanied by a **maintenance inhaled corticosteroid** or one taken at the same time.
+- Since 2019, **GINA** no longer recommends treating asthma with **SABA alone**, even in mild asthma. The **GINA 2026** report, the Spanish **GEMA 5.5 (2025)** and the **BTS/NICE/SIGN 2024** guideline prefer an **inhaled corticosteroid with formoterol** as reliever (AIR or MART) or, if salbutamol is used, that it is always accompanied by a **maintenance inhaled corticosteroid** or one taken at the same time. Since **GINA 2026**, salbutamol alone is no longer recommended for **children aged 6 to 11** either: even at step 1, the reliever should be anti-inflammatory (containing an inhaled corticosteroid).
 - The reason: overuse of salbutamol is linked to **more severe attacks and higher mortality**. Within the **SABINA** programme, the Swedish study by Nwaru and colleagues (*Eur Respir J*, 2020) found that using **3 or more canisters a year** was associated with a clearly higher risk of severe exacerbations, and **11 or more canisters** with a marked increase in mortality. The UK National Review of Asthma Deaths (2014) had already highlighted excessive reliever prescribing in people who died of asthma.
 - Salbutamol remains **essential in [asthma attacks](../../guias-de-actuacion/crisis-de-asma/)**, in repeated doses through a [spacer](../../tratamientos/camaras-espaciadoras-y-nebulizadores/) or nebulised, together with systemic corticosteroids.
 - **Before exercise**, in [exercise-induced bronchoconstriction](../../enfermedades/broncoconstriccion-inducida-por-ejercicio/), 5-15 minutes beforehand.
@@ -54,7 +54,7 @@ Ipratropium plays a minor role in asthma: it is added to salbutamol in **moderat
 
 ### COPD
 
-In COPD, short-acting bronchodilators are used **as relievers** at every stage, but the backbone of treatment is long-acting bronchodilators ([LABA](../agonistas-beta2-de-accion-larga/) and [LAMA](../antimuscarinicos-de-accion-larga/)), according to **GOLD 2025**, the Spanish **GesEPOC** and **NICE NG115**. In [COPD exacerbations](../../guias-de-actuacion/agudizacion-de-la-epoc/), salbutamol with or without ipratropium is the first-choice bronchodilator. If the person already takes a LAMA (tiotropium, for example), regular ipratropium is usually avoided and salbutamol is used as reliever.
+In COPD, short-acting bronchodilators are used **as relievers** at every stage, but the backbone of treatment is long-acting bronchodilators ([LABA](../agonistas-beta2-de-accion-larga/) and [LAMA](../antimuscarinicos-de-accion-larga/)), according to **GOLD 2026**, the Spanish **GesEPOC** and **NICE NG115**. In [COPD exacerbations](../../guias-de-actuacion/agudizacion-de-la-epoc/), salbutamol with or without ipratropium is the first-choice bronchodilator. If the person already takes a LAMA (tiotropium, for example), regular ipratropium is usually avoided and salbutamol is used as reliever.
 
 ### Other uses
 
@@ -120,11 +120,11 @@ With a **spacer** the technique is easier and more medicine reaches the lungs; i
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/). 2025.
-2. GEMA 5.4. Spanish Guideline on the Management of Asthma. SEPAR and other societies. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/). 2026.
+2. GEMA 5.5. Spanish Guideline on the Management of Asthma. SEPAR and other societies. 2025. [gemasma.com](https://www.gemasma.com/).
 3. British Thoracic Society, NICE and SIGN. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
-4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-5. Miravitlles M, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
+4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+5. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61:766-82.
 6. Nwaru BI, et al. Overuse of short-acting β2-agonists in asthma is associated with increased risk of exacerbation and mortality: a nationwide cohort study of the global SABINA programme. *Eur Respir J*. 2020;55:1901872.
 7. Papi A, et al. Albuterol-budesonide fixed-dose combination rescue inhaler for asthma (MANDALA). *N Engl J Med*. 2022;386:2071-83.
 8. Royal College of Physicians. Why asthma still kills: the National Review of Asthma Deaths (NRAD). London: RCP; 2014.

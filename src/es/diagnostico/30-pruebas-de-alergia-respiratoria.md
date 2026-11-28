@@ -25,7 +25,7 @@ Una parte importante de las personas con asma, sobre todo cuando empieza en la i
 - Valorar algunos **fármacos biológicos** del asma grave, como el omalizumab, que exige demostrar sensibilización a un alérgeno perenne. Ver [biológicos del asma](../../farmacos/biologicos-del-asma/).
 - Estudiar el [asma ocupacional](../../enfermedades/asma-ocupacional-y-otras-neumopatias-laborales/) y algunas enfermedades como la [aspergilosis broncopulmonar alérgica](../../enfermedades/enfermedades-pulmonares-eosinofilas/).
 
-Las guías GINA 2025 y GEMA 5.4 recomiendan estudiar la sensibilización alérgica en toda persona con asma, especialmente si es persistente o grave.
+Las guías GINA 2026 y GEMA 5.5 recomiendan estudiar la sensibilización alérgica en toda persona con asma, especialmente si es persistente o grave.
 
 ## Los alérgenos respiratorios más frecuentes en España
 
@@ -156,8 +156,8 @@ Ejemplo didáctico inventado: Pablo, 22 años, de Jaén, tiene rinitis y tos con
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2025.
-2. GEMA 5.4. *Guía Española para el Manejo del Asma*. 2024.
+1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2026.
+2. GEMA 5.5. *Guía Española para el Manejo del Asma*. 2025.
 3. Dramburg S, Hilger C, Santos AF, et al. EAACI Molecular Allergology User's Guide 2.0. *Pediatr Allergy Immunol*. 2023;34(Suppl 28):e13854.
 4. Heinzerling L, Mari A, Bergmann KC, et al. The skin prick test – European standards. *Clin Transl Allergy*. 2013;3:3.
 5. Bousquet J, Heinzerling L, Bachert C, et al. Practical guide to skin prick tests in allergy to aeroallergens. *Allergy*. 2012;67:18-24.

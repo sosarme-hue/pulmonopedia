@@ -99,8 +99,8 @@ Después se **promedia** esa variabilidad diaria durante 1-2 semanas.
 
 | Guía | Variabilidad que apoya el asma |
 |---|---|
-| GINA 2024-2025 | Media diaria >10 % en adultos; >13 % en niños |
-| GEMA 5.4 (2024) | Variabilidad diaria ≥20 % |
+| GINA 2026 | Media diaria >10 % en adultos; >13 % en niños |
+| GEMA 5.5 (2025) | Variabilidad diaria ≥20 % |
 | BTS/NICE/SIGN 2024 | Variabilidad ≥20 % en 2 semanas de registro |
 
 Otros criterios que también indican obstrucción variable:
@@ -183,8 +183,8 @@ Lávalo según las instrucciones del fabricante (muchos se pueden sumergir en ag
 
 ## Fuentes
 
-1. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, informes 2024 y 2025. [ginasthma.org](https://ginasthma.org/).
-2. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, informe 2026. [ginasthma.org](https://ginasthma.org/).
+2. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
 3. National Institute for Health and Care Excellence, British Thoracic Society, Scottish Intercollegiate Guidelines Network. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024. [NICE](https://www.nice.org.uk/guidance/ng245).
 4. Louis R, Satia I, Ojanguren I, et al. European Respiratory Society guidelines for the diagnosis of asthma in adults. *Eur Respir J*. 2022;60:2101585.
 5. British Thoracic Society, Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). 2019.

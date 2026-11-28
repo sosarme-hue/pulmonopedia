@@ -69,8 +69,8 @@ The 2020 ERS guideline introduced the concept of **cough hypersensitivity**: in 
 3. NICE. *Suspected cancer: recognition and referral* (NG12). London: NICE; 2015, with later updates.
 4. NICE. *Cough (acute): antimicrobial prescribing* (NG120). London: NICE; 2019.
 5. Abuelgasim H, et al. Effectiveness of honey for symptomatic relief in upper respiratory tract infections: a systematic review and meta-analysis. *BMJ Evid Based Med*. 2021;26:57-64.
-6. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2025 report.
-7. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2025 report.
+6. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+7. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 8. MedlinePlus. [Cough](https://medlineplus.gov/cough.html).
 
 *Sources reviewed and updated in November 2026.*

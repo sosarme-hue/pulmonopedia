@@ -95,7 +95,7 @@ Las [vacunas](../../tratamientos/vacunas-respiratorias/) frente a la gripe, el n
 1. Bustamante-Marin XM, Ostrowski LE. Cilia and mucociliary clearance. *Cold Spring Harb Perspect Biol*. 2017.
 2. Whitsett JA, Alenghat T. Respiratory epithelial cells orchestrate pulmonary innate immunity. *Nat Immunol*. 2015.
 3. Dickson RP, Erb-Downward JR, Martinez FJ, Huffnagle GB. The microbiome and the respiratory tract. *Annu Rev Physiol*. 2016.
-4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. Informe 2025.
+4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 5. Ministerio de Sanidad. Recomendaciones de vacunación frente a gripe, COVID-19 y VRS, temporada 2024-2025.
 6. Morice AH, et al. ERS guidelines on the diagnosis and treatment of chronic cough in adults and children. *Eur Respir J*. 2020.
 7. Organización Mundial de la Salud. WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide. 2021.

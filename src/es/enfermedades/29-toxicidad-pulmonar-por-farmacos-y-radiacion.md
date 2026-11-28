@@ -244,5 +244,6 @@ Depende del fármaco y de la gravedad. Tras una neumonitis **grado 1-2 por inmun
 8. Raghu G, et al. Idiopathic pulmonary fibrosis (an update) and progressive pulmonary fibrosis in adults: an official ATS/ERS/JRS/ALAT clinical practice guideline. *Am J Respir Crit Care Med*. 2022;205:e18-47.
 9. Pneumotox. [Base de datos de efectos pulmonares de los fármacos](https://www.pneumotox.com/).
 10. AEMPS. [Notificación de sospechas de reacciones adversas](https://www.notificaram.es/).
+11. Ryerson CJ, Adegunsoye A, Piciucchi S, Hariri LP, Wells AU, et al. Update of the international multidisciplinary classification of the interstitial pneumonias: an ERS/ATS statement. *Eur Respir J*. 2025;66(6):2500158. Incluye las neumonías intersticiales secundarias.
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

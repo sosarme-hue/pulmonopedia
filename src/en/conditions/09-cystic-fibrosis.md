@@ -212,7 +212,7 @@ Complications:
 ## Sources
 
 1. Southern KW, et al. Standards of care for CFTR variant-specific therapy (including modulators) for people with cystic fibrosis. *J Cyst Fibros*. 2023;22:17-30.
-2. Castellani C, et al. ECFS best practice guidelines: the 2018 revision. *J Cyst Fibros*. 2018;17:153-78.
+2. Southern KW, et al. Standards for the care of people with cystic fibrosis (CF); establishing and maintaining health. *J Cyst Fibros*. 2024;23:12-28 (2024 ECFS standards, updating the 2018 ones).
 3. Farrell PM, et al. Diagnosis of cystic fibrosis: consensus guidelines from the Cystic Fibrosis Foundation. *J Pediatr*. 2017;181S:S4-15.
 4. Middleton PG, et al. Elexacaftor-tezacaftor-ivacaftor for cystic fibrosis with a single Phe508del allele. *N Engl J Med*. 2019;381:1809-19.
 5. Ramsey BW, et al. A CFTR potentiator in patients with cystic fibrosis and the G551D mutation. *N Engl J Med*. 2011;365:1663-72.

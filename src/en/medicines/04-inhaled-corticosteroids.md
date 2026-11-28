@@ -32,7 +32,7 @@ In [asthma](../../enfermedades/asma/), inhaled corticosteroids changed the cours
 
 ## Active ingredients and doses
 
-Inhaled corticosteroids are grouped by **low, medium or high daily dose**. Equivalence depends on the medicine and the device. This table summarises daily doses for **adults and adolescents** according to **GINA 2025** (as a guide):
+Inhaled corticosteroids are grouped by **low, medium or high daily dose**. Equivalence depends on the medicine and the device. This table summarises daily doses for **adults and adolescents** according to **GINA 2026** (as a guide):
 
 | Inhaled corticosteroid | Low dose (µg/day) | Medium dose (µg/day) | High dose (µg/day) |
 |---|---|---|---|
@@ -44,7 +44,7 @@ Inhaled corticosteroids are grouped by **low, medium or high daily dose**. Equiv
 | Fluticasone propionate (dry powder or pressurised inhaler) | 100-250 | >250-500 | >500 |
 | Mometasone furoate (dry powder) | 200 | — | 400 |
 
-Children use lower doses; the Spanish GEMA 5.4, the BTS/NICE/SIGN 2024 guideline and GINA have their own paediatric tables (see [asthma in children](../../guias-de-actuacion/asma-en-el-nino/)). Most of the benefit is obtained at **low or medium doses**: moving to high doses adds little efficacy and more side effects.
+Children use lower doses; the Spanish GEMA 5.5, the BTS/NICE/SIGN 2024 guideline and GINA have their own paediatric tables (see [asthma in children](../../guias-de-actuacion/asma-en-el-nino/)). Most of the benefit is obtained at **low or medium doses**: moving to high doses adds little efficacy and more side effects.
 
 Brand examples, purely as examples: Pulmicort® (budesonide), Clenil® or Qvar® (beclometasone), Flixotide® (fluticasone propionate), Alvesco® (ciclesonide). Many are used in **combination inhalers** with a LABA or in triple therapy: see [combination inhalers](../terapia-doble-y-triple-inhalada/). **Budesonide** and **fluticasone** also come as **nebuliser suspensions**, useful in young children.
 
@@ -54,8 +54,8 @@ Brand examples, purely as examples: Pulmicort® (budesonide), Clenil® or Qvar®
 
 They are the **cornerstone of asthma treatment** at every stage:
 
-- According to **GINA 2025**, **all adolescents and adults with asthma** should receive treatment containing an inhaled corticosteroid, not salbutamol alone. In mild asthma, the preferred option is **as-needed budesonide/formoterol** (AIR); otherwise, a daily inhaled corticosteroid, with or without a LABA.
-- The Spanish **GEMA 5.4 (2024)** and the **BTS/NICE/SIGN 2024** guideline also place inhaled corticosteroids, alone or with formoterol, at the start of treatment.
+- According to **GINA 2026**, **all adolescents and adults with asthma** should receive treatment containing an inhaled corticosteroid, not salbutamol alone. In mild asthma, the preferred option is **as-needed budesonide/formoterol** (AIR); otherwise, a daily inhaled corticosteroid, with or without a LABA.
+- The Spanish **GEMA 5.5 (2025)** and the **BTS/NICE/SIGN 2024** guideline also place inhaled corticosteroids, alone or with formoterol, at the start of treatment.
 - In uncontrolled asthma, a [LABA](../agonistas-beta2-de-accion-larga/) is added before increasing the corticosteroid dose.
 - In [severe asthma](../../enfermedades/asma-grave/), high doses with a LABA and LAMA and, if that is not enough, [biologics](../biologicos-del-asma/).
 
@@ -63,7 +63,7 @@ See the [adult asthma treatment guide](../../guias-de-actuacion/asma-en-el-adult
 
 ### COPD
 
-In [COPD](../../enfermedades/epoc/), inhaled corticosteroids are **not the backbone of treatment**. According to **GOLD 2025**, **GesEPOC** and **NICE NG115**, they are added to dual bronchodilation (triple therapy) when there are:
+In [COPD](../../enfermedades/epoc/), inhaled corticosteroids are **not the backbone of treatment**. According to **GOLD 2026**, **GesEPOC** and **NICE NG115**, they are added to dual bronchodilation (triple therapy) when there are:
 
 - frequent **exacerbations** (2 or more moderate, or 1 requiring hospital admission, in the past year) **and blood eosinophils ≥ 300 cells/µL**; they are also considered at 100-300 if there are exacerbations;
 - **asthma coexisting** with COPD.
@@ -126,11 +126,11 @@ At low and medium doses, inhaled corticosteroids are **far safer** than repeated
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-2. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/).
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/).
 3. British Thoracic Society, NICE and SIGN. [Asthma: diagnosis, monitoring and chronic asthma management (NG245)](https://www.nice.org.uk/guidance/ng245). 2024.
-4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-5. Miravitlles M, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
+4. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+5. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61:766-82.
 6. Suissa S, et al. Low-dose inhaled corticosteroids and the prevention of death from asthma. *N Engl J Med*. 2000;343:332-6.
 7. Kelly HW, et al. Effect of inhaled glucocorticoids in childhood on adult height (CAMP). *N Engl J Med*. 2012;367:904-12.
 8. Agusti A, et al. Inhaled corticosteroids in COPD: friend or foe? *Eur Respir J*. 2018;52:1801219.

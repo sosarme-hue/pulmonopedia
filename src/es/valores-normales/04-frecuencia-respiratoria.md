@@ -116,7 +116,7 @@ Otras escalas también incluyen la frecuencia respiratoria: el **CRB-65/CURB-65*
 
 1. Royal College of Physicians. [National Early Warning Score (NEWS) 2: standardising the assessment of acute-illness severity in the NHS](https://www.rcp.ac.uk/). Londres: RCP; 2017.
 2. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. *Eur Heart J*. 2024;45:3912-4018.
-3. Global Initiative for Chronic Obstructive Lung Disease. [Informe GOLD 2025](https://goldcopd.org/).
+3. Global Initiative for Chronic Obstructive Lung Disease. [Informe GOLD 2026](https://goldcopd.org/).
 4. Celli BR, Fabbri LM, Aaron SD, et al. An updated definition and severity classification of chronic obstructive pulmonary disease exacerbations: the Rome proposal. *Am J Respir Crit Care Med*. 2021;204:1251-8.
 5. Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2021. *Intensive Care Med*. 2021;47:1181-247.
 6. Organización Mundial de la Salud. [Integrated Management of Childhood Illness (IMCI)](https://www.who.int/).

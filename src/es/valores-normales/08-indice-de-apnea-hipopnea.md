@@ -20,7 +20,7 @@ rel: diagnostico/polisomnografia-y-poligrafia, enfermedades/apnea-obstructiva-de
 Durante el sueño, los músculos de la garganta se relajan. En la [apnea obstructiva del sueño](../../enfermedades/apnea-obstructiva-del-sueno/) la vía aérea se cierra total o parcialmente una y otra vez. El estudio de sueño cuenta esos episodios:
 
 - **Apnea**: caída del flujo de aire de **un 90 % o más** durante **al menos 10 segundos**. Es **obstructiva** si el tórax y el abdomen siguen haciendo esfuerzo, **central** si no hay esfuerzo (el cerebro no manda la orden; ver [apnea central del sueño](../../enfermedades/apnea-central-del-sueno/)) y **mixta** si empieza central y acaba obstructiva.
-- **Hipopnea**: caída del flujo de **un 30 % o más** durante 10 segundos o más, acompañada de una **desaturación de al menos un 3 %** o de un **microdespertar** (regla recomendada por la Academia Americana de Medicina del Sueño, AASM). Algunas aseguradoras de EE. UU. exigen una desaturación del 4 %, lo que da IAH más bajos: el informe debe decir qué regla se ha usado.
+- **Hipopnea**: caída del flujo de **un 30 % o más** durante 10 segundos o más, acompañada de una **desaturación de al menos un 3 %** o de un **microdespertar** (regla recomendada por la Academia Americana de Medicina del Sueño, AASM, en la versión 3 de su manual, de 2023, que sigue vigente; en ella la regla del 4 % pasó a ser solo «opcional»). Algunas aseguradoras de EE. UU. exigen una desaturación del 4 %, lo que da IAH más bajos: el informe debe decir qué regla se ha usado.
 - **IAH** = (apneas + hipopneas) ÷ horas de sueño.
 - **IAR** (índice de alteración respiratoria): suma además los **esfuerzos respiratorios asociados a microdespertar (ERAM o RERA)**.
 
@@ -37,7 +37,11 @@ En la **poligrafía respiratoria domiciliaria** no se mide el sueño, sino el ti
 | 15-29,9 | Moderada |
 | ≥ 30 | Grave |
 
-El **Documento Internacional de Consenso sobre apnea obstructiva del sueño (2022)**, impulsado por SES y SEPAR, recuerda que el IAH por sí solo predice mal las consecuencias y propone valorar la gravedad integrando el IAH con la **carga de hipoxemia (por ejemplo, el T90)**, los **síntomas** (somnolencia, cansancio), la **obesidad** y las **enfermedades cardiovasculares**. Por eso dos personas con el mismo IAH pueden recibir recomendaciones distintas.
+El **Documento Internacional de Consenso sobre apnea obstructiva del sueño (2022)**, impulsado por SES y SEPAR, recuerda que el IAH por sí solo predice mal las consecuencias y propone valorar la gravedad integrando el IAH con la **carga de hipoxemia (por ejemplo, el T90)**, los **síntomas** (somnolencia, cansancio), la **obesidad** y las **enfermedades cardiovasculares**. Por eso dos personas con el mismo IAH pueden recibir recomendaciones distintas. Este documento sigue siendo la referencia española vigente en 2026.
+
+### Más allá del IAH: la carga hipóxica
+
+En los últimos años se investigan medidas que reflejan mejor el daño de la apnea. La más estudiada es la **carga hipóxica** (*hypoxic burden*), que suma la profundidad y la duración de cada desaturación ligada a los eventos respiratorios. En grandes cohortes y en análisis de ensayos clínicos predice la mortalidad y los eventos cardiovasculares mejor que el IAH, y en el congreso de la ERS de 2025 se propuso como complemento del IAH. Sin embargo, **todavía no tiene valores de normalidad ni puntos de corte aceptados** y ninguna guía la exige: por ahora, el IAH, el T90 y los síntomas siguen siendo la base de la clasificación.
 
 ### Niños
 
@@ -118,6 +122,7 @@ El **T90** es especialmente útil en personas con [EPOC](../../enfermedades/epoc
 - **IAH < 5** con síntomas intensos: valorar otras causas de somnolencia (falta de sueño, depresión, fármacos, narcolepsia) o repetir con polisomnografía.
 - **IAH 5-15**: medidas generales (peso, postura, evitar alcohol, ejercicio); tratamiento específico si hay síntomas o riesgo cardiovascular.
 - **IAH ≥ 15** con síntomas o comorbilidad: suele indicarse CPAP o alternativas.
+- La **guía ERS/ESRS de 2026 sobre la CPAP** recomienda con fuerza la CPAP cuando hay **somnolencia diurna excesiva** y, en general, la sugiere en la apnea obstructiva por su efecto sobre la somnolencia, otros síntomas y la tensión arterial.
 - **Apneas centrales predominantes**: estudiar insuficiencia cardiaca, fármacos y enfermedades neurológicas.
 
 **Señales de alarma**: si te duermes al volante o en situaciones peligrosas, **no conduzcas** hasta que te valoren; consulta pronto si además tienes hinchazón de piernas, dolores de cabeza matutinos o ahogo.
@@ -125,9 +130,11 @@ El **T90** es especialmente útil en personas con [EPOC](../../enfermedades/epoc
 ## Fuentes
 
 1. Mediano O, González Mangado N, Montserrat JM, et al. Documento internacional de consenso sobre apnea obstructiva del sueño. *Arch Bronconeumol*. 2022;58:52-68.
-2. Berry RB, Budhiraja R, Gottlieb DJ, et al. Rules for scoring respiratory events in sleep: update of the 2007 AASM Manual for the Scoring of Sleep and Associated Events. *J Clin Sleep Med*. 2012;8:597-619.
-3. American Academy of Sleep Medicine. *The AASM Manual for the Scoring of Sleep and Associated Events*. Versión 3. Darien (IL): AASM; 2023.
-4. Kapur VK, Auckley DH, Chowdhuri S, et al. Clinical practice guideline for diagnostic testing for adult obstructive sleep apnea: an AASM clinical practice guideline. *J Clin Sleep Med*. 2017;13:479-504.
-5. Marcus CL, Brooks LJ, Draper KA, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. *Pediatrics*. 2012;130:576-84.
-6. Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. *Sleep*. 2004;27:1255-73.
-7. MedlinePlus. [Apnea obstructiva del sueño en adultos](https://medlineplus.gov/spanish/ency/article/000811.htm).
+2. Testelmans D, et al. ERS/ESRS clinical practice guideline for continuous positive airway pressure for the treatment of adult obstructive sleep apnoea. *Eur Respir J*. 2026. doi:10.1183/13993003.01186-2026
+3. Azarbarzin A, Sands SA, Stone KL, et al. The hypoxic burden of sleep apnoea predicts cardiovascular disease-related mortality: the Osteoporotic Fractures in Men Study and the Sleep Heart Health Study. *Eur Heart J*. 2019;40:1149-1157.
+4. Berry RB, Budhiraja R, Gottlieb DJ, et al. Rules for scoring respiratory events in sleep: update of the 2007 AASM Manual for the Scoring of Sleep and Associated Events. *J Clin Sleep Med*. 2012;8:597-619.
+5. American Academy of Sleep Medicine. *The AASM Manual for the Scoring of Sleep and Associated Events*. Versión 3. Darien (IL): AASM; 2023.
+6. Kapur VK, Auckley DH, Chowdhuri S, et al. Clinical practice guideline for diagnostic testing for adult obstructive sleep apnea: an AASM clinical practice guideline. *J Clin Sleep Med*. 2017;13:479-504.
+7. Marcus CL, Brooks LJ, Draper KA, et al. Diagnosis and management of childhood obstructive sleep apnea syndrome. *Pediatrics*. 2012;130:576-84.
+8. Ohayon MM, Carskadon MA, Guilleminault C, Vitiello MV. Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals. *Sleep*. 2004;27:1255-73.
+9. MedlinePlus. [Apnea obstructiva del sueño en adultos](https://medlineplus.gov/spanish/ency/article/000811.htm).

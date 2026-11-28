@@ -32,7 +32,7 @@ Asthma **cannot be cured**, but in the vast majority of people it **can be contr
 ## In numbers
 
 - According to the **World Health Organization**, in **2019** there were around **262 million people with asthma** worldwide, and the disease caused **455,000 deaths**, most of them preventable and in low- and middle-income countries.
-- In **Spain**, the **GEMA 5.4 (2024)** guideline puts adult asthma prevalence at around **5%**, with regional differences (higher in humid coastal areas). In children and adolescents, the international **ISAAC** study found prevalences of asthma symptoms of around **10%** in Spain. In the **UK**, Asthma + Lung UK estimates that about **5.4 million people** are receiving treatment for asthma.
+- In **Spain**, the **GEMA 5.5 (2025)** guideline puts adult asthma prevalence at around **5%**, with regional differences (higher in humid coastal areas). In children and adolescents, the international **ISAAC** study found prevalences of asthma symptoms of around **10%** in Spain. In the **UK**, Asthma + Lung UK estimates that about **5.4 million people** are receiving treatment for asthma.
 - A large proportion of people with asthma are **not well controlled**: in European surveys, nearly half have symptoms or attacks that could be prevented.
 - The international **SABINA** study (Nwaru and colleagues, *Eur Respir J*, 2020) showed that using **3 or more reliever canisters a year** (salbutamol, albuterol in the US) is associated with **more severe attacks** and higher mortality. It is a marker of poor control.
 - It is the **most common chronic disease of childhood** (see [asthma in children](../asma-infantil/)).
@@ -113,13 +113,13 @@ The goals are to **control symptoms**, **prevent attacks**, preserve lung functi
 
 ### The big change of the last decade
 
-Since **2019**, **GINA** **no longer recommends treating adults and adolescents with as-needed salbutamol alone**, because it does not treat inflammation and increases the risk of severe attacks and death. Instead, it proposes an inhaler combining an **inhaled corticosteroid and formoterol** (a fast-onset, long-acting bronchodilator), used as needed in mild asthma and as **maintenance and reliever therapy** (**MART**) at higher steps. GEMA 5.4 and the **BTS/NICE/SIGN 2024** guideline have adopted this approach (in the UK it is called AIR, anti-inflammatory reliever, at the lowest step).
+Since **2019**, **GINA** **no longer recommends treating adults and adolescents with as-needed salbutamol alone**, because it does not treat inflammation and increases the risk of severe attacks and death. Instead, it proposes an inhaler combining an **inhaled corticosteroid and formoterol** (a fast-onset, long-acting bronchodilator), used as needed in mild asthma and as **maintenance and reliever therapy** (**MART**) at higher steps. GEMA 5.5 (2025) and the **BTS/NICE/SIGN 2024** guideline have adopted this approach (in the UK it is called AIR, anti-inflammatory reliever, at the lowest step), and GEMA 5.5 adds asthma **remission** as a treatment goal. In its **2026** report, GINA extends this advice to **children aged 6 to 11**: it no longer recommends salbutamol alone at any age, except in a small proportion of children aged 5 or under.
 
-### Treatment steps in adults and adolescents (GINA 2024-2025, preferred track)
+### Treatment steps in adults and adolescents (GINA 2026, preferred track)
 
 | Step | Preferred treatment | Alternative |
 |---|---|---|
-| **1-2** (mild symptoms) | Low-dose budesonide-formoterol **as needed** | Daily low-dose inhaled corticosteroid + as-needed salbutamol |
+| **1-2** (mild symptoms) | Low-dose budesonide-formoterol **as needed** | Daily low-dose inhaled corticosteroid + as-needed salbutamol, or an as-needed inhaled corticosteroid-salbutamol combination (where available) |
 | **3** | Low-dose **MART** with budesonide-formoterol (or beclometasone-formoterol) | Low-dose inhaled corticosteroid + LABA + reliever |
 | **4** | Medium-dose MART | Medium- or high-dose inhaled corticosteroid + LABA |
 | **5** | Add a **LAMA** (tiotropium), refer for phenotyping and consider **biologics** | Azithromycin in selected cases; oral corticosteroid only as a last resort |
@@ -187,9 +187,9 @@ With proper treatment, the outlook is **very good**. The main complications are 
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2024 report. [ginasthma.org](https://ginasthma.org/reports/)
-2. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2025 report. [ginasthma.org](https://ginasthma.org/reports/)
-3. GEMA 5.4. Spanish Guideline on the Management of Asthma. 2024. [gemasma.com](https://www.gemasma.com/)
+1. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2026 report (published 5 May 2026). [ginasthma.org](https://ginasthma.org/reports/)
+2. Global Initiative for Asthma. 2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes. *Eur Respir J*. 2026 (published online October 2026).
+3. GEMA 5.5. Spanish Guideline on the Management of Asthma. 2025. [gemasma.com](https://www.gemasma.com/)
 4. National Institute for Health and Care Excellence, British Thoracic Society, SIGN. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024. [nice.org.uk](https://www.nice.org.uk/guidance/ng245)
 5. Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
 6. Nwaru BI, et al. Overuse of short-acting β2-agonists in asthma is associated with increased risk of exacerbation and mortality: a nationwide cohort study of the global SABINA programme. *Eur Respir J*. 2020;55:1901872.

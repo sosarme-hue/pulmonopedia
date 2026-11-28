@@ -63,7 +63,7 @@ En el [asma](../../enfermedades/asma/), la [EPOC](../../enfermedades/epoc/), la 
 | Esfuerzo necesario | Ninguno: respiración tranquila | Inspiración y espiración máximas |
 | Edad mínima práctica | Unos 3 años | Unos 5-6 años (preescolares con protocolos especiales) |
 | Sensibilidad a la pequeña vía | Alta | Baja |
-| Estandarización | ERS 2020; ecuaciones de referencia menos consolidadas | ATS/ERS 2019; ecuaciones GLI universales |
+| Estandarización | Norma técnica ERS 2020 (sigue vigente); ecuaciones de referencia menos consolidadas | ATS/ERS 2019; ecuaciones GLI universales |
 | Diagnóstico de EPOC y gravedad | No sustituye a la espirometría | Prueba de referencia |
 | Disponibilidad | Limitada a algunos laboratorios | Universal |
 
@@ -112,7 +112,7 @@ Una equivalencia útil: **1 kPa·s/L ≈ 10,2 cmH2O·s/L**. En un adulto sano, R
 
 ### Valores de referencia
 
-A diferencia de la espirometría, que dispone de las ecuaciones universales [GLI](../../valores-normales/valores-de-referencia-de-la-espirometria/), en oscilometría **no hay todavía ecuaciones de referencia únicas** para todo el mundo: cada aparato y población usan las suyas, y los resultados de distintos sistemas (IOS frente a FOT multifrecuencia) **no son intercambiables**. Tradicionalmente se usaba como regla práctica que R5 era anormal por encima del **150 % del teórico** y X5 si era más negativa que el **teórico menos 0,15 kPa·s/L**. Hoy se tiende a expresar, como recomienda para las pruebas de función pulmonar la interpretación ERS/ATS 2022, los resultados en **z-score** y a usar el límite superior o inferior de la normalidad cuando las ecuaciones lo permitan.
+A diferencia de la espirometría, que dispone de las ecuaciones universales [GLI](../../valores-normales/valores-de-referencia-de-la-espirometria/), en oscilometría **no hay todavía ecuaciones de referencia únicas** para todo el mundo: cada aparato y población usan las suyas, y los resultados de distintos sistemas (IOS frente a FOT multifrecuencia) **no son intercambiables**. Tradicionalmente se usaba como regla práctica que R5 era anormal por encima del **150 % del teórico** y X5 si era más negativa que el **teórico menos 0,15 kPa·s/L**. Hoy se tiende a expresar, como recomienda para las pruebas de función pulmonar la interpretación ERS/ATS 2022, los resultados en **z-score** y a usar el límite superior o inferior de la normalidad cuando las ecuaciones lo permitan. Siguen publicándose ecuaciones nuevas para adultos y niños, pero un consenso internacional de expertos (Delphi, 2025) constató que para la diferencia R5-R20 aún no hay ecuaciones de referencia de uso general, por lo que casi nunca se expresa en z-score, y señaló la mejora de las ecuaciones de referencia como una prioridad de investigación.
 
 ### Respuesta al broncodilatador
 
@@ -124,7 +124,7 @@ La norma técnica ERS 2020 propone, en adultos, estos cambios como **respuesta s
 | X5 | Aumento (se hace menos negativa) de un **50 %** o más |
 | AX | Bajada de un **80 %** o más |
 
-En niños se usan umbrales parecidos o algo distintos según el estudio; muchos laboratorios consideran significativa una bajada de R5 de alrededor del 40 %.
+En niños se usan umbrales parecidos o algo distintos según el estudio; muchos laboratorios consideran significativa una bajada de R5 de alrededor del 40 %. En el consenso Delphi de 2025 sobre adultos con asma o EPOC, los expertos no llegaron a un acuerdo sobre umbrales nuevos, y los más utilizados siguen siendo los de la norma de 2020.
 
 ### Patrones orientativos
 
@@ -195,3 +195,5 @@ No hay riesgos relevantes. La vibración puede resultar curiosa o un poco molest
 4. Oostveen E, MacLeod D, Lorino H, et al. The forced oscillation technique in clinical practice: methodology, recommendations and future developments. *Eur Respir J*. 2003;22:1026-41.
 5. Dellacà RL, Santus P, Aliverti A, et al. Detection of expiratory flow limitation in COPD using the forced oscillation technique. *Eur Respir J*. 2004;23:232-40.
 6. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of spirometry 2019 update. An official ATS/ERS technical statement. *Am J Respir Crit Care Med*. 2019;200:e70-88.
+7. Chung LP, Thompson B, King G, et al.; Respiratory Oscillometry Delphi Study Group. Interpreting respiratory oscillometry in adults with asthma or COPD: findings of an international Delphi study. *ERJ Open Res*. 2025;11(6):00398-2025. doi:10.1183/23120541.00398-2025.
+8. Alvarado-Amador I, Flores-Valadez MA, Gochicoa-Rangel L. Technical aspects and interpretation of oscillometry. *J Bras Pneumol*. 2025:e20250163. doi:10.36416/1806-3756/e20250163.

@@ -34,7 +34,7 @@ Home oxygen is one of the few treatments shown to **improve survival** in COPD. 
 | **LOTT** (*N Engl J Med*, 2016), 738 people | Oxygen versus no oxygen in COPD with **moderate desaturation** (resting saturation 89-93% or desaturation on exertion) | **No benefit** in survival or hospital admissions |
 | **INOX** (*N Engl J Med*, 2020), 243 people | Nocturnal oxygen versus sham in COPD with **night-time-only desaturation** | **No benefit** in survival or progression to continuous oxygen |
 
-In short: **more hours, more benefit** in people with severe hypoxaemia; **no proven benefit** in those with only moderate desaturation, desaturation only on exertion, or only at night. That is why the guidelines (GOLD 2025, GesEPOC, the 2014 SEPAR standards, the 2015 BTS home oxygen guideline and the 2020 ATS guideline) are strict about indications.
+In short: **more hours, more benefit** in people with severe hypoxaemia; **no proven benefit** in those with only moderate desaturation, desaturation only on exertion, or only at night. That is why the guidelines (GOLD 2026-2027, GesEPOC 2025, the 2014 SEPAR standards, the 2015 BTS home oxygen guideline and the 2020 ATS guideline) are strict about indications.
 
 In other conditions (such as [pulmonary fibrosis](../../enfermedades/fibrosis-pulmonar-idiopatica/), cystic fibrosis or pulmonary hypertension) the criteria have been **extrapolated** from COPD, because there are no equivalent trials. In fibrotic lung disease with exertional desaturation, the **AmbOx** trial (Visca and colleagues, *Lancet Respir Med*, 2018) showed that portable oxygen improved quality of life and breathlessness during activity.
 
@@ -117,5 +117,5 @@ The equipment is chosen according to the **flow needed** and, above all, **how m
 7. Ortega Ruiz F, Díaz Lobato S, Galdiz Iturri JB, et al. SEPAR standards: continuous home oxygen therapy. *Arch Bronconeumol*. 2014;50:185-200.
 8. Hardinge M, Annandale J, Bourne S, et al. British Thoracic Society guidelines for home oxygen use in adults. *Thorax*. 2015;70(Suppl 1):i1-43.
 9. Jacobs SS, Krishnan JA, Lederer DJ, et al. Home oxygen therapy for adults with chronic lung disease. An official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2020;202:e121-41.
-10. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2025 report. [goldcopd.org](https://goldcopd.org/).
-11. Miravitlles M, Calle M, Molina J, et al. Spanish COPD Guidelines (GesEPOC) 2021: updated pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2022;58:69-81.
+10. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2026 report; 2027 report presented in November 2026. [goldcopd.org](https://goldcopd.org/).
+11. Miravitlles M, et al. Update 2025 of the Spanish COPD Guidelines (GesEPOC): pharmacological treatment of stable COPD. *Arch Bronconeumol*. 2025;61(12):766-82.

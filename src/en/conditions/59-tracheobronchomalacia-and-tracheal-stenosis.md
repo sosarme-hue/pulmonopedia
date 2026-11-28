@@ -196,6 +196,6 @@ With appropriate treatment, most benign stenoses are controlled, although endosc
 **Recent guidelines and documents (2022-2026)**
 
 9. Stanojevic S, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. *Eur Respir J*. 2022;60:2101499.
-10. GEMA 5.4. Spanish Guideline for the Management of Asthma (differential diagnosis of asthma). 2024. [gemasma.com](https://www.gemasma.com/)
+10. GEMA 5.5. Spanish Guideline for the Management of Asthma (differential diagnosis of asthma). 2025. [gemasma.com](https://www.gemasma.com/)
 
 *Sources reviewed and updated in November 2026.*

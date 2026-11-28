@@ -200,5 +200,6 @@ If your report recommends follow-up, always ask **who will request it** and **wh
 7. de Koning HJ, et al. Reduced lung-cancer mortality with volume CT screening in a randomized trial (NELSON). *N Engl J Med*. 2020;382:503-13.
 8. Saji H, et al. Segmentectomy versus lobectomy in small-sized peripheral non-small-cell lung cancer (JCOG0802/WJOG4607L). *Lancet*. 2022;399:1607-17.
 9. MedlinePlus. Solitary pulmonary nodule (medical encyclopedia).
+10. Snoeckx A, Silva M, Prosch H, et al. Lung cancer screening with low-dose CT: definition of positive, indeterminate, and negative screen results. *Eur Radiol*. 2026;36:135-47 (published online July 2025). European Society of Thoracic Imaging (ESTI) recommendation.
 
 *Sources reviewed and updated in November 2026.*

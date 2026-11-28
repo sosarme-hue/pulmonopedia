@@ -113,4 +113,4 @@ La **protonterapia** deposita la mayor parte de la dosis en una profundidad dete
 6. Cheng Y, Spigel DR, Cho BC, et al. Durvalumab after chemoradiotherapy in limited-stage small-cell lung cancer (ADRIATIC). *N Engl J Med*. 2024.
 7. Videtic GMM, Donington J, Giuliani M, et al. Stereotactic body radiation therapy for early-stage non-small cell lung cancer: executive summary of an ASTRO evidence-based guideline. *Pract Radiat Oncol*. 2017;7:295-301.
 8. Hendriks LE, Kerr KM, Menis J, et al. Non-oncogene-addicted metastatic non-small-cell lung cancer: ESMO Clinical Practice Guideline. *Ann Oncol*. 2023.
-9. National Comprehensive Cancer Network (NCCN). Clinical Practice Guidelines in Oncology: Non-Small Cell Lung Cancer y Small Cell Lung Cancer. Versiones 2025.
+9. National Comprehensive Cancer Network (NCCN). Clinical Practice Guidelines in Oncology: Non-Small Cell Lung Cancer y Small Cell Lung Cancer. Versiones 2026.

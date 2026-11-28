@@ -174,7 +174,7 @@ La RSC es una enfermedad **crónica** con brotes, que se **controla** pero no su
 **Guías y documentos recientes (2022-2026)**
 
 7. Fokkens WJ, et al. EPOS/EUFOREA update on indication and evaluation of biologics in chronic rhinosinusitis with nasal polyps 2023. *Rhinology*. 2023;61:194-202.
-8. GEMA 5.4. Guía Española para el Manejo del Asma (capítulo de rinitis y rinosinusitis). 2024. [gemasma.com](https://www.gemasma.com/)
-9. Global Initiative for Asthma (GINA). Difficult-to-treat and severe asthma guide. 2024-2025. [ginasthma.org](https://ginasthma.org/reports/)
+8. GEMA 5.5. Guía Española para el Manejo del Asma (capítulo de rinitis y rinosinusitis). 2025. [gemasma.com](https://www.gemasma.com/)
+9. Global Initiative for Asthma (GINA). Difficult-to-treat and severe asthma guide. 2026. [ginasthma.org](https://ginasthma.org/reports/)
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

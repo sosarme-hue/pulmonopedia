@@ -69,8 +69,8 @@ La guía ERS de 2020 introdujo el concepto de **hipersensibilidad tusígena**: e
 3. NICE. *Suspected cancer: recognition and referral* (NG12). Londres: NICE; 2015, con actualizaciones posteriores.
 4. NICE. *Cough (acute): antimicrobial prescribing* (NG120). Londres: NICE; 2019.
 5. Abuelgasim H, et al. Effectiveness of honey for symptomatic relief in upper respiratory tract infections: a systematic review and meta-analysis. *BMJ Evid Based Med*. 2021;26:57-64.
-6. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. Informe 2025.
-7. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Informe 2025.
+6. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+7. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 8. MedlinePlus. [Tos](https://medlineplus.gov/spanish/cough.html).
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

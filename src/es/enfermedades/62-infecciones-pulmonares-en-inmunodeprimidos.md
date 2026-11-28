@@ -206,7 +206,7 @@ Si el cotrimoxazol no se tolera, existen alternativas (dapsona, atovacuona, pent
 
 **Guías y documentos recientes (2022-2026)**
 
-7. European AIDS Clinical Society (EACS). EACS Guidelines, versión 12.0. 2023. [eacsociety.org](https://www.eacsociety.org/guidelines/eacs-guidelines/)
+7. European AIDS Clinical Society (EACS). EACS Guidelines, versión 13.0. Octubre de 2025. [eacsociety.org](https://www.eacsociety.org/guidelines/eacs-guidelines/)
 8. Panel on Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV. NIH, CDC, HIVMA/IDSA. Actualización 2024. [clinicalinfo.hiv.gov](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections)
 9. Denning DW. Global incidence and mortality of severe fungal disease. *Lancet Infect Dis*. 2024;24:e428-38.
 10. Ministerio de Sanidad. Vigilancia epidemiológica del VIH y sida en España. Actualización 2023.

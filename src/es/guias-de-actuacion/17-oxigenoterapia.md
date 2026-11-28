@@ -10,7 +10,7 @@ rel: tratamientos/oxigenoterapia-domiciliaria, enfermedades/insuficiencia-respir
 ---
 **En resumen**
 
-- **Guía de referencia:** en el paciente agudo, la **guía BTS de uso de oxígeno en el ámbito sanitario y de urgencias (2017)** y la **guía ESICM de 2023 sobre SDRA y soporte respiratorio**; en el domicilio, la **guía ATS de oxigenoterapia domiciliaria (2020)**, la **guía BTS de oxígeno domiciliario (2015)** y, en España, la **normativa SEPAR de oxigenoterapia continua domiciliaria (2014)**, junto con GOLD 2025-2026.
+- **Guía de referencia:** en el paciente agudo, la **guía BTS de uso de oxígeno en el ámbito sanitario y de urgencias (2017)**, que sigue vigente mientras la BTS elabora una nueva guía sobre saturaciones objetivo, y la **guía ESICM de 2023 sobre SDRA y soporte respiratorio**; en el domicilio, la **guía ATS de oxigenoterapia domiciliaria (2020)**, la **guía BTS de oxígeno domiciliario (2015)** y, en España, la **normativa SEPAR de oxigenoterapia continua domiciliaria (2014)**, junto con GOLD 2026-2027.
 - **Primer paso:** medir la saturación con un [pulsioxímetro](../../diagnostico/pulsioximetria/), fijar un **objetivo** (94-98 %, o 88-92 % si hay riesgo de retener CO₂) y elegir el dispositivo más sencillo que lo alcance.
 - **Cuándo escalar:** de gafas nasales a mascarilla Venturi, mascarilla con reservorio y **alto flujo nasal**; si hay acidosis respiratoria o agotamiento, **ventilación no invasiva** o intubación.
 - **Cuándo derivar o ir a urgencias:** saturación por debajo del 92 % (o por debajo del objetivo personal), respiración muy rápida, confusión o somnolencia: llama al **112**. La oxigenoterapia crónica se indica en situación estable, con gasometría arterial.
@@ -22,11 +22,11 @@ Esta ficha es un **resumen divulgativo** de las guías vigentes, pensado para pa
 | Documento | Sociedad | Año | Ámbito |
 |---|---|---|---|
 | **BTS guideline for oxygen use in healthcare and emergency settings** (O'Driscoll y colaboradores) | British Thoracic Society | 2017 | Urgencias, ambulancias, planta de hospital |
-| **ESICM guidelines on acute respiratory distress syndrome** (Grieco y colaboradores) | European Society of Intensive Care Medicine | 2023 | Soporte respiratorio en la insuficiencia respiratoria aguda y el SDRA: alto flujo, ventilación no invasiva, decúbito prono |
+| **ESICM guidelines on acute respiratory distress syndrome** (Grasselli y colaboradores) | European Society of Intensive Care Medicine | 2023 | Soporte respiratorio en la insuficiencia respiratoria aguda y el SDRA: alto flujo, ventilación no invasiva, decúbito prono |
 | **Home oxygen therapy for adults with chronic lung disease** (Jacobs y colaboradores) | American Thoracic Society | 2020 | Oxígeno domiciliario en EPOC y enfermedad intersticial |
 | **BTS guidelines for home oxygen use in adults** (Hardinge y colaboradores) | British Thoracic Society | 2015 | Oxígeno continuo, ambulatorio y nocturno |
 | **Normativa SEPAR: oxigenoterapia continua domiciliaria** (Ortega Ruiz y colaboradores) | SEPAR | 2014 | Referencia en España |
-| Informe GOLD | Global Initiative for Chronic Obstructive Lung Disease | 2025-2026 | Criterios en la EPOC |
+| Informe GOLD | Global Initiative for Chronic Obstructive Lung Disease | 2026-2027 | Criterios en la EPOC |
 
 La técnica, los equipos y la vida diaria con oxígeno se explican en [oxigenoterapia domiciliaria](../../tratamientos/oxigenoterapia-domiciliaria/), y la enfermedad de base en [insuficiencia respiratoria aguda y crónica](../../enfermedades/insuficiencia-respiratoria/).
 
@@ -168,11 +168,11 @@ Muchos pacientes usan menos horas de las indicadas, y una parte de las prescripc
 ## Fuentes
 
 1. O'Driscoll BR, Howard LS, Earis J, Mak V; British Thoracic Society Emergency Oxygen Guideline Group. BTS guideline for oxygen use in healthcare and emergency settings. *Thorax*. 2017;72(Suppl 1):ii1-ii90.
-2. Grieco DL, Maggiore SM, Roca O, et al. ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies. *Intensive Care Med*. 2023;49:727-759.
+2. Grasselli G, Calfee CS, Camporota L, et al. ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies. *Intensive Care Med*. 2023;49:727-759.
 3. Jacobs SS, Krishnan JA, Lederer DJ, et al. Home oxygen therapy for adults with chronic lung disease: an official American Thoracic Society clinical practice guideline. *Am J Respir Crit Care Med*. 2020;202(10):e121-e141.
 4. Hardinge M, Annandale J, Bourne S, et al. British Thoracic Society guidelines for home oxygen use in adults. *Thorax*. 2015;70(Suppl 1):i1-i43.
 5. Ortega Ruiz F, Díaz Lobato S, Galdiz Iturri JB, et al. Oxigenoterapia continua domiciliaria. *Arch Bronconeumol*. 2014;50(5):185-200.
-6. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of COPD: 2025 report. [goldcopd.org](https://goldcopd.org/)
+6. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of COPD: 2026 report; 2027 report presented in November 2026. [goldcopd.org](https://goldcopd.org/)
 7. Long-Term Oxygen Treatment Trial Research Group. A randomized trial of long-term oxygen for COPD with moderate desaturation. *N Engl J Med*. 2016;375(17):1617-1627.
 8. Lacasse Y, Sériès F, Corbeil F, et al. Randomized trial of nocturnal oxygen in chronic obstructive pulmonary disease. *N Engl J Med*. 2020;383(12):1129-1138.
 9. Ekström M, et al. Long-term oxygen therapy for 24 or 15 hours per day in severe hypoxemia. *N Engl J Med*. 2024.

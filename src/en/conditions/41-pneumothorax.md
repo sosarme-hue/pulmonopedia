@@ -119,6 +119,8 @@ The aims are to **relieve symptoms**, **re-expand the lung** when needed and **p
 | Symptoms needing intervention, no high-risk characteristics | **Needle aspiration**, an **ambulatory drainage device** (one-way valve) or a small-bore chest drain, depending on patient preference and local expertise |
 | High-risk characteristics or failure of the above | **Chest drain** with hospital admission |
 
+The **2024 joint European ERS/EACTS/ESTS guideline** points the same way: it suggests conservative care for stable people with few symptoms, prefers **needle aspiration** over a chest drain as the first procedure, and accepts ambulatory management and, for people who prioritise avoiding recurrence, early surgery.
+
 Two trials changed practice:
 
 - The **PSP** trial (Brown and colleagues, *N Engl J Med*, 2020) randomised 316 people with moderate-to-large primary spontaneous pneumothorax to observation or a drain. At 8 weeks the lung had re-expanded in **94.4%** of the conservative group versus 98.5% of the drain group, with **fewer complications and fewer recurrences** in the conservative group. Observation was non-inferior in the main analysis, although the result was sensitive to how missing data were handled.
@@ -196,5 +198,6 @@ Possible complications: **tension pneumothorax**, **persistent air leak**, **re-
 
 9. Coker RK, Armstrong A, Church AC, et al. BTS Clinical Statement on air travel for passengers with respiratory disease. *Thorax*. 2022;77:329-50.
 10. National Institute for Health and Care Excellence. Clinical Knowledge Summaries: Pneumothorax – spontaneous. NICE CKS, current revision.
+11. Walker S, Hallifax R, Ricciardi S, et al. Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax. *Eur Respir J*. 2024;63:2300797. [doi:10.1183/13993003.00797-2023](https://doi.org/10.1183/13993003.00797-2023)
 
 *Sources reviewed and updated in November 2026.*

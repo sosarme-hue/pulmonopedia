@@ -199,5 +199,6 @@ Complicaciones: derrame recurrente y **pulmón atrapado**, dolor por invasión d
 11. Popat S, et al. Malignant pleural mesothelioma: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up. *Ann Oncol*. 2022;33:129-42.
 12. Roberts ME, et al. British Thoracic Society Guideline for pleural disease. *Thorax*. 2023;78(Suppl 3):s1-42.
 13. Wolf AS, et al. The IASLC Pleural Mesothelioma Staging Project: proposals for revisions of the T descriptors in the forthcoming ninth edition of the TNM classification. *J Thorac Oncol*. 2024.
+14. Kindler HL, Ismaila N, Bazhenova L, et al. Treatment of pleural mesothelioma: ASCO guideline update. *J Clin Oncol*. 2025;43(8). doi:10.1200/JCO-24-02425.
 
 *Fuentes revisadas y actualizadas en noviembre de 2026.*

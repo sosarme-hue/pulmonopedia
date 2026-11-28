@@ -91,8 +91,8 @@ See also [can I exercise if I have asthma or COPD?](../../preguntas-frecuentes/p
 1. World Health Organization. WHO guidelines on physical activity and sedentary behaviour. 2020.
 2. World Health Organization. Physical activity: fact sheet. 2024.
 3. McCarthy B et al. Pulmonary rehabilitation for chronic obstructive pulmonary disease. *Cochrane Database Syst Rev*. 2015.
-4. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. 2025 report.
-5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). Global Strategy for the Diagnosis, Management and Prevention of COPD. 2025 report.
+4. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+5. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
 6. Spruit MA et al. An official ATS/ERS statement: key concepts and advances in pulmonary rehabilitation. *Am J Respir Crit Care Med*. 2013.
 7. Tainio M et al. Can air pollution negate the health benefits of cycling and walking? *Prev Med*. 2016.
 8. UK Chief Medical Officers. UK Chief Medical Officers' physical activity guidelines. 2019.

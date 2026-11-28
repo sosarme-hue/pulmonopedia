@@ -46,9 +46,9 @@ El **formoterol** tiene una particularidad: empieza a actuar casi tan rápido co
 
 ### EPOC
 
-En la [EPOC](../../enfermedades/epoc/), los broncodilatadores de acción larga son la **base del tratamiento**. Según el informe **GOLD 2025** y la guía española **GesEPOC 2021** (y sus actualizaciones):
+En la [EPOC](../../enfermedades/epoc/), los broncodilatadores de acción larga son la **base del tratamiento**. Según el informe **GOLD 2026** y la guía española **GesEPOC 2025**:
 
-- En personas con pocos síntomas y sin agudizaciones puede bastar **un broncodilatador de acción larga** (LABA o LAMA).
+- En personas con pocos síntomas y sin agudizaciones puede bastar **un broncodilatador de acción larga** (LABA o LAMA). El informe GOLD 2027, presentado en noviembre de 2026, prefiere empezar con un **LAMA** en el grupo A.
 - En la mayoría de los pacientes con síntomas, se prefiere la **doble broncodilatación LABA + LAMA** en un solo inhalador, que es más eficaz que cada uno por separado (ensayo FLAME y otros).
 - Si hay agudizaciones frecuentes y **eosinófilos en sangre altos** (por ejemplo, 300 células/µL o más), se valora añadir un corticoide inhalado: **triple terapia**. GOLD ya no recomienda la combinación LABA + corticoide sin LAMA en la EPOC.
 
@@ -56,7 +56,7 @@ El ensayo **TORCH** (Calverley y colaboradores, *N Engl J Med*, 2007) mostró qu
 
 ### Asma
 
-En el [asma](../../enfermedades/asma/), los LABA se añaden al corticoide inhalado cuando la dosis baja o media no basta para controlar la enfermedad (escalones 3 y siguientes de **GINA 2025** y **GEMA 5.4**). La combinación corticoide inhalado + LABA es más eficaz que doblar la dosis de corticoide.
+En el [asma](../../enfermedades/asma/), los LABA se añaden al corticoide inhalado cuando la dosis baja o media no basta para controlar la enfermedad (escalones 3 y siguientes de **GINA 2026** y **GEMA 5.5**). La combinación corticoide inhalado + LABA es más eficaz que doblar la dosis de corticoide.
 
 **Importante:** en el asma, **un LABA nunca debe usarse solo**, sin corticoide inhalado. El estudio **SMART** (Nelson y colaboradores, *Chest*, 2006) observó un pequeño aumento de muertes relacionadas con el asma en personas que usaban salmeterol, sobre todo sin corticoide. Grandes ensayos posteriores encargados por la FDA (como **AUSTRI**, Stempel y colaboradores, *N Engl J Med*, 2016) demostraron que, **en un mismo inhalador junto con un corticoide**, los LABA no aumentan los eventos graves y reducen las crisis. Por eso en el asma se recetan siempre en **combinación fija**, para que no se pueda tomar uno sin el otro.
 
@@ -119,10 +119,10 @@ En los **inhaladores de cartucho presurizado** la inspiración debe ser **lenta*
 
 ## Fuentes
 
-1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2025 report](https://goldcopd.org/).
-2. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2025 update](https://ginasthma.org/reports/).
-3. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/).
-4. Miravitlles M, et al. Guía española de la EPOC (GesEPOC) 2021. Actualización del tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2022;58:69-81.
+1. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management and Prevention of COPD, 2026 report](https://goldcopd.org/).
+2. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+3. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/).
+4. Miravitlles M, et al. Actualización 2025 de la Guía Española de la EPOC (GesEPOC): tratamiento farmacológico de la EPOC estable. *Arch Bronconeumol*. 2025;61:766-82.
 5. Calverley PMA, et al. Salmeterol and fluticasone propionate and survival in chronic obstructive pulmonary disease (TORCH). *N Engl J Med*. 2007;356:775-89.
 6. Vogelmeier C, et al. Tiotropium versus salmeterol for the prevention of exacerbations of COPD (POET-COPD). *N Engl J Med*. 2011;364:1093-103.
 7. Nelson HS, et al. The Salmeterol Multicenter Asthma Research Trial (SMART). *Chest*. 2006;129:15-26.

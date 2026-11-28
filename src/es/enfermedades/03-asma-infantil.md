@@ -26,7 +26,7 @@ Conviene distinguirlo de la **bronquiolitis**, la primera infección vírica con
 ## En cifras
 
 - El **Estudio de Tucson** (Martínez y colaboradores, *N Engl J Med*, 1995) mostró que alrededor de **uno de cada tres niños** tiene al menos un episodio de sibilancias antes de los **3 años**, y que en torno al **60 %** de ellos ya no tiene pitos a los **6 años**.
-- En **España**, el estudio internacional **ISAAC** encontró que alrededor del **10 %** de los escolares de 6-7 años y de los adolescentes de 13-14 años tenían síntomas de asma en el último año, con más prevalencia en las zonas costeras. La **GEMA 5.4 (2024)** recoge cifras similares.
+- En **España**, el estudio internacional **ISAAC** encontró que alrededor del **10 %** de los escolares de 6-7 años y de los adolescentes de 13-14 años tenían síntomas de asma en el último año, con más prevalencia en las zonas costeras. La **GEMA 5.5 (2025)** recoge cifras similares.
 - En el mundo, el estudio **Global Asthma Network** confirma que el asma es la enfermedad crónica más frecuente en niños, con grandes diferencias entre países.
 - En la infancia el asma es **más frecuente en niños** que en niñas; a partir de la adolescencia, la proporción se invierte.
 - El asma es una de las principales causas de **absentismo escolar**, visitas a urgencias pediátricas e ingresos.
@@ -115,7 +115,7 @@ El resumen práctico para profesionales y familias está en [asma en el niño](.
 - **Vacunación** de la gripe a partir de los 6 meses y calendario completo; protección frente al VRS en lactantes con nirsevimab o vacunación materna (ver [vacunas frente al VRS y nirsevimab](../../novedades/vacunas-frente-al-vrs-y-nirsevimab/)).
 - Actividad física normal.
 
-### Niños de 5 años o menos (GINA 2024-2025)
+### Niños de 5 años o menos (GINA 2026)
 
 | Escalón | Tratamiento preferente | Alternativas |
 |---|---|---|
@@ -124,11 +124,13 @@ El resumen práctico para profesionales y familias está en [asma en el niño](.
 | **3** | Doblar la dosis baja de corticoide inhalado | Dosis baja + montelukast; derivar |
 | **4** | Mantener y **derivar a neumología pediátrica** | Añadir montelukast o aumentar frecuencia del corticoide |
 
-### Niños de 6 a 11 años (GINA 2024-2025)
+### Niños de 6 a 11 años (GINA 2026)
+
+Desde 2026, la GINA **ya no recomienda tratar a los niños de 6 a 11 años solo con salbutamol** a demanda: incluso en el escalón 1 el rescate debe llevar corticoide inhalado.
 
 | Escalón | Opciones |
 |---|---|
-| **1** | Corticoide inhalado en dosis baja cada vez que se usa salbutamol, o corticoide diario |
+| **1** | Rescate antiinflamatorio: budesonida-formoterol en dosis baja a demanda, o corticoide inhalado cada vez que se usa salbutamol (en el mismo inhalador o en dos); alternativa, corticoide diario |
 | **2** | Corticoide inhalado diario en dosis baja |
 | **3** | Dosis baja de corticoide + LABA, o dosis media de corticoide, o **MART con budesonida-formoterol en dosis muy baja** |
 | **4** | Dosis media de corticoide + LABA, o MART en dosis baja; derivar |
@@ -190,9 +192,9 @@ Sobre el **crecimiento**: el estudio **CAMP** (Kelly y colaboradores, *N Engl J 
 
 ## Fuentes
 
-1. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2024. [ginasthma.org](https://ginasthma.org/reports/)
-2. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2025. [ginasthma.org](https://ginasthma.org/reports/)
-3. GEMA 5.4. Guía Española para el Manejo del Asma. 2024. [gemasma.com](https://www.gemasma.com/)
+1. Global Initiative for Asthma (GINA). Global Strategy for Asthma Management and Prevention. Informe 2026 (publicado el 5 de mayo de 2026). [ginasthma.org](https://ginasthma.org/reports/)
+2. Global Initiative for Asthma. 2026 Global Initiative for Asthma (GINA) strategy report: executive summary and key changes. *Eur Respir J*. 2026 (publicado en línea en octubre de 2026).
+3. GEMA 5.5. Guía Española para el Manejo del Asma. 2025. [gemasma.com](https://www.gemasma.com/)
 4. National Institute for Health and Care Excellence, British Thoracic Society, SIGN. Asthma: diagnosis, monitoring and chronic asthma management (NG245). 2024. [nice.org.uk](https://www.nice.org.uk/guidance/ng245)
 5. Martinez FD, et al. Asthma and wheezing in the first six years of life. *N Engl J Med*. 1995;332:133-8.
 6. Castro-Rodríguez JA, et al. A clinical index to define risk of asthma in young children with recurrent wheezing. *Am J Respir Crit Care Med*. 2000;162:1403-6.

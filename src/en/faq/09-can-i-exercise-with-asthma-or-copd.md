@@ -16,11 +16,11 @@ rel: tratamientos/rehabilitacion-respiratoria, enfermedades/broncoconstriccion-i
 
 Breathlessness makes people move less; moving less weakens the muscles, which then need more oxygen for the same effort, and breathlessness gets worse. This is the **breathlessness spiral**. Exercise breaks it: trained muscles work with less oxygen, so the same activity feels easier. Damaged lungs are not "cured" by exercise, but the body learns to make better use of them.
 
-In COPD, [pulmonary rehabilitation](../../tratamientos/rehabilitacion-respiratoria/) (a supervised programme of exercise and education) improves breathlessness and exercise capacity as much as or more than medicines, and the **GOLD 2025** report recommends it for people with symptoms and after a hospital admission for a [flare-up](../../enfermedades/exacerbaciones-de-la-epoc/).
+In COPD, [pulmonary rehabilitation](../../tratamientos/rehabilitacion-respiratoria/) (a supervised programme of exercise and education) improves breathlessness and exercise capacity as much as or more than medicines, and the **GOLD 2026** report recommends it for people with symptoms and after a hospital admission for a [flare-up](../../enfermedades/exacerbaciones-de-la-epoc/).
 
 ## If you have asthma
 
-Many people with asthma notice cough, wheeze or chest tightness **during or, more often, 5-15 minutes after** hard exercise. This is [exercise-induced bronchoconstriction](../../enfermedades/broncoconstriccion-inducida-por-ejercicio/), triggered by breathing large volumes of cold, dry air. Tips based on GINA 2025:
+Many people with asthma notice cough, wheeze or chest tightness **during or, more often, 5-15 minutes after** hard exercise. This is [exercise-induced bronchoconstriction](../../enfermedades/broncoconstriccion-inducida-por-ejercicio/), triggered by breathing large volumes of cold, dry air. Tips based on GINA 2026:
 
 - **Keep your asthma well controlled with your preventer.** Frequent symptoms with exercise usually mean you need more [inhaled corticosteroid](../../farmacos/corticoides-inhalados/).
 - **Before exercise**, your doctor may advise a dose of your reliever (budesonide-formoterol, or salbutamol, called albuterol in the US) about **5-15 minutes beforehand**.
@@ -55,9 +55,9 @@ The World Health Organization (2020 guidelines on physical activity) recommends 
 
 ## Sources
 
-1. Global Initiative for Asthma (GINA). *Global Strategy for Asthma Management and Prevention*. 2025 report.
-2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). 2025 report.
-3. GEMA 5.4. *Spanish Guideline on the Management of Asthma*. 2024.
+1. Global Initiative for Asthma (GINA). [Global Strategy for Asthma Management and Prevention, 2026 update](https://ginasthma.org/reports/).
+2. Global Initiative for Chronic Obstructive Lung Disease (GOLD). [Global Strategy for the Diagnosis, Management, and Prevention of COPD, 2026 report](https://goldcopd.org/).
+3. GEMA 5.5. *Spanish Guideline on the Management of Asthma*. 2025. [gemasma.com](https://www.gemasma.com/).
 4. World Health Organization. *WHO guidelines on physical activity and sedentary behaviour*. Geneva: WHO; 2020.
 5. Spruit MA, et al. An official American Thoracic Society/European Respiratory Society statement: key concepts and advances in pulmonary rehabilitation. *Am J Respir Crit Care Med*. 2013;188:e13-e64.
 6. Parsons JP, et al. An official American Thoracic Society clinical practice guideline: exercise-induced bronchoconstriction. *Am J Respir Crit Care Med*. 2013;187:1016-1027.

@@ -23,7 +23,7 @@ Sirve sobre todo para:
 
 - **[Derrame pleural](../../enfermedades/derrame-pleural/)**: detectar líquido entre la pleura y el pulmón, estimar su cantidad y ver si es simple o tiene tabiques. Detecta cantidades de **5 a 20 mL**, mientras que la [radiografía de tórax](../radiografia-de-torax/) en proyección frontal necesita unos **200 mL** para mostrar el ángulo costofrénico borrado.
 - **[Neumotórax](../../enfermedades/neumotorax/)**: comprobar si hay aire entre las dos hojas de la pleura, especialmente en personas tumbadas (traumatismos, UCI), en las que la radiografía falla a menudo.
-- **Consolidaciones**: [neumonía](../../enfermedades/neumonia-adquirida-en-la-comunidad/), atelectasias, infartos pulmonares por [tromboembolismo](../../enfermedades/tromboembolismo-pulmonar/).
+- **Consolidaciones**: [neumonía](../../enfermedades/neumonia-adquirida-en-la-comunidad/), atelectasias, infartos pulmonares por [tromboembolismo](../../enfermedades/tromboembolismo-pulmonar/). La guía de neumonía de la **ATS de 2025** sugiere que, en centros con personal bien formado, la ecografía pulmonar es una alternativa aceptable a la radiografía para diagnosticar una neumonía en adultos (recomendación condicional, con evidencia de baja calidad).
 - **Síndrome intersticial**: el **edema pulmonar** de la insuficiencia cardiaca, el [SDRA](../../enfermedades/sindrome-de-distres-respiratorio-agudo/), la neumonía por COVID-19 o las [enfermedades intersticiales](../../enfermedades/enfermedades-pulmonares-intersticiales/).
 - **Diafragma**: medir cuánto se mueve y cuánto se engrosa al respirar, útil en la parálisis diafragmática y en las [enfermedades neuromusculares](../../enfermedades/enfermedades-neuromusculares-y-respiracion/).
 - **Guiar procedimientos**: la [toracocentesis](../toracocentesis-y-biopsia-pleural/), la colocación de un [drenaje torácico](../../tratamientos/drenaje-toracico-y-pleurodesis/) o la biopsia de lesiones pegadas a la pared. La guía de enfermedad pleural de la **BTS de 2023** recomienda usar la ecografía siempre que se puncione la pleura.
@@ -63,7 +63,7 @@ La ecografía pulmonar se lee por **signos** con nombres un poco extraños. Esta
 
 ### Patrones combinados
 
-Un protocolo clásico para la persona con insuficiencia respiratoria aguda es el **protocolo BLUE** (Lichtenstein y Mezière, *Chest*, 2008), que asociaba cada patrón a un diagnóstico y acertaba en torno al **90 %** de los casos de su estudio original:
+Un protocolo clásico para la persona con insuficiencia respiratoria aguda es el **protocolo BLUE** (Lichtenstein y Mezière, *Chest*, 2008), que asociaba cada patrón a un diagnóstico y acertaba en torno al **90 %** de los casos de su estudio original. Las recomendaciones internacionales de ecografía pulmonar a pie de cama de 2012 se han revisado en una **actualización de 2025** (publicada en 2026), que repasó más de 1.700 estudios nuevos y define las fortalezas y los límites de la ecografía pulmonar como herramienta por sí sola:
 
 | Patrón ecográfico | Diagnóstico más probable |
 |---|---|
@@ -92,7 +92,7 @@ Con la sonda bajo las costillas se mide la **excursión** (cuántos centímetros
 
 ### Puntuación de ecografía pulmonar
 
-En las UCI y en la COVID-19 se popularizó la **puntuación de ecografía pulmonar** (*lung ultrasound score*): cada una de las 12 regiones recibe de 0 a 3 puntos (0 = líneas A; 1 = líneas B separadas; 2 = líneas B confluentes; 3 = consolidación). El total va de **0 a 36**: cuanto más alto, más pulmón afectado. Sirve para seguir la evolución en la misma persona.
+En las UCI y en la COVID-19 se popularizó la **puntuación de ecografía pulmonar** (*lung ultrasound score*): cada una de las 12 regiones recibe de 0 a 3 puntos (0 = líneas A; 1 = líneas B separadas; 2 = líneas B confluentes; 3 = consolidación). El total va de **0 a 36**: cuanto más alto, más pulmón afectado. Sirve para seguir la evolución en la misma persona. Un consenso europeo de expertos en cuidados intensivos de adultos, niños y recién nacidos (ESICM–ESPNIC, 2025) ha establecido cómo usar estas puntuaciones cuantitativas en la UCI, y la actualización internacional de 2025 distingue entre las que miden la aireación del pulmón y las que miden la congestión por líquido.
 
 ## Ejemplo de informe
 
@@ -147,6 +147,9 @@ La ecografía usa **ultrasonidos**, no radiación ionizante, por lo que **no tie
 1. Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. *Thorax*. 2023;78(Suppl 3):s1-s42.
 2. Laursen CB, Clive A, Hallifax R, et al. European Respiratory Society statement on thoracic ultrasound. *Eur Respir J*. 2021;57:2001519.
 3. Demi L, Wolfram F, Klersy C, et al. New international guidelines and consensus on the use of lung ultrasound. *J Ultrasound Med*. 2023;42:309-44.
-4. Volpicelli G, Elbarbary M, Blaivas M, et al. International evidence-based recommendations for point-of-care lung ultrasound. *Intensive Care Med*. 2012;38:577-91.
+4. Volpicelli G, Elbarbary M, Blaivas M, et al. International evidence-based recommendations for point-of-care lung ultrasound. *Intensive Care Med*. 2012;38:577-91 (actualizadas en 2025; ver referencia 7).
 5. Lichtenstein DA, Mezière GA. Relevance of lung ultrasound in the diagnosis of acute respiratory failure: the BLUE protocol. *Chest*. 2008;134:117-25.
 6. Balik M, Plasil P, Waldauf P, et al. Ultrasound estimation of volume of pleural fluid in mechanically ventilated patients. *Intensive Care Med*. 2006;32:318-21.
+7. Volpicelli G, Gargani L, Zieleskiewicz L, et al. International evidence-based recommendations for point-of-care lung ultrasound: 2025 focused update of the 2012 recommendations. *Intensive Care Med*. 2026;52(7):1415-46. doi:10.1007/s00134-026-08487-2.
+8. Mongodi S, Cortegiani A, Alonso-Ojembarrena A, et al. ESICM–ESPNIC international expert consensus on quantitative lung ultrasound in intensive care. *Intensive Care Med*. 2025;51:1022-49. doi:10.1007/s00134-025-07932-y.
+9. Jones BE, Ramirez JA, Oren E, et al. Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline. *Am J Respir Crit Care Med*. 2025;212(1). doi:10.1164/rccm.202507-1692ST.
