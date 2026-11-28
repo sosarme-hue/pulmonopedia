@@ -1,0 +1,8 @@
+{
+  "inmunoterapia": {"files": ["Immunotherapy + Durvalumab + Pembrolizumab + Ipilimumab + Atezolizumab mechanism of action.jpg", "Monoclonal antibodies used in the treatment of non small cell lung cancer and their mechanism of action.webp"], "wiki": "Cancer immunotherapy", "q": "PD-1 PD-L1 checkpoint inhibitor lung cancer"},
+  "drenaje": {"files": ["Labelled chest tube drainage system.png", "Chest drain - bedside with fluids.jpg", "ChestTube.jpg"], "wiki": "Chest tube", "q": "chest drain underwater seal"},
+  "valvulas": {"files": ["Endobronchial valves placed in airways.png"], "wiki": "Endobronchial valve", "q": "endobronchial valve bronchoscopy emphysema"},
+  "reduccion": {"files": ["Centrilobular emphysema 865 lores.jpg", "Emphysema low mag.jpg", "Endobronchial valves placed in airways.png"], "wiki": "Lung volume reduction surgery", "q": "emphysema lung CT hyperinflation"},
+  "trasplante": {"files": ["Lung transplant.jpg"], "wiki": "Lung transplantation", "q": "lung transplant surgery"},
+  "paliativos": {"files": ["The Margaret Kerr Unit, Borders General Hospital - geograph.org.uk - 7191073.jpg", "Palliative medicine family conference room.jpg"], "wiki": "Palliative care", "q": "palliative care unit hospice"}
+}

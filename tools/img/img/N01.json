@@ -1,0 +1,7 @@
+{
+  "n-biologicos": {"files": ["Antibody.svg", "Copd versus healthy lung.jpg"], "wiki": "Chronic obstructive pulmonary disease", "q": "monoclonal antibody illustration COPD"},
+  "n-ensifentrina": {"files": ["Inhaler.jpg"], "wiki": "Ensifentrine", "q": "nebulizer mask COPD treatment"},
+  "n-remision": {"files": ["Asthma attack-illustration NIH.jpg"], "wiki": "Asthma", "q": "asthma airway inflammation illustration"},
+  "n-brensocatib": {"files": ["Bronchiectasis.jpg", "Neutrophil with anthrax copy.jpg"], "wiki": "Brensocatib", "q": "bronchiectasis CT scan"},
+  "n-fibrosis": {"files": ["Usual interstitial pneumonia - very high mag.jpg", "Usual interstitial pneumonia - low mag.jpg"], "wiki": "Nerandomilast", "q": "idiopathic pulmonary fibrosis CT honeycombing"}
+}

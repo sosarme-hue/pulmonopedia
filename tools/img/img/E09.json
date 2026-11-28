@@ -1,0 +1,8 @@
+{
+  "sdra": {"files": ["ARDS X-Ray.jpg", "ARDS.jpg", "Acute respiratory distress syndrome.jpg"], "wiki": "Acute respiratory distress syndrome", "q": "acute respiratory distress syndrome chest x-ray bilateral opacities"},
+  "silicosis": {"files": ["Silicosis - Chest X-ray.jpg", "Silicosis.jpg", "Silicotic nodule.jpg"], "wiki": "Silicosis", "q": "silicosis chest radiograph nodules"},
+  "amianto": {"files": ["Calcified pleural plaques.jpg", "Pleural plaques.jpg", "Asbestosis.jpg"], "wiki": "Asbestosis", "q": "pleural plaques asbestos chest x-ray"},
+  "laboral": {"files": ["N95 respirator.jpg", "Respirator.jpg", "Spray painting.jpg"], "wiki": "Occupational asthma", "q": "worker respirator mask dust protection"},
+  "humo": {"files": ["Smoke from burning house.jpg", "House fire.jpg", "Carbon monoxide detector.jpg"], "wiki": "Smoke inhalation", "q": "house fire smoke"},
+  "altura": {"files": ["Mount Everest as seen from Drukair2 PLW edit.jpg", "Kilimanjaro summit.jpg"], "wiki": "High-altitude pulmonary edema", "q": "mountaineers high altitude climbing snow"}
+}

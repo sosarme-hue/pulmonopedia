@@ -24,6 +24,7 @@ SECTIONS = {
         ("diagnostico", "Diagnóstico", "Espirometría y pruebas respiratorias", "Espirometría explicada a fondo, prueba broncodilatadora, pletismografía, DLCO, FeNO, provocación bronquial, marcha de 6 minutos, pulsioximetría, gasometría, radiografía, TC, cribado, broncoscopia, EBUS, estudios de sueño y análisis: para qué sirve cada prueba y cómo se interpreta.", "espirometria"),
         ("tratamientos", "Tratamientos", "Respirar mejor: tratamientos y técnicas", "Inhaladores y su técnica, cámaras, oxigenoterapia, ventilación no invasiva, CPAP, rehabilitación respiratoria, vacunas, tratamiento del tabaquismo, cirugía y radioterapia del cáncer de pulmón, inmunoterapia, válvulas endobronquiales y trasplante.", "tecnica"),
         ("guias-de-actuacion", "Guías de actuación", "Guías de actuación terapéutica", "Resúmenes prácticos y actualizados de las guías GEMA, GINA, GOLD, GesEPOC, SEPAR, ERS, BTS y OMS: asma, crisis de asma, EPOC, agudizaciones, neumonía, tuberculosis, embolia pulmonar, fibrosis, cáncer de pulmón, apnea, tos crónica, oxigenoterapia y tabaquismo.", "guia-asma"),
+        ("deshabituacion-tabaquica", "Dejar de fumar", "Deshabituación tabáquica: dejar de fumar con ayuda", "Todo para dejar de fumar con las mejores opciones: por qué engancha la nicotina, test de dependencia, síndrome de abstinencia, plan paso a paso, apoyo psicológico, parches y chicles, vareniclina, citisina, bupropión, cigarrillo electrónico, recaídas, peso, embarazo, EPOC, salud mental, jóvenes y dónde pedir ayuda.", "dejar-fumar"),
         ("farmacos", "Fármacos", "Los medicamentos del aparato respiratorio", "Broncodilatadores, corticoides inhalados, inhaladores combinados, biológicos del asma y la EPOC, montelukast, antibióticos, antituberculosos, antivirales, antifibróticos, moduladores de la CFTR, fármacos de la hipertensión pulmonar y para dejar de fumar.", "salbutamol"),
         ("novedades", "Novedades", "Novedades y avances", "Lo último que ha cambiado la neumología, con los ensayos y su estado de aprobación: biológicos en la EPOC, ensifentrina, brensocatib, nerandomilast, sotatercept, vacunas frente al VRS, tirzepatida en la apnea, nuevos moduladores de la fibrosis quística, cribado e inmunoterapia del cáncer de pulmón.", "n-biologicos"),
         ("valores-normales", "Valores normales", "Valores normales, escalas y cuestionarios", "Valores de referencia de la espirometría, saturación de oxígeno, gasometría, frecuencia respiratoria, pico flujo, FeNO, eosinófilos, DLCO, índice de apnea-hipopnea y escalas como mMRC, CAT, ACT, BODE, CURB-65 o Wells.", "saturacion"),
@@ -37,6 +38,7 @@ SECTIONS = {
         ("diagnosis", "Diagnosis", "Spirometry and lung tests", "Spirometry explained in depth, bronchodilator testing, plethysmography, DLCO, FeNO, challenge tests, the six-minute walk, oximetry, blood gases, X-ray, CT, screening, bronchoscopy, EBUS, sleep studies and laboratory tests.", "espirometria"),
         ("treatments", "Treatments", "Breathing better: treatments and techniques", "Inhalers and technique, spacers, oxygen, non-invasive ventilation, CPAP, pulmonary rehabilitation, vaccines, stop-smoking treatment, lung cancer surgery and radiotherapy, immunotherapy, endobronchial valves and transplantation.", "tecnica"),
         ("treatment-guides", "Treatment guides", "Treatment guides", "Practical, up-to-date summaries of GINA, GOLD, ERS, ATS, BTS, NICE and WHO guidelines: asthma, asthma attacks, COPD and flare-ups, pneumonia, tuberculosis, pulmonary embolism, fibrosis, lung cancer, sleep apnoea, chronic cough, oxygen and smoking cessation.", "guia-asma"),
+        ("quit-smoking", "Quit smoking", "Quitting smoking: stop-smoking treatment in depth", "Everything you need to quit with the best options: why nicotine is addictive, dependence tests, withdrawal, a step-by-step plan, behavioural support, patches and gum, varenicline, cytisine, bupropion, e-cigarettes, relapse, weight, pregnancy, COPD, mental health, young people and where to get help.", "dejar-fumar"),
         ("medicines", "Medicines", "Respiratory medicines", "Bronchodilators, inhaled steroids, combination inhalers, biologics for asthma and COPD, montelukast, antibiotics, TB medicines, antivirals, antifibrotics, CFTR modulators, pulmonary hypertension medicines and stop-smoking medicines.", "salbutamol"),
         ("advances", "Advances", "News and advances", "What has recently changed in respiratory medicine, with the trials and approval status: biologics in COPD, ensifentrine, brensocatib, nerandomilast, sotatercept, RSV vaccines, tirzepatide for sleep apnoea, new CFTR modulators, lung cancer screening and immunotherapy.", "n-biologicos"),
         ("normal-values", "Normal values", "Normal values, scores and questionnaires", "Spirometry reference values, oxygen saturation, blood gases, respiratory rate, peak flow, FeNO, eosinophils, DLCO, the apnoea-hypopnoea index and scores such as mMRC, CAT, ACT, BODE, CURB-65 and Wells.", "saturacion"),
@@ -55,17 +57,17 @@ PROJECT = {
     "en": [("about", "About"), ("editorial-approach", "Editorial approach"), ("legal-notice", "Legal notice"), ("privacy", "Privacy"), ("cookies", "Cookies")],
 }
 MEGA = {
-    "es": [("Salud", ["enfermedades", "diagnostico", "tratamientos", "guias-de-actuacion", "farmacos", "preguntas-frecuentes"]),
+    "es": [("Salud", ["enfermedades", "diagnostico", "tratamientos", "guias-de-actuacion", "deshabituacion-tabaquica", "farmacos", "preguntas-frecuentes"]),
            ("Ciencia", ["el-pulmon", "valores-normales", "novedades"]),
            ("Historia y vida", ["historia", "personajes", "cuidar-los-pulmones"]),
            ("Recursos", ["glosario", "quiz", "blog", "fuentes"])],
-    "en": [("Health", ["conditions", "diagnosis", "treatments", "treatment-guides", "medicines", "faq"]),
+    "en": [("Health", ["conditions", "diagnosis", "treatments", "treatment-guides", "quit-smoking", "medicines", "faq"]),
            ("Science", ["the-lungs", "normal-values", "advances"]),
            ("History and life", ["history", "people", "lung-health"]),
            ("Resources", ["glossary", "quiz", "blog", "sources"])],
 }
-TOPNAV = {"es": ["enfermedades", "diagnostico", "tratamientos", "guias-de-actuacion", "novedades", "blog"],
-          "en": ["conditions", "diagnosis", "treatments", "treatment-guides", "advances", "blog"]}
+TOPNAV = {"es": ["enfermedades", "diagnostico", "tratamientos", "guias-de-actuacion", "deshabituacion-tabaquica", "novedades", "blog"],
+          "en": ["conditions", "diagnosis", "treatments", "treatment-guides", "quit-smoking", "advances", "blog"]}
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
         "privacidad/": "privacy/", "cookies/": "cookies/", "historia/": "history/", "glosario/": "glossary/", "quiz/": "quiz/", "fuentes/": "sources/", "blog/": "blog/", "temas/": "topics/"}
 for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):

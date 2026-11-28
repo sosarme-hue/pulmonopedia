@@ -1,0 +1,7 @@
+{
+  "guia-neumonia": {"files": ["Pneumonia x-ray.jpg", "Lobar pneumonia illustrated.jpg", "Blausen 0742 Pneumonia.png"], "wiki": "Community-acquired pneumonia", "q": "lobar pneumonia chest x-ray"},
+  "guia-tb": {"files": ["Tuberculosis-x-ray-1.jpg", "Mycobacterium tuberculosis.jpg", "Tuberculosis symptoms.svg"], "wiki": "Tuberculosis", "q": "pulmonary tuberculosis chest x-ray"},
+  "guia-bronquiectasias": {"files": ["Massive Bronchiektasen - CT LF axial 001.jpg", "Bronchiectasis.jpg", "Bronquiectasia.jpeg"], "wiki": "Bronchiectasis", "q": "bronchiectasis CT scan"},
+  "guia-tep": {"files": ["Pulmonary embolism CTPA.JPEG", "Pulmonary embolism.png"], "wiki": "Pulmonary embolism", "q": "pulmonary embolism CT pulmonary angiography"},
+  "guia-hp": {"files": ["Heart diagram-en.svg", "Diagram of the human heart (cropped).svg"], "wiki": "Pulmonary hypertension", "q": "pulmonary hypertension right ventricle heart"}
+}

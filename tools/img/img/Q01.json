@@ -1,0 +1,9 @@
+{
+  "ambulancia": {"files": [], "wiki": "Ambulance", "q": "ambulance Spain emergency"},
+  "tos-faq": {"files": [], "wiki": "Cough", "q": "person coughing into elbow"},
+  "flemas": {"files": [], "wiki": "Sputum", "q": "sputum sample container"},
+  "termometro": {"files": ["2023 Elektroniczny termometr lekarski.jpg"], "wiki": "Medical thermometer", "q": "digital clinical thermometer"},
+  "pulsioximetro-faq": {"files": [], "wiki": "Pulse oximetry", "q": "pulse oximeter finger"},
+  "espirometria-faq": {"files": ["Spirometry NIH.jpg", "Device for Spirometry or Body Plethysmography 01.jpg"], "wiki": "Spirometry", "q": "spirometry patient mouthpiece"},
+  "nodulo-faq": {"files": ["Solitary pulmonary nodule CT arrow.jpg", "CT of a subpleural nodule.png"], "wiki": "Lung nodule", "q": "pulmonary nodule CT scan"}
+}

@@ -1,0 +1,8 @@
+{
+  "vasculitis": {"files": ["Wegeners Granulomatosis CXR.jpg", "Granulomatosis with polyangiitis.jpg", "Wegener's granulomatosis -b- intermed mag.jpg"], "wiki": "Granulomatosis with polyangiitis", "q": "granulomatosis with polyangiitis lung chest x-ray"},
+  "mav": {"files": ["Pulmonary arteriovenous malformation.jpg", "Hereditary hemorrhagic telangiectasia.jpg"], "wiki": "Pulmonary arteriovenous malformation", "q": "pulmonary arteriovenous malformation CT"},
+  "hemotorax": {"files": ["Hemothorax.jpg", "Chylothorax.jpg"], "wiki": "Hemothorax", "q": "hemothorax chest x-ray"},
+  "apnea-central": {"files": ["Cheyne-Stokes respiration.png", "Cheyne-Stokes respiration.svg"], "wiki": "Central sleep apnea", "q": "Cheyne-Stokes respiration polysomnography"},
+  "carbon": {"files": ["Coal workers pneumoconiosis.jpg", "Anthracosis - high mag.jpg", "Black lung.jpg"], "wiki": "Coalworker's pneumoconiosis", "q": "coal workers pneumoconiosis lung"},
+  "neonato": {"files": ["Neonatal intensive care unit.jpg", "Infant respiratory distress syndrome.jpg", "Premature infant with ventilator.jpg"], "wiki": "Infant respiratory distress syndrome", "q": "newborn respiratory distress syndrome NICU"}
+}

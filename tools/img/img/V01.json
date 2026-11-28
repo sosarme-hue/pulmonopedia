@@ -1,0 +1,8 @@
+{
+  "referencia": {"files": [], "wiki": "Spirometry", "q": "spirometry flow volume loop reference values"},
+  "saturacion": {"files": ["Pulse oximeter on a finger.jpg", "Measurement of oxygen saturation with finger pulse oximeter.jpg"], "wiki": "Oxygen saturation (medicine)", "q": "pulse oximeter finger oxygen saturation"},
+  "gases": {"files": [], "wiki": "Arterial blood gas test", "q": "arterial blood gas analyzer syringe"},
+  "frecuencia": {"files": [], "wiki": "Respiratory rate", "q": "vital signs monitor respiratory rate"},
+  "zonas": {"files": ["Normal values for Peak Expiratory Flow PEF - EU scale - symbolic designators.png", "Peak flow meter horiz.jpg", "Two Peak Flow Meters.jpg"], "wiki": "Peak expiratory flow", "q": "peak flow meter"},
+  "eosinofilo": {"files": [], "wiki": "Eosinophil", "q": "eosinophil blood smear microscopy"}
+}

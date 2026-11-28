@@ -1,0 +1,6 @@
+{
+  "espirometria-nino": {"files": ["202306 Pulmonary function Test Child.svg", "Device for Spirometry or Body Plethysmography 02.jpg", "Normal Spirometry.png"], "wiki": "Spirometry", "q": "child spirometry test"},
+  "pletismografo": {"files": ["Body Plethysmography chamber 01.jpg", "Body plethysmography female subject.jpg", "Lungvolumes Updated.png"], "wiki": "Plethysmograph", "q": "body plethysmography chamber"},
+  "dlco": {"files": ["Cross section of an alveolus and capillaries showing diffusion of gases.svg", "Alveolus.jpg"], "wiki": "Diffusing capacity for carbon monoxide", "q": "alveolus capillary gas diffusion"},
+  "provocacion": {"files": ["Blausen 0620 Lungs NormalvsInflamedAirway.png", "Asthma (Lungs).png", "PC20.jpg"], "wiki": "Bronchial challenge test", "q": "methacholine challenge test asthma airway"}
+}

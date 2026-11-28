@@ -1,0 +1,6 @@
+{
+  "espirometria": {"files": ["Spirometry NIH.jpg", "DoingSpirometry.JPG", "Device for Spirometry or Body Plethysmography 02.jpg"], "wiki": "Spirometry", "q": "spirometry test patient spirometer"},
+  "curva": {"files": ["Normal Spirometry.png", "Asthma Spirometry.png", "Spirometry Part 1.png"], "wiki": "Spirometry", "q": "spirometry curve normal obstructive"},
+  "inhalador": {"files": ["Metered-Dose Inhaler Spacer (Adult).png", "Metered-Dose Inhaler Spacer (Child).png"], "wiki": "Metered-dose inhaler", "q": "metered dose inhaler spacer salbutamol"},
+  "flujo-volumen": {"files": ["Flow-volume-loop.svg", "Flow volume loop.png", "Bad spirometry flow volume curve.png"], "wiki": "Spirometry", "q": "flow-volume loop spirometry"}
+}

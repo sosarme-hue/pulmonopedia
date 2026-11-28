@@ -1,0 +1,7 @@
+{
+  "intersticial": {"files": ["UIP (Usual interstitial pneumonia)-CT scan.jpg", "Non-specfic interstitial pneumonia (NSIP), fibrosing variant.jpg", "Pulmon fibrosis.PNG"], "wiki": "Interstitial lung disease", "q": "interstitial lung disease CT scan"},
+  "fpi": {"files": ["HR tomography of the chest of an IPF patient.jpg", "HR tomography of the chest of an IPF patient 1.jpg", "Pulmon fibrosis.PNG"], "wiki": "Idiopathic pulmonary fibrosis", "q": "idiopathic pulmonary fibrosis HRCT honeycombing"},
+  "sarcoidosis": {"files": ["Sarcoidosis - Bilateral hilar lymphadenoathy.jpg", "Chest X-ray of sarcoidosis nodules.png", "Sarcoidosis signs and symptoms.png"], "wiki": "Sarcoidosis", "q": "sarcoidosis bilateral hilar lymphadenopathy chest x-ray"},
+  "neumonitis": {"files": ["Hypersensitivity pneumonitis intermed mag.jpg", "Chronic hypersensitivity pneumonitis - histology.jpg"], "wiki": "Hypersensitivity pneumonitis", "q": "hypersensitivity pneumonitis CT"},
+  "autoinmune": {"files": ["Systemic sclerosis, fingers.jpg", "Rheumatoid Arthritis Hands.jpg", "Non-specfic interstitial pneumonia (NSIP), cellular variant.jpg"], "wiki": "Connective tissue disease-associated interstitial lung disease", "q": "systemic sclerosis interstitial lung disease"}
+}

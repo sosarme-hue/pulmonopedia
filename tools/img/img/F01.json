@@ -1,0 +1,9 @@
+{
+  "salbutamol": {"files": ["Ventolin Inhaler N 100 ug inh.jpg", "Albuterol Inhaler.JPG", "Salbutamol2.JPG"], "wiki": "Salbutamol", "q": "salbutamol inhaler"},
+  "laba": {"files": ["Inhaler.jpg", "Fluticasonejf.JPG"], "wiki": "Long-acting beta-adrenoceptor agonist", "q": "dry powder inhaler"},
+  "lama": {"files": ["Inhaler.jpg", "Metered-Dose Inhaler Spacer (Adult).png"], "wiki": "Tiotropium bromide", "q": "tiotropium inhaler"},
+  "corticoide": {"files": ["Fluticasonejf.JPG", "Inhaler.jpg"], "wiki": "Corticosteroid inhaler", "q": "inhaled corticosteroid inhaler"},
+  "combinado": {"files": ["Fluticasonejf.JPG", "Budesonide and formoterol.svg", "Inhaler.jpg"], "wiki": "Budesonide/formoterol", "q": "combination inhaler asthma COPD"},
+  "biologico": {"files": ["Monoclonal antibodies.svg", "Components of an Adalimumab-Humira pen - annotated.jpg", "Antibody.svg"], "wiki": "Monoclonal antibody therapy", "q": "monoclonal antibody injection pen"},
+  "biologico-epoc": {"files": ["Copd versus healthy lung.jpg", "Monoclonal antibodies.svg", "Blausen 0620 Lungs NormalvsInflamedAirway.png"], "wiki": "Dupilumab", "q": "COPD lungs illustration"}
+}

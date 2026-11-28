@@ -1,0 +1,8 @@
+{
+  "feno": {"files": [], "wiki": "Fractional exhaled nitric oxide", "q": "exhaled nitric oxide FeNO measurement device"},
+  "oscilometria": {"files": [], "wiki": "Pulmonary function testing", "q": "impulse oscillometry forced oscillation technique lung function"},
+  "pico-flujo": {"files": [], "wiki": "Peak expiratory flow", "q": "peak flow meter"},
+  "musculos": {"files": ["Gray391.png"], "wiki": "Thoracic diaphragm", "q": "diaphragm respiratory muscles illustration"},
+  "marcha": {"files": [], "wiki": "Six-minute walk test", "q": "six minute walk test pulse oximeter walking"},
+  "ergoespirometria": {"files": [], "wiki": "VO2 max", "q": "cardiopulmonary exercise test cycle ergometer mask"}
+}

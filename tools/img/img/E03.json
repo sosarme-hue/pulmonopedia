@@ -1,0 +1,8 @@
+{
+  "neumonia": {"files": ["Lobar pneumonia illustrated.jpg", "X-ray of lobar pneumonia.jpg", "Pneumonia x-ray.jpg"], "wiki": "Community-acquired pneumonia", "q": "lobar pneumonia chest x-ray"},
+  "uci": {"files": ["Clinicians in Intensive Care Unit.jpg", "Patient lying in bed in intensive care unit of hospital with apparatuses and hemodialysis machine.jpg", "Intensivstation (01) 2007-03-03.jpg"], "wiki": "Ventilator-associated pneumonia", "q": "intensive care unit mechanical ventilation patient"},
+  "aspiracion": {"files": ["Illu01 head neck.jpg", "Example of deglutition disorders.JPG", "Graded soft semi-solid food.jpg"], "wiki": "Aspiration pneumonia", "q": "swallowing pharynx larynx anatomy illustration"},
+  "gripe": {"files": ["EM of influenza virus.jpg", "3D Influenza virus.png", "Influenza virus particle color.jpg"], "wiki": "Influenza", "q": "influenza virus electron micrograph"},
+  "covid": {"files": ["SARS-CoV-2 without background.png", "Novel Coronavirus SARS-CoV-2.jpg", "Coronavirus. SARS-CoV-2.png"], "wiki": "COVID-19", "q": "SARS-CoV-2 coronavirus illustration"},
+  "vrs": {"files": ["Respiratory Syncytial Virus (RSV) EM PHIL 2175 lores.jpg", "Human Respiratory Syncytial Virus (RSV) - 52453988775.jpg", "Bronchiolitis.jpg"], "wiki": "Human orthopneumovirus", "q": "respiratory syncytial virus micrograph"}
+}

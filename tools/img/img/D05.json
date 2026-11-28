@@ -1,0 +1,8 @@
+{
+  "ecografia": {"files": ["B lines on a lung ultrasound of a patient with fibrosis.jpg", "Sea shore sign on a lung ultrasound.jpg", "Pleural effusion 2.jpg"], "wiki": "Lung ultrasound", "q": "lung ultrasound B-lines pleural"},
+  "angio-tc": {"files": ["Pulmonary embolism CTPA.JPEG", "CTA Chest With Massive Pulmonary Embolism and Complete Occlusion.jpg", "Missmatch V-P Szintigrahie der Lunge bei Lungenembolie 58M - NM - 001.jpg"], "wiki": "CT pulmonary angiogram", "q": "CT pulmonary angiography pulmonary embolism"},
+  "broncoscopia": {"files": ["Bronchoscopy.jpg", "Bronchoscopy nci-vol-1950-300.jpg"], "wiki": "Bronchoscopy", "q": "bronchoscopy trachea carina"},
+  "ebus": {"files": ["EBUS-TBNA.png", "Biopsie Lunge Computertomographie BC.png", "Lung small cell carcinoma (1) by core needle biopsy.jpg"], "wiki": "Endobronchial ultrasound", "q": "endobronchial ultrasound EBUS TBNA"},
+  "toracocentesis": {"files": ["Thoracentesis.jpg", "ThoracentesisEquip.jpg", "Left-sided Pleural Effusion.jpg"], "wiki": "Thoracentesis", "q": "thoracentesis pleural tap"},
+  "cateterismo": {"files": ["Pulmonary artery catheter english.JPG", "Swan-Ganz catheter.jpg", "Pulmonary arterial catheter.svg"], "wiki": "Pulmonary artery catheter", "q": "Swan-Ganz pulmonary artery catheter"}
+}

@@ -1,0 +1,8 @@
+{
+  "toxicidad": {"files": ["Radiation pneumonitis.jpg", "Amiodarone pulmonary toxicity.jpg"], "wiki": "Radiation pneumonitis", "q": "radiation pneumonitis CT chest"},
+  "eosinofilos": {"files": ["Blausen 0352 Eosinophil.png", "Eosinophil blood smear.jpg"], "wiki": "Eosinophilic pneumonia", "q": "eosinophil blood smear microscopy"},
+  "rara": {"files": ["Lymphangioleiomyomatosis CT.jpg", "Pulmonary alveolar proteinosis - very high mag.jpg"], "wiki": "Lymphangioleiomyomatosis", "q": "lymphangioleiomyomatosis lung cysts CT"},
+  "cancer-pulmon": {"files": ["Thorax CT peripheres Bronchialcarcinom li OF.jpg", "Lung cancer CT.jpg"], "wiki": "Lung cancer", "q": "lung cancer CT scan mass"},
+  "microcitico": {"files": ["Small cell lung carcinoma - very high mag.jpg", "Small cell carcinoma of the lung.jpg"], "wiki": "Small-cell carcinoma", "q": "small cell lung carcinoma histology"},
+  "nodulo": {"files": ["Lung nodule.jpg", "Solitary pulmonary nodule CT.jpg"], "wiki": "Lung nodule", "q": "pulmonary nodule chest CT"}
+}

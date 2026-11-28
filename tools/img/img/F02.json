@@ -1,0 +1,9 @@
+{
+  "montelukast": {"files": ["Montelukast.svg"], "wiki": "Montelukast", "q": "montelukast tablets"},
+  "comprimido": {"files": ["Roflumilast.svg", "Theophylline.svg"], "wiki": "Roflumilast", "q": "white tablets pills"},
+  "prednisona": {"files": ["Prednisone.svg", "Prednisolone.svg"], "wiki": "Prednisone", "q": "prednisone tablets"},
+  "antibiotico": {"files": ["Amoxicillin.svg", "Azithromycin.svg"], "wiki": "Antibiotic", "q": "antibiotic capsules"},
+  "antituberculosos": {"files": ["Rifampicin.svg", "Isoniazid.svg"], "wiki": "Tuberculosis management", "q": "tuberculosis drugs tablets"},
+  "antiviral": {"files": ["Oseltamivir.svg"], "wiki": "Antiviral drug", "q": "influenza virus illustration"},
+  "antifibrotico": {"files": ["Nintedanib.svg", "Pirfenidone.svg"], "wiki": "Nintedanib", "q": "pulmonary fibrosis treatment"}
+}

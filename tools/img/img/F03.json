@@ -1,0 +1,8 @@
+{
+  "cftr": {"files": ["CFTR Protein Panels.svg", "Cystic fibrosis CFTR Protein.png"], "wiki": "Cystic fibrosis transmembrane conductance regulator", "q": "CFTR protein chloride channel illustration"},
+  "hp-farmacos": {"files": ["Sildenafil.svg", "Bosentan.svg"], "wiki": "Pulmonary hypertension", "q": "pulmonary arterial hypertension treatment sildenafil bosentan"},
+  "anticoagulante": {"files": ["Enoxaparin.jpg", "Heparin injection.jpg"], "wiki": "Anticoagulant", "q": "low molecular weight heparin syringe enoxaparin"},
+  "parches": {"files": ["Nicotine patch.jpg", "Nicotinepatch.jpg"], "wiki": "Nicotine patch", "q": "nicotine patch skin"},
+  "jarabe": {"files": ["Cough syrup.jpg", "Cough medicine.jpg"], "wiki": "Cough medicine", "q": "cough syrup bottle spoon"},
+  "interacciones": {"files": ["Pills.jpg", "Various pills.JPG"], "wiki": "Adverse drug reaction", "q": "medicines pills blister packs"}
+}

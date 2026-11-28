@@ -1,0 +1,6 @@
+{
+  "guia-derrame": {"files": ["Pleural effusion.jpg"], "wiki": "Pleural effusion", "q": "pleural effusion chest radiograph"},
+  "guia-neumotorax": {"files": ["Pneumothorax CXR.jpg", "Blausen 0742 Pneumothorax.png", "Pneumothorax.jpg"], "wiki": "Pneumothorax", "q": "pneumothorax chest x-ray"},
+  "guia-fibrosis": {"files": [], "wiki": "Idiopathic pulmonary fibrosis", "q": "idiopathic pulmonary fibrosis HRCT honeycombing"},
+  "guia-cancer": {"files": ["Lung cancer.jpg", "Blausen 0619 LungCancer.png"], "wiki": "Lung cancer", "q": "lung cancer CT scan tumour"}
+}

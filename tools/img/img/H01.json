@@ -1,0 +1,64 @@
+{
+ "p-laennec": {
+  "files": [
+   "Rene-Theophile-Hyacinthe Laennec.jpg"
+  ],
+  "wiki": "René Laennec",
+  "q": "Laennec portrait"
+ },
+ "p-hutchinson": {
+  "files": [
+   "Hutchinson's spirometer Wellcome M0011297.jpg",
+   "Hutchinson's spirometer Wellcome M0011295.jpg",
+   "J. Hutchinson's spirometer Wellcome M0011296.jpg"
+  ],
+  "wiki": "John Hutchinson (surgeon)",
+  "q": "John Hutchinson spirometer 1846"
+ },
+ "p-koch": {
+  "files": [
+   "Robert Koch BeW.jpg",
+   "Robert Koch.jpg"
+  ],
+  "wiki": "Robert Koch",
+  "q": "Robert Koch portrait"
+ },
+ "p-rontgen": {
+  "files": [
+   "Wilhelm Conrad Röntgen (1845--1923).jpg",
+   "First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.gif"
+  ],
+  "wiki": "Wilhelm Röntgen",
+  "q": "Wilhelm Röntgen portrait"
+ },
+ "p-forlanini": {
+  "files": [
+   "Carlo Forlanini 3.jpg",
+   "Portrait of Carlo Forlanini Wellcome M0010094.jpg",
+   "Carlo Forlanini 2.jpg"
+  ],
+  "wiki": "Carlo Forlanini",
+  "q": "Carlo Forlanini portrait"
+ },
+ "p-killian": {
+  "files": [],
+  "wiki": "Gustav Killian",
+  "q": "Gustav Killian laryngologist portrait"
+ },
+ "p-haldane": {
+  "files": [
+   "John Scott Haldane 1910.jpg",
+   "John Scott Haldane 1902.jpg"
+  ],
+  "wiki": "John Scott Haldane",
+  "q": "John Scott Haldane physiologist"
+ },
+ "p-saye": {
+  "files": [
+   "821 CAP Lluís Sayé, ex dispensari antituberculós, c. Torres i Amat 8-10 (Barcelona).jpg",
+   "Francesc Ferrer i Lluís Sayé auxiliars a Saragossa.jpg"
+  ],
+  "wiki": "Dispensari Antituberculós",
+  "q": "Lluís Sayé tisiòleg"
+ }
+}
