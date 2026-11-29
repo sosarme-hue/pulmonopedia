@@ -1,0 +1,5 @@
+{
+  "dt-nicotina": {"files": ["Nicotine-3D-vdW.png", "Nicotine.svg", "Acetylcholine nicotinic receptor binding.svg"], "wiki": "Nicotine", "q": "nicotine molecule 3D model"},
+  "dt-cooximetro": {"files": ["Breath CO Monitor.jpg", "CO Breath Test Monitor.jpg", "Breath Carbon Monitor Device.jpg"], "wiki": "Carbon monoxide breath monitor", "q": "carbon monoxide breath monitor smoking"},
+  "dt-abstinencia": {"files": ["Broken cigarrette.svg", "Quit-today.jpg", "Cigarette butt.jpg"], "wiki": "Nicotine withdrawal", "q": "broken cigarette quit smoking"}
+}

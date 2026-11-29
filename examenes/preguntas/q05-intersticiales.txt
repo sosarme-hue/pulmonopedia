@@ -1,0 +1,279 @@
+@intersticiales|est|enfermedades/fibrosis-pulmonar-idiopatica/|crepitantes
+Q: ¿Qué se oye típicamente al auscultar a una persona con fibrosis pulmonar idiopática?
+= Crepitantes secos en las bases, como al despegar velcro
+- Sibilancias difusas
+- Un pulmón completamente silencioso
+- Estridor inspiratorio
+X: Los crepitantes «en velcro» en las bases, junto a disnea progresiva y tos seca en mayores de 60 años, deben hacer sospechar fibrosis pulmonar.
+q: What is typically heard on auscultation in idiopathic pulmonary fibrosis?
+= Dry basal crackles, like velcro being pulled apart
+- Widespread wheezes
+- A completely silent lung
+- Inspiratory stridor
+x: "Velcro" crackles at the bases, with progressive breathlessness and dry cough in people over 60, should raise suspicion of pulmonary fibrosis.
+
+@intersticiales|pro|enfermedades/fibrosis-pulmonar-idiopatica/|panal
+Q: ¿Qué patrón radiológico de la TC de alta resolución es típico de la neumonía intersticial usual (NIU) de la fibrosis pulmonar idiopática?
+= Panalización subpleural de predominio basal con bronquiectasias de tracción
+- Vidrio deslustrado difuso de predominio superior
+- Nódulos centrolobulillares en los vértices
+- Consolidación lobar única
+X: El patrón NIU típico (panal subpleural y basal) permite diagnosticar la FPI en el contexto clínico adecuado sin biopsia.
+q: Which high-resolution CT pattern is typical of usual interstitial pneumonia (UIP) in idiopathic pulmonary fibrosis?
+= Basal-predominant subpleural honeycombing with traction bronchiectasis
+- Diffuse upper-predominant ground glass
+- Centrilobular nodules at the apices
+- Single lobar consolidation
+x: The typical UIP pattern (subpleural, basal honeycombing) allows IPF to be diagnosed in the right clinical setting without biopsy.
+
+@intersticiales|pro|farmacos/antifibroticos/|nintedanib
+Q: ¿Qué fármacos frenan el descenso de la función pulmonar en la fibrosis pulmonar idiopática?
+= Nintedanib y pirfenidona
+- Prednisona y azatioprina juntas
+- Salbutamol e ipratropio
+- Montelukast y cetirizina
+X: Los antifibróticos reducen a la mitad la caída anual de la FVC; la combinación prednisona-azatioprina-N-acetilcisteína resultó perjudicial en la FPI.
+q: Which drugs slow lung function decline in idiopathic pulmonary fibrosis?
+= Nintedanib and pirfenidone
+- Prednisone and azathioprine together
+- Salbutamol and ipratropium
+- Montelukast and cetirizine
+x: Antifibrotics halve the yearly decline in FVC; the prednisone-azathioprine-N-acetylcysteine combination proved harmful in IPF.
+
+@intersticiales|pro|farmacos/antifibroticos/|diarrea
+Q: ¿Cuál es el efecto adverso más frecuente del nintedanib?
+= La diarrea
+- La fotosensibilidad grave como efecto principal
+- La hipoglucemia
+- La tos productiva
+X: El nintedanib causa sobre todo diarrea y elevación de transaminasas; la pirfenidona, náuseas, pérdida de apetito y fotosensibilidad.
+q: What is the most common side effect of nintedanib?
+= Diarrhoea
+- Severe photosensitivity as the main effect
+- Hypoglycaemia
+- Productive cough
+x: Nintedanib mainly causes diarrhoea and raised transaminases; pirfenidone causes nausea, loss of appetite and photosensitivity.
+
+@intersticiales|pro|novedades/nerandomilast-y-nuevos-antifibroticos/|PDE4B
+Q: ¿Qué mecanismo tiene el nerandomilast, nuevo antifibrótico?
+= Inhibición preferente de la fosfodiesterasa 4B (PDE4B)
+- Bloqueo de la IgE
+- Inhibición de la tirosina cinasa EGFR
+- Agonismo beta-2
+X: El nerandomilast, oral, inhibe la PDE4B con efecto antiinflamatorio y antifibrótico, y frenó la caída de la FVC en la FPI y en la fibrosis progresiva.
+q: What is the mechanism of nerandomilast, a new antifibrotic?
+= Preferential inhibition of phosphodiesterase 4B (PDE4B)
+- IgE blockade
+- EGFR tyrosine kinase inhibition
+- Beta-2 agonism
+x: Oral nerandomilast inhibits PDE4B with anti-inflammatory and antifibrotic effects, and slowed FVC decline in IPF and progressive fibrosis.
+
+@intersticiales|pro|enfermedades/neumonitis-por-hipersensibilidad/|aves
+Q: ¿Qué exposición es una causa clásica de neumonitis por hipersensibilidad?
+= Las aves (plumas y excrementos de palomas, periquitos)
+- El polen de gramíneas en la rinitis estacional
+- El humo del tabaco en exclusiva
+- El agua del grifo
+X: La neumonitis por hipersensibilidad es una reacción inmunitaria a antígenos inhalados (aves, mohos, heno); evitar la exposición es la base del tratamiento.
+q: Which exposure is a classic cause of hypersensitivity pneumonitis?
+= Birds (feathers and droppings of pigeons, budgies)
+- Grass pollen in seasonal rhinitis
+- Tobacco smoke alone
+- Tap water
+x: Hypersensitivity pneumonitis is an immune reaction to inhaled antigens (birds, moulds, hay); avoiding exposure is the mainstay of treatment.
+
+@intersticiales|est|enfermedades/sarcoidosis/|granulomas
+Q: ¿Qué lesión caracteriza a la sarcoidosis?
+= Granulomas no necrotizantes
+- Tumores malignos de los ganglios
+- Cavidades con hongos
+- Placas de amianto en la pleura
+X: La sarcoidosis forma granulomas no necrotizantes en pulmones, ganglios, piel, ojos y otros órganos; muchas veces remite sola.
+q: Which lesion characterises sarcoidosis?
+= Non-necrotising granulomas
+- Malignant lymph node tumours
+- Cavities with fungi
+- Asbestos plaques on the pleura
+x: Sarcoidosis forms non-necrotising granulomas in the lungs, lymph nodes, skin, eyes and other organs; it often resolves on its own.
+
+@intersticiales|pro|enfermedades/sarcoidosis/|Löfgren
+Q: Fiebre, eritema nudoso, artritis de tobillos y adenopatías hiliares bilaterales. ¿Qué cuadro es?
+= Síndrome de Löfgren
+- Síndrome de Kartagener
+- Síndrome de Caplan
+- Síndrome de Goodpasture
+X: El síndrome de Löfgren es una forma aguda de sarcoidosis con muy buen pronóstico, que suele remitir sin tratamiento específico.
+q: Fever, erythema nodosum, ankle arthritis and bilateral hilar lymph nodes. What is it?
+= Löfgren syndrome
+- Kartagener syndrome
+- Caplan syndrome
+- Goodpasture syndrome
+x: Löfgren syndrome is an acute form of sarcoidosis with a very good prognosis that usually resolves without specific treatment.
+
+@intersticiales|pro|enfermedades/enfermedades-pulmonares-intersticiales/|progresiva
+Q: ¿Qué se entiende por fibrosis pulmonar progresiva?
+= Una enfermedad intersticial distinta de la FPI que empeora pese al tratamiento, en síntomas, función o imagen
+- Cualquier tos que dura más de 8 semanas
+- Una fibrosis exclusiva de los fumadores
+- Una FPI recién diagnosticada sin síntomas
+X: Muchas enfermedades intersticiales (autoinmunes, neumonitis por hipersensibilidad) pueden comportarse como la FPI; en ese caso el nintedanib también ha demostrado beneficio.
+q: What is meant by progressive pulmonary fibrosis?
+= An interstitial disease other than IPF that worsens despite treatment in symptoms, function or imaging
+- Any cough lasting over 8 weeks
+- Fibrosis seen only in smokers
+- Newly diagnosed IPF without symptoms
+x: Many interstitial diseases (autoimmune, hypersensitivity pneumonitis) can behave like IPF; in that case nintedanib has also shown benefit.
+
+@intersticiales|pro|enfermedades/pulmon-y-enfermedades-autoinmunes/|esclerodermia
+Q: ¿Qué enfermedad autoinmune se asocia con más frecuencia a enfermedad pulmonar intersticial y a hipertensión pulmonar?
+= La esclerosis sistémica (esclerodermia)
+- La psoriasis cutánea leve
+- La enfermedad celíaca
+- El vitíligo
+X: La afectación pulmonar es la principal causa de muerte en la esclerosis sistémica; se vigila con espirometría, DLCO y TC.
+q: Which autoimmune disease is most often linked to interstitial lung disease and pulmonary hypertension?
+= Systemic sclerosis (scleroderma)
+- Mild skin psoriasis
+- Coeliac disease
+- Vitiligo
+x: Lung involvement is the leading cause of death in systemic sclerosis; it is monitored with spirometry, DLCO and CT.
+
+@intersticiales|est|enfermedades/silicosis/|sílice
+Q: ¿Qué causa la silicosis?
+= Inhalar polvo de sílice cristalina
+- Comer alimentos contaminados
+- Una infección por hongos
+- Inhalar polen
+X: La sílice cristalina procede de la piedra, la arena y, en los últimos años, de los aglomerados de cuarzo; la silicosis es irreversible y solo se previene evitando el polvo.
+q: What causes silicosis?
+= Inhaling crystalline silica dust
+- Eating contaminated food
+- A fungal infection
+- Inhaling pollen
+x: Crystalline silica comes from stone, sand and, in recent years, engineered quartz stone; silicosis is irreversible and only prevented by avoiding the dust.
+
+@intersticiales|pro|enfermedades/silicosis/|aglomerados
+Q: ¿Qué ha causado en los últimos años un brote de silicosis acelerada en trabajadores jóvenes en España?
+= El corte y pulido de aglomerados de cuarzo para encimeras
+- El uso de teléfonos móviles
+- El trabajo en oficinas con aire acondicionado
+- La manipulación de harina en panaderías
+X: Los aglomerados de cuarzo tienen más del 90 % de sílice; sin protección causan silicosis grave en pocos años.
+q: What has recently caused an outbreak of accelerated silicosis in young workers in Spain?
+= Cutting and polishing engineered quartz stone for worktops
+- Using mobile phones
+- Office work with air conditioning
+- Handling flour in bakeries
+x: Engineered quartz stone is over 90% silica; without protection it causes severe silicosis within a few years.
+
+@intersticiales|pro|enfermedades/silicosis/|tuberculosis
+Q: ¿Qué infección es más frecuente en las personas con silicosis?
+= La tuberculosis
+- La gripe aviar
+- El paludismo
+- La hepatitis C
+X: La sílice altera los macrófagos y multiplica el riesgo de tuberculosis; por eso se busca y trata la infección latente en estos pacientes.
+q: Which infection is more common in people with silicosis?
+= Tuberculosis
+- Avian flu
+- Malaria
+- Hepatitis C
+x: Silica impairs macrophages and multiplies the risk of tuberculosis, so latent infection is sought and treated in these patients.
+
+@intersticiales|est|enfermedades/enfermedades-por-amianto/|placas pleurales
+Q: ¿Cuál es la lesión más frecuente por exposición al amianto?
+= Las placas pleurales
+- La sarcoidosis
+- El asma alérgica
+- La neumonía neumocócica
+X: Las placas pleurales son marcadores de exposición, normalmente benignos; el amianto también causa asbestosis, mesotelioma y cáncer de pulmón.
+q: What is the most common lesion caused by asbestos exposure?
+= Pleural plaques
+- Sarcoidosis
+- Allergic asthma
+- Pneumococcal pneumonia
+x: Pleural plaques are markers of exposure, usually benign; asbestos also causes asbestosis, mesothelioma and lung cancer.
+
+@intersticiales|pro|enfermedades/enfermedades-por-amianto/|latencia
+Q: ¿Por qué siguen apareciendo casos de enfermedad por amianto años después de su prohibición en España (2002)?
+= Por la larga latencia, de 20 a 40 años o más, entre la exposición y la enfermedad
+- Porque el amianto sigue fabricándose legalmente
+- Porque se transmite entre personas
+- Porque es un efecto de la vacuna de la gripe
+X: Las enfermedades por amianto aparecen décadas después de la exposición, por eso aún se diagnostican y se espera que sigan haciéndolo años.
+q: Why do asbestos-related cases still appear years after its ban in Spain (2002)?
+= Because of the long latency, 20 to 40 years or more, between exposure and disease
+- Because asbestos is still legally made
+- Because it spreads between people
+- Because it is an effect of the flu vaccine
+x: Asbestos diseases appear decades after exposure, so they are still diagnosed and are expected to be for years.
+
+@intersticiales|pro|enfermedades/neumoconiosis-del-carbon-beriliosis-y-otras/|beriliosis
+Q: ¿Qué neumoconiosis forma granulomas que pueden confundirse con la sarcoidosis?
+= La beriliosis
+- La asbestosis
+- La siderosis
+- La antracosis simple
+X: La beriliosis crónica es una reacción inmunitaria al berilio que forma granulomas; la prueba de proliferación linfocitaria al berilio ayuda a distinguirla.
+q: Which pneumoconiosis forms granulomas that can be mistaken for sarcoidosis?
+= Berylliosis
+- Asbestosis
+- Siderosis
+- Simple anthracosis
+x: Chronic berylliosis is an immune reaction to beryllium that forms granulomas; the beryllium lymphocyte proliferation test helps tell it apart.
+
+@intersticiales|est|enfermedades/asma-ocupacional-y-otras-neumopatias-laborales/|fines de semana
+Q: ¿Qué pista sugiere un asma ocupacional?
+= Los síntomas mejoran los fines de semana y en vacaciones
+- Los síntomas empeoran solo en vacaciones
+- Aparece solo en la infancia
+- Se cura tomando antibióticos
+X: La mejoría fuera del trabajo es la pista clave; se confirma con registros de pico flujo en el trabajo y en casa o pruebas específicas.
+q: Which clue suggests occupational asthma?
+= Symptoms improve at weekends and on holiday
+- Symptoms worsen only on holiday
+- It appears only in childhood
+- It is cured with antibiotics
+x: Improvement away from work is the key clue; it is confirmed with peak flow records at work and at home or specific tests.
+
+@intersticiales|pro|enfermedades/toxicidad-pulmonar-por-farmacos-y-radiacion/|amiodarona
+Q: ¿Qué antiarrítmico puede causar toxicidad pulmonar intersticial?
+= La amiodarona
+- La digoxina
+- El bisoprolol
+- El diltiazem
+X: La amiodarona puede causar neumonitis o fibrosis, sobre todo a dosis altas y en tratamientos largos; otros fármacos implicados son el metotrexato, la nitrofurantoína y la bleomicina.
+q: Which antiarrhythmic can cause interstitial lung toxicity?
+= Amiodarone
+- Digoxin
+- Bisoprolol
+- Diltiazem
+x: Amiodarone can cause pneumonitis or fibrosis, especially at high doses and in long treatment; other drugs involved are methotrexate, nitrofurantoin and bleomycin.
+
+@intersticiales|pro|enfermedades/enfermedades-pulmonares-raras/|linfangioleiomiomatosis
+Q: Mujer joven con neumotórax de repetición y múltiples quistes pulmonares de pared fina. ¿Qué enfermedad rara sospechar?
+= Linfangioleiomiomatosis
+- Silicosis
+- Sarcoidosis en estadio I
+- Asbestosis
+X: La linfangioleiomiomatosis afecta casi solo a mujeres, puede asociarse a esclerosis tuberosa y se trata con sirolimus.
+q: Young woman with recurrent pneumothorax and multiple thin-walled lung cysts. Which rare disease should be suspected?
+= Lymphangioleiomyomatosis
+- Silicosis
+- Stage I sarcoidosis
+- Asbestosis
+x: Lymphangioleiomyomatosis affects almost only women, can be linked to tuberous sclerosis and is treated with sirolimus.
+
+@intersticiales|pro|enfermedades/vasculitis-pulmonares-y-hemorragia-alveolar/|hemorragia alveolar
+Q: Hemoptisis, anemia, infiltrados alveolares difusos y DLCO aumentada. ¿Qué sugiere?
+= Hemorragia alveolar difusa
+- Enfisema
+- Neumotórax
+- Fibrosis pulmonar idiopática
+X: La sangre en los alvéolos capta monóxido de carbono y aumenta la DLCO; suele deberse a vasculitis ANCA, síndrome antimembrana basal o lupus.
+q: Haemoptysis, anaemia, diffuse alveolar infiltrates and increased DLCO. What does this suggest?
+= Diffuse alveolar haemorrhage
+- Emphysema
+- Pneumothorax
+- Idiopathic pulmonary fibrosis
+x: Blood in the alveoli takes up carbon monoxide and raises DLCO; it is usually due to ANCA vasculitis, anti-basement membrane disease or lupus.

@@ -1,0 +1,419 @@
+@obstructivas|est|enfermedades/asma/|inflamación
+Q: ¿Qué caracteriza al asma?
+= Inflamación crónica de los bronquios con obstrucción variable y reversible
+- Destrucción irreversible de los alvéolos
+- Infección bacteriana crónica del pulmón
+- Cicatrización del tejido pulmonar
+X: El asma combina inflamación crónica e hiperrespuesta bronquial; los síntomas (pitos, tos, opresión, disnea) varían con el tiempo y la obstrucción mejora con broncodilatadores.
+q: What characterises asthma?
+= Chronic airway inflammation with variable, reversible obstruction
+- Irreversible destruction of the alveoli
+- Chronic bacterial lung infection
+- Scarring of lung tissue
+x: Asthma combines chronic inflammation and bronchial hyperresponsiveness; symptoms (wheeze, cough, tightness, breathlessness) vary over time and obstruction improves with bronchodilators.
+
+@obstructivas|est|enfermedades/asma/|sibilancias
+Q: ¿Cómo se llaman los pitos que se oyen al respirar en una crisis de asma?
+= Sibilancias
+- Crepitantes
+- Estridor
+- Roce pleural
+X: Las sibilancias son sonidos agudos producidos al pasar el aire por bronquios estrechados. El estridor, en cambio, sugiere obstrucción de la vía alta.
+q: What are the whistling sounds heard during an asthma attack called?
+= Wheezes
+- Crackles
+- Stridor
+- Pleural rub
+x: Wheezes are high-pitched sounds made by air passing through narrowed bronchi. Stridor, by contrast, suggests upper airway obstruction.
+
+@obstructivas|pro|guias-de-actuacion/asma-en-el-adulto/|formoterol
+Q: Según GINA, ¿qué tratamiento de rescate se prefiere en adultos y adolescentes con asma?
+= Budesonida-formoterol a demanda
+- Salbutamol solo, sin corticoide inhalado
+- Teofilina oral a demanda
+- Montelukast a demanda
+X: GINA desaconseja el salbutamol solo en adultos y adolescentes; recomienda un corticoide inhalado con formoterol como alivio, que reduce las crisis graves.
+q: According to GINA, which reliever is preferred in adults and adolescents with asthma?
+= As-needed budesonide-formoterol
+- Salbutamol alone, without inhaled corticosteroid
+- As-needed oral theophylline
+- As-needed montelukast
+x: GINA advises against salbutamol alone in adults and adolescents; it recommends an inhaled corticosteroid with formoterol as reliever, which reduces severe attacks.
+
+@obstructivas|pro|farmacos/terapia-doble-y-triple-inhalada/|MART
+Q: ¿Qué significa la estrategia MART en el asma?
+= Usar el mismo inhalador de corticoide y formoterol como mantenimiento y como rescate
+- Usar solo salbutamol de rescate y montelukast de mantenimiento
+- Tomar corticoides orales cada mañana
+- Alternar dos biológicos cada mes
+X: MART (tratamiento de mantenimiento y alivio) usa un único inhalador de corticoide-formoterol a diario y también cuando aparecen síntomas.
+q: What does the MART strategy mean in asthma?
+= Using the same corticosteroid-formoterol inhaler for maintenance and relief
+- Using salbutamol reliever and montelukast maintenance only
+- Taking oral steroids every morning
+- Alternating two biologics each month
+x: MART (maintenance and reliever therapy) uses a single corticosteroid-formoterol inhaler daily and also whenever symptoms appear.
+
+@obstructivas|pro|guias-de-actuacion/crisis-de-asma/|sulfato de magnesio
+Q: Crisis de asma grave que no mejora con broncodilatadores y corticoides. ¿Qué fármaco intravenoso puede añadirse?
+= Sulfato de magnesio
+- Furosemida
+- Adrenalina subcutánea de rutina
+- Antibiótico de amplio espectro
+X: El sulfato de magnesio intravenoso se usa en crisis graves que no responden al tratamiento inicial; los antibióticos solo si hay infección bacteriana.
+q: Severe asthma attack not improving with bronchodilators and steroids. Which intravenous drug can be added?
+= Magnesium sulfate
+- Furosemide
+- Routine subcutaneous adrenaline
+- Broad-spectrum antibiotic
+x: Intravenous magnesium sulfate is used in severe attacks not responding to initial treatment; antibiotics only if there is bacterial infection.
+
+@obstructivas|pro|guias-de-actuacion/crisis-de-asma/|agotamiento
+Q: En una crisis de asma, ¿por qué es un signo de alarma una PaCO2 normal o alta?
+= Porque indica agotamiento: lo esperable es una PaCO2 baja por la hiperventilación
+- Porque indica que la crisis se ha resuelto
+- Porque sugiere una neumonía
+- Porque es un efecto del salbutamol
+X: En la crisis el paciente hiperventila y la PaCO2 baja; una normocapnia o hipercapnia indica fatiga muscular y riesgo de parada respiratoria.
+q: In an asthma attack, why is a normal or high PaCO2 a warning sign?
+= Because it signals exhaustion: a low PaCO2 from hyperventilation is expected
+- Because it means the attack has resolved
+- Because it suggests pneumonia
+- Because it is an effect of salbutamol
+x: During an attack the patient hyperventilates and PaCO2 falls; normocapnia or hypercapnia signals muscle fatigue and risk of respiratory arrest.
+
+@obstructivas|pro|enfermedades/asma-grave/|biológicos
+Q: ¿Qué pacientes con asma son candidatos a fármacos biológicos?
+= Los que tienen asma grave no controlada pese a dosis altas de corticoide inhalado y LABA, con buena adherencia y técnica
+- Todos los niños con asma leve
+- Cualquier asma recién diagnosticada
+- Los que solo usan salbutamol de rescate
+X: Antes de un biológico hay que confirmar el diagnóstico, revisar adherencia, técnica inhalatoria y comorbilidades, y fenotipar la inflamación (eosinófilos, IgE, FeNO).
+q: Which patients with asthma are candidates for biologic drugs?
+= Those with severe uncontrolled asthma despite high-dose inhaled steroid plus LABA, with good adherence and technique
+- All children with mild asthma
+- Any newly diagnosed asthma
+- Those using only reliever salbutamol
+x: Before a biologic you must confirm the diagnosis, check adherence, inhaler technique and comorbidities, and phenotype inflammation (eosinophils, IgE, FeNO).
+
+@obstructivas|pro|farmacos/biologicos-del-asma/|omalizumab
+Q: ¿Qué biológico del asma actúa contra la IgE?
+= Omalizumab
+- Mepolizumab
+- Benralizumab
+- Dupilumab
+X: Omalizumab bloquea la IgE (asma alérgica); mepolizumab y reslizumab actúan sobre la IL-5, benralizumab sobre su receptor, dupilumab sobre IL-4/IL-13 y tezepelumab sobre la TSLP.
+q: Which asthma biologic targets IgE?
+= Omalizumab
+- Mepolizumab
+- Benralizumab
+- Dupilumab
+x: Omalizumab blocks IgE (allergic asthma); mepolizumab and reslizumab act on IL-5, benralizumab on its receptor, dupilumab on IL-4/IL-13 and tezepelumab on TSLP.
+
+@obstructivas|pro|farmacos/biologicos-del-asma/|tezepelumab
+Q: ¿Qué biológico actúa sobre la TSLP y es útil también en asma con pocos eosinófilos?
+= Tezepelumab
+- Omalizumab
+- Mepolizumab
+- Reslizumab
+X: Tezepelumab bloquea la linfopoyetina estromal tímica (TSLP), una alarmina situada arriba en la cascada inflamatoria, por lo que reduce crisis también en fenotipos no eosinofílicos.
+q: Which biologic acts on TSLP and is also useful in asthma with few eosinophils?
+= Tezepelumab
+- Omalizumab
+- Mepolizumab
+- Reslizumab
+x: Tezepelumab blocks thymic stromal lymphopoietin (TSLP), an alarmin high up in the inflammatory cascade, so it reduces attacks also in non-eosinophilic phenotypes.
+
+@obstructivas|est|enfermedades/asma-infantil/|cámara
+Q: ¿Cómo debe usar un niño pequeño un inhalador presurizado?
+= Con una cámara espaciadora (con mascarilla si es muy pequeño)
+- Directamente en la boca, sin nada más
+- Disuelto en agua
+- Solo mediante nebulizador en todos los casos
+X: La cámara espaciadora mejora mucho el depósito del fármaco en los pulmones; en menores de 3-4 años se usa con mascarilla.
+q: How should a young child use a pressurised inhaler?
+= With a spacer (with a face mask if very young)
+- Straight into the mouth, with nothing else
+- Dissolved in water
+- Only by nebuliser in all cases
+x: A spacer greatly improves drug delivery to the lungs; under 3-4 years it is used with a mask.
+
+@obstructivas|est|enfermedades/broncoconstriccion-inducida-por-ejercicio/|calentamiento
+Q: ¿Qué medida ayuda a prevenir la broncoconstricción inducida por el ejercicio?
+= Un calentamiento progresivo y, si la indica el médico, medicación inhalada antes del esfuerzo
+- Dejar el deporte para siempre
+- Hacer ejercicio solo con aire frío y seco
+- Tomar antibióticos antes de entrenar
+X: El calentamiento y el inhalador previo, junto a un buen control del asma, permiten a la mayoría hacer deporte, incluso de alto nivel.
+q: Which measure helps prevent exercise-induced bronchoconstriction?
+= A gradual warm-up and, if prescribed, inhaled medicine before exercise
+- Giving up sport for good
+- Exercising only in cold, dry air
+- Taking antibiotics before training
+x: Warming up and a pre-exercise inhaler, plus good asthma control, let most people play sport, even at elite level.
+
+@obstructivas|est|enfermedades/epoc/|tabaco
+Q: ¿Cuál es la principal causa de EPOC en los países como España?
+= El tabaco
+- El asma infantil
+- La contaminación del agua
+- El déficit de vitamina D
+X: El tabaco causa la mayoría de las EPOC; también influyen el humo de biomasa, la exposición laboral, el déficit de alfa-1 antitripsina y el desarrollo pulmonar en la infancia.
+q: What is the main cause of COPD in countries like Spain?
+= Tobacco smoking
+- Childhood asthma
+- Water pollution
+- Vitamin D deficiency
+x: Smoking causes most COPD; biomass smoke, occupational exposure, alpha-1 antitrypsin deficiency and lung development in childhood also play a part.
+
+@obstructivas|est|enfermedades/epoc/|0,7
+Q: ¿Qué cifra espirométrica tras broncodilatador confirma la obstrucción en la EPOC según GOLD?
+= Cociente FEV1/FVC menor de 0,7
+- FEV1 mayor del 80 %
+- FVC mayor de 4 litros
+- Cociente FEV1/FVC mayor de 0,9
+X: GOLD usa el cociente fijo FEV1/FVC menor de 0,70 tras broncodilatador; otras normas prefieren el límite inferior de la normalidad para evitar sobrediagnóstico en mayores.
+q: Which post-bronchodilator spirometry value confirms obstruction in COPD according to GOLD?
+= FEV1/FVC ratio below 0.7
+- FEV1 above 80%
+- FVC above 4 litres
+- FEV1/FVC ratio above 0.9
+x: GOLD uses the fixed FEV1/FVC ratio below 0.70 after bronchodilator; other standards prefer the lower limit of normal to avoid overdiagnosis in older people.
+
+@obstructivas|pro|guias-de-actuacion/epoc-estable/|LAMA
+Q: En la EPOC estable sintomática, ¿con qué tratamiento inhalado se suele empezar según GOLD?
+= Un broncodilatador de acción larga, generalmente la doble LABA+LAMA
+- Corticoide inhalado solo
+- Salbutamol solo a demanda indefinidamente
+- Corticoide oral diario
+X: La base del tratamiento son los broncodilatadores de acción larga; el corticoide inhalado se añade sobre todo si hay exacerbaciones y eosinófilos elevados.
+q: In symptomatic stable COPD, which inhaled treatment is usually started first according to GOLD?
+= A long-acting bronchodilator, usually dual LABA+LAMA
+- Inhaled corticosteroid alone
+- Salbutamol alone as needed indefinitely
+- Daily oral corticosteroid
+x: Long-acting bronchodilators are the mainstay; inhaled corticosteroid is added mainly if there are exacerbations and raised eosinophils.
+
+@obstructivas|pro|guias-de-actuacion/epoc-estable/|eosinófilos
+Q: En la EPOC, ¿qué marcador ayuda a decidir si añadir un corticoide inhalado?
+= Los eosinófilos en sangre
+- La PCR ultrasensible
+- El dímero D
+- La ferritina
+X: Con 300 o más eosinófilos/µl y exacerbaciones el beneficio del corticoide inhalado es mayor; con menos de 100 es escaso y aumenta el riesgo de neumonía.
+q: In COPD, which marker helps decide whether to add an inhaled corticosteroid?
+= Blood eosinophils
+- High-sensitivity CRP
+- D-dimer
+- Ferritin
+x: With 300 or more eosinophils/µl and exacerbations the benefit is greater; with fewer than 100 it is small and the pneumonia risk increases.
+
+@obstructivas|est|tratamientos/rehabilitacion-respiratoria/|rehabilitación
+Q: ¿Qué tratamiento mejora la disnea, la capacidad de ejercicio y la calidad de vida en la EPOC sin ser un fármaco?
+= La rehabilitación respiratoria
+- La reducción de líquidos en la dieta
+- El reposo absoluto en cama
+- La oxigenoterapia en cualquier paciente
+X: La rehabilitación respiratoria (ejercicio, educación, fisioterapia) es una de las intervenciones más eficaces en la EPOC, sobre todo tras una exacerbación.
+q: Which non-drug treatment improves breathlessness, exercise capacity and quality of life in COPD?
+= Pulmonary rehabilitation
+- Fluid restriction in the diet
+- Complete bed rest
+- Oxygen for every patient
+x: Pulmonary rehabilitation (exercise, education, physiotherapy) is one of the most effective interventions in COPD, especially after an exacerbation.
+
+@obstructivas|pro|guias-de-actuacion/agudizacion-de-la-epoc/|ventilación no invasiva
+Q: Agudización de EPOC con pH 7,30 y PaCO2 elevada pese al tratamiento inicial. ¿Qué medida está indicada?
+= Ventilación no invasiva
+- Oxígeno a alto flujo con mascarilla con reservorio sin control
+- Sedación profunda
+- Alta a domicilio
+X: La acidosis respiratoria (pH menor de 7,35 con hipercapnia) es la indicación clásica de ventilación no invasiva, que reduce la intubación y la mortalidad.
+q: COPD exacerbation with pH 7.30 and raised PaCO2 despite initial treatment. Which measure is indicated?
+= Non-invasive ventilation
+- Uncontrolled high-flow oxygen with a reservoir mask
+- Deep sedation
+- Discharge home
+x: Respiratory acidosis (pH below 7.35 with hypercapnia) is the classic indication for non-invasive ventilation, which reduces intubation and mortality.
+
+@obstructivas|pro|guias-de-actuacion/agudizacion-de-la-epoc/|88
+Q: ¿Qué saturación objetivo se recomienda en una agudización de EPOC con riesgo de hipercapnia?
+= 88-92 %
+- 98-100 %
+- 80-84 %
+- 95-98 %
+X: En pacientes con riesgo de retener CO2 el exceso de oxígeno puede empeorar la hipercapnia; por eso se busca una saturación del 88 al 92 %.
+q: Which target saturation is recommended in a COPD exacerbation with risk of hypercapnia?
+= 88-92%
+- 98-100%
+- 80-84%
+- 95-98%
+x: In patients at risk of CO2 retention, too much oxygen can worsen hypercapnia; so the target is 88 to 92%.
+
+@obstructivas|pro|guias-de-actuacion/agudizacion-de-la-epoc/|5 días
+Q: En una agudización de EPOC que precisa corticoide sistémico, ¿cuánto suele durar la pauta?
+= Unos 5 días de prednisona 40 mg
+- 6 semanas con descenso lento
+- Una única dosis
+- 3 meses
+X: Las pautas cortas de unos 5 días son tan eficaces como las largas y tienen menos efectos adversos.
+q: In a COPD exacerbation needing systemic steroids, how long does the course usually last?
+= About 5 days of prednisone 40 mg
+- 6 weeks with a slow taper
+- A single dose
+- 3 months
+x: Short courses of about 5 days work as well as long ones and have fewer side effects.
+
+@obstructivas|pro|enfermedades/enfisema-y-deficit-de-alfa-1-antitripsina/|alfa-1
+Q: Enfisema en un no fumador de 40 años de predominio en las bases. ¿Qué déficit hay que buscar?
+= Déficit de alfa-1 antitripsina
+- Déficit de vitamina B12
+- Déficit de hierro
+- Déficit de surfactante
+X: El déficit de alfa-1 antitripsina causa enfisema precoz panacinar de predominio basal y puede afectar al hígado; se recomienda medirla al menos una vez a toda persona con EPOC.
+q: Lower-lobe emphysema in a 40-year-old non-smoker. Which deficiency should be looked for?
+= Alpha-1 antitrypsin deficiency
+- Vitamin B12 deficiency
+- Iron deficiency
+- Surfactant deficiency
+x: Alpha-1 antitrypsin deficiency causes early panacinar lower-lobe emphysema and can affect the liver; it should be measured at least once in everyone with COPD.
+
+@obstructivas|pro|farmacos/biologicos-en-la-epoc/|dupilumab
+Q: ¿Qué biológico se ha aprobado para la EPOC con inflamación tipo 2 (eosinófilos elevados) y exacerbaciones?
+= Dupilumab
+- Omalizumab
+- Rituximab
+- Adalimumab
+X: Dupilumab reduce las exacerbaciones en la EPOC con eosinófilos de 300/µl o más pese a triple terapia; mepolizumab también ha obtenido aprobación.
+q: Which biologic has been approved for COPD with type 2 inflammation (raised eosinophils) and exacerbations?
+= Dupilumab
+- Omalizumab
+- Rituximab
+- Adalimumab
+x: Dupilumab reduces exacerbations in COPD with eosinophils of 300/µl or more despite triple therapy; mepolizumab has also gained approval.
+
+@obstructivas|pro|farmacos/roflumilast-teofilina-y-ensifentrina/|fosfodiesterasa
+Q: ¿Cuál es el mecanismo de acción del roflumilast?
+= Inhibición de la fosfodiesterasa 4
+- Bloqueo de los receptores muscarínicos
+- Estimulación de los receptores beta-2
+- Bloqueo de los leucotrienos
+X: El roflumilast es un inhibidor oral de la PDE4 que reduce exacerbaciones en la EPOC grave con bronquitis crónica; puede causar diarrea y pérdida de peso.
+q: What is the mechanism of action of roflumilast?
+= Phosphodiesterase-4 inhibition
+- Muscarinic receptor blockade
+- Beta-2 receptor stimulation
+- Leukotriene blockade
+x: Roflumilast is an oral PDE4 inhibitor that reduces exacerbations in severe COPD with chronic bronchitis; it can cause diarrhoea and weight loss.
+
+@obstructivas|est|enfermedades/bronquiectasias/|bronquios
+Q: ¿Qué son las bronquiectasias?
+= Dilataciones permanentes de los bronquios con acumulación de moco e infecciones repetidas
+- Tumores benignos de los bronquios
+- Espasmos pasajeros de los bronquios
+- Cicatrices de la pleura
+X: En las bronquiectasias los bronquios dilatados no limpian bien el moco; se produce un círculo de infección e inflamación que causa tos y expectoración crónicas.
+q: What are bronchiectasis?
+= Permanent widening of the bronchi with mucus build-up and repeated infections
+- Benign tumours of the bronchi
+- Brief spasms of the bronchi
+- Scars on the pleura
+x: In bronchiectasis the widened bronchi clear mucus poorly, causing a cycle of infection and inflammation with chronic cough and sputum.
+
+@obstructivas|pro|enfermedades/bronquiectasias/|Pseudomonas
+Q: En bronquiectasias, ¿qué microorganismo, cuando coloniza de forma crónica, se asocia a peor pronóstico?
+= Pseudomonas aeruginosa
+- Streptococcus viridans
+- Lactobacillus
+- Candida albicans en la boca
+X: La infección bronquial crónica por Pseudomonas aeruginosa se asocia a más exacerbaciones, ingresos y mortalidad; si aparece por primera vez se intenta erradicarla.
+q: In bronchiectasis, which organism, when it chronically colonises, is linked to a worse prognosis?
+= Pseudomonas aeruginosa
+- Streptococcus viridans
+- Lactobacillus
+- Candida albicans in the mouth
+x: Chronic bronchial infection with Pseudomonas aeruginosa is linked to more exacerbations, admissions and deaths; when first found, eradication is attempted.
+
+@obstructivas|pro|novedades/brensocatib-y-bronquiectasias/|DPP1
+Q: ¿Qué enzima inhibe el brensocatib, primer tratamiento específico de las bronquiectasias?
+= La dipeptidil peptidasa 1 (DPP1)
+- La enzima convertidora de angiotensina
+- La fosfodiesterasa 5
+- La tirosina cinasa EGFR
+X: Al inhibir la DPP1, el brensocatib reduce la activación de las serina proteasas de los neutrófilos, y con ello las exacerbaciones.
+q: Which enzyme does brensocatib, the first specific treatment for bronchiectasis, inhibit?
+= Dipeptidyl peptidase 1 (DPP1)
+- Angiotensin-converting enzyme
+- Phosphodiesterase 5
+- EGFR tyrosine kinase
+x: By inhibiting DPP1, brensocatib reduces activation of neutrophil serine proteases, and so exacerbations.
+
+@obstructivas|est|enfermedades/fibrosis-quistica/|CFTR
+Q: ¿Qué gen está alterado en la fibrosis quística?
+= El gen CFTR
+- El gen BRCA1
+- El gen de la alfa-1 antitripsina
+- El gen EGFR
+X: La fibrosis quística es una enfermedad hereditaria recesiva por mutaciones del gen CFTR, que regula el paso de cloro y agua en las secreciones.
+q: Which gene is altered in cystic fibrosis?
+= The CFTR gene
+- The BRCA1 gene
+- The alpha-1 antitrypsin gene
+- The EGFR gene
+x: Cystic fibrosis is a recessive inherited disease caused by mutations in the CFTR gene, which controls chloride and water movement in secretions.
+
+@obstructivas|pro|farmacos/moduladores-de-cftr/|elexacaftor
+Q: ¿Qué combinación de moduladores ha cambiado el pronóstico de la mayoría de las personas con fibrosis quística y al menos una mutación F508del?
+= Elexacaftor, tezacaftor e ivacaftor
+- Nintedanib y pirfenidona
+- Omalizumab y mepolizumab
+- Isoniazida y rifampicina
+X: La triple combinación corrige y potencia la proteína CFTR, mejora la función pulmonar y reduce las exacerbaciones de forma muy notable.
+q: Which modulator combination has changed the outlook for most people with cystic fibrosis and at least one F508del mutation?
+= Elexacaftor, tezacaftor and ivacaftor
+- Nintedanib and pirfenidone
+- Omalizumab and mepolizumab
+- Isoniazid and rifampicin
+x: The triple combination corrects and potentiates the CFTR protein, improving lung function and markedly reducing exacerbations.
+
+@obstructivas|est|tratamientos/inhaladores-y-tecnica-inhalatoria/|enjuágate
+Q: ¿Qué se recomienda hacer después de usar un inhalador con corticoide?
+= Enjuagarse la boca y escupir el agua
+- Beber leche
+- Repetir la dosis enseguida
+- Contener la respiración un minuto
+X: Enjuagar la boca reduce la candidiasis oral y la ronquera que puede causar el corticoide inhalado depositado en la boca y la garganta.
+q: What is recommended after using a corticosteroid inhaler?
+= Rinsing the mouth and spitting the water out
+- Drinking milk
+- Repeating the dose straight away
+- Holding the breath for a minute
+x: Rinsing the mouth reduces oral thrush and hoarseness caused by inhaled steroid left in the mouth and throat.
+
+@obstructivas|est|tratamientos/inhaladores-y-tecnica-inhalatoria/|polvo seco
+Q: ¿Qué requiere un inhalador de polvo seco para funcionar bien?
+= Una inspiración rápida y enérgica
+- Una inspiración muy lenta durante 10 segundos
+- Agitarlo antes y usar siempre cámara
+- Calentarlo en la mano
+X: Los inhaladores de polvo seco dependen del flujo inspiratorio del paciente; por eso pueden ser poco adecuados en niños pequeños o en obstrucción muy grave.
+q: What does a dry powder inhaler need to work properly?
+= A fast, forceful breath in
+- A very slow breath in over 10 seconds
+- Shaking it first and always using a spacer
+- Warming it in the hand
+x: Dry powder inhalers rely on the patient's inspiratory flow, so they may be unsuitable for young children or very severe obstruction.
+
+@obstructivas|pro|enfermedades/exacerbaciones-de-la-epoc/|esputo
+Q: En una exacerbación de EPOC, ¿qué dato apoya más el uso de antibióticos?
+= El aumento de la purulencia del esputo
+- La fiebre de 37,2 ºC sin más
+- La tos seca
+- La disnea sola sin cambios en el esputo
+X: Los criterios de Anthonisen (más disnea, más volumen y más purulencia del esputo) guían el antibiótico; la purulencia es el dato que más lo justifica.
+q: In a COPD exacerbation, which finding best supports using antibiotics?
+= Increased sputum purulence
+- A temperature of 37.2 ºC alone
+- Dry cough
+- Breathlessness alone without sputum change
+x: The Anthonisen criteria (more breathlessness, more sputum and more purulent sputum) guide antibiotics; purulence is the finding that best justifies them.

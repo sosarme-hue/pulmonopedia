@@ -1,0 +1,265 @@
+@tabaco|est|deshabituacion-tabaquica/por-que-cuesta-dejar-de-fumar/|nicotina
+Q: ¿Qué sustancia del tabaco es la responsable de la adicción?
+= La nicotina
+- El alquitrán
+- El monóxido de carbono
+- El papel del cigarrillo
+X: La nicotina llega al cerebro en segundos y libera dopamina; el alquitrán y el monóxido de carbono causan buena parte del daño, pero no la dependencia.
+q: Which substance in tobacco causes addiction?
+= Nicotine
+- Tar
+- Carbon monoxide
+- Cigarette paper
+x: Nicotine reaches the brain within seconds and releases dopamine; tar and carbon monoxide cause much of the harm, but not the dependence.
+
+@tabaco|pro|deshabituacion-tabaquica/grado-de-dependencia-y-motivacion/|Fagerström
+Q: ¿Qué test mide el grado de dependencia física a la nicotina?
+= El test de Fagerström
+- El test de Richmond
+- La escala de Epworth
+- El cuestionario CAT
+X: El test de Fagerström pregunta, entre otras cosas, cuánto tarda en fumar el primer cigarrillo del día; el de Richmond mide la motivación para dejarlo.
+q: Which test measures the degree of physical nicotine dependence?
+= The Fagerström test
+- The Richmond test
+- The Epworth scale
+- The CAT questionnaire
+x: The Fagerström test asks, among other things, how soon the first cigarette of the day is smoked; the Richmond test measures motivation to quit.
+
+@tabaco|pro|deshabituacion-tabaquica/grado-de-dependencia-y-motivacion/|cooximetría
+Q: ¿Qué prueba sencilla mide el monóxido de carbono en el aire espirado para valorar el consumo de tabaco?
+= La cooximetría
+- La espirometría
+- La FeNO
+- La pulsioximetría
+X: La cooximetría da una cifra en partes por millón que baja en pocos días al dejar de fumar; sirve para motivar y comprobar la abstinencia.
+q: Which simple test measures carbon monoxide in exhaled air to assess smoking?
+= CO-oximetry (breath carbon monoxide)
+- Spirometry
+- FeNO
+- Pulse oximetry
+x: Breath CO gives a reading in parts per million that falls within days of quitting; it helps motivate and confirm abstinence.
+
+@tabaco|pro|deshabituacion-tabaquica/vareniclina/|agonista parcial
+Q: ¿Cómo actúa la vareniclina?
+= Es un agonista parcial del receptor nicotínico alfa4beta2
+- Bloquea la recaptación de serotonina
+- Es un parche de nicotina de liberación lenta
+- Inhibe la fosfodiesterasa 4
+X: La vareniclina reduce el deseo y la abstinencia y, a la vez, disminuye la recompensa si se fuma; se empieza 1-2 semanas antes del día D.
+q: How does varenicline work?
+= It is a partial agonist of the alpha4beta2 nicotinic receptor
+- It blocks serotonin reuptake
+- It is a slow-release nicotine patch
+- It inhibits phosphodiesterase 4
+x: Varenicline reduces craving and withdrawal while lowering the reward if a cigarette is smoked; it is started 1-2 weeks before the quit date.
+
+@tabaco|pro|deshabituacion-tabaquica/citisina/|citisina
+Q: ¿Qué fármaco para dejar de fumar, de origen vegetal y bajo coste, actúa de forma parecida a la vareniclina?
+= La citisina (citisiniclina)
+- El bupropión
+- La nortriptilina
+- La naltrexona
+X: La citisina es también un agonista parcial nicotínico, con una pauta de unos 25 días; en España está financiada.
+q: Which plant-derived, low-cost stop-smoking drug works similarly to varenicline?
+= Cytisine (cytisinicline)
+- Bupropion
+- Nortriptyline
+- Naltrexone
+x: Cytisine is also a nicotinic partial agonist, with a course of about 25 days; it is reimbursed in Spain.
+
+@tabaco|pro|deshabituacion-tabaquica/bupropion-y-otros-farmacos/|convulsiones
+Q: ¿Qué antecedente contraindica el bupropión para dejar de fumar?
+= Antecedentes de convulsiones
+- Hipertensión bien controlada
+- Asma leve
+- Miopía
+X: El bupropión baja el umbral convulsivo; también está contraindicado en trastornos de la conducta alimentaria y con ciertos antidepresivos (IMAO).
+q: Which history contraindicates bupropion for quitting smoking?
+= A history of seizures
+- Well-controlled high blood pressure
+- Mild asthma
+- Short-sightedness
+x: Bupropion lowers the seizure threshold; it is also contraindicated in eating disorders and with certain antidepressants (MAOIs).
+
+@tabaco|est|deshabituacion-tabaquica/terapia-sustitutiva-con-nicotina/|parche
+Q: ¿Qué combinación de terapia sustitutiva con nicotina es más eficaz?
+= Un parche de nicotina más una forma de acción rápida (chicle, comprimido o espray)
+- Solo chicles cuando apetezca un cigarrillo
+- Dos parches de distinta marca sin otra cosa
+- Parche y seguir fumando igual
+X: El parche da un nivel de fondo y la forma rápida cubre los momentos de deseo; combinadas aumentan las probabilidades de dejarlo.
+q: Which nicotine replacement combination is most effective?
+= A nicotine patch plus a fast-acting form (gum, lozenge or spray)
+- Only gum when craving a cigarette
+- Two patches of different brands and nothing else
+- A patch while still smoking as before
+x: The patch gives a background level and the fast form covers cravings; combined they increase the chances of quitting.
+
+@tabaco|est|deshabituacion-tabaquica/sindrome-de-abstinencia/|semanas
+Q: ¿Cuánto suelen durar los síntomas más intensos del síndrome de abstinencia de la nicotina?
+= Las primeras 2 a 4 semanas
+- Solo unas horas
+- Toda la vida
+- Exactamente 6 meses
+X: Irritabilidad, ansiedad, insomnio o hambre aparecen en las primeras horas, son más intensos en la primera semana y mejoran en pocas semanas; el deseo puntual puede durar más.
+q: How long do the most intense nicotine withdrawal symptoms usually last?
+= The first 2 to 4 weeks
+- Only a few hours
+- For life
+- Exactly 6 months
+x: Irritability, anxiety, insomnia or hunger appear within hours, peak in the first week and improve within a few weeks; occasional cravings can last longer.
+
+@tabaco|est|cuidar-los-pulmones/dejar-de-fumar/|tos
+Q: ¿Por qué algunas personas tosen más en las primeras semanas tras dejar de fumar?
+= Porque los cilios se recuperan y empiezan a limpiar el moco acumulado
+- Porque dejar de fumar daña los pulmones
+- Porque aparece una alergia a la nicotina
+- Porque es señal de cáncer en todos los casos
+X: Es un signo de recuperación de la limpieza mucociliar; si la tos persiste o hay sangre, hay que consultar.
+q: Why do some people cough more in the first weeks after quitting smoking?
+= Because the cilia recover and start clearing built-up mucus
+- Because quitting damages the lungs
+- Because a nicotine allergy appears
+- Because it is always a sign of cancer
+x: It is a sign that mucociliary clearance is recovering; if the cough persists or there is blood, see a doctor.
+
+@tabaco|pro|deshabituacion-tabaquica/embarazo-y-lactancia/|terapia sustitutiva
+Q: Embarazada que no logra dejar de fumar solo con apoyo conductual. ¿Qué fármaco puede valorarse?
+= La terapia sustitutiva con nicotina
+- La vareniclina como primera opción
+- El bupropión como primera opción
+- Ninguno, nunca está indicado tratar
+X: El apoyo conductual es la base; si no basta, la terapia sustitutiva con nicotina es la opción farmacológica preferida, porque es menos dañina que seguir fumando.
+q: A pregnant woman who cannot quit with behavioural support alone. Which drug may be considered?
+= Nicotine replacement therapy
+- Varenicline as first choice
+- Bupropion as first choice
+- None; treatment is never indicated
+x: Behavioural support is the basis; if it is not enough, nicotine replacement is the preferred drug option, as it is less harmful than continuing to smoke.
+
+@tabaco|pro|deshabituacion-tabaquica/enfermedad-respiratoria-y-cirugia/|complicaciones
+Q: ¿Por qué se recomienda dejar de fumar antes de una operación?
+= Porque reduce las complicaciones respiratorias y de la herida
+- Porque la anestesia contiene nicotina
+- Porque así no hace falta anestesia
+- No tiene ninguna ventaja
+X: Dejarlo, mejor con semanas de antelación, reduce infecciones, problemas de cicatrización y complicaciones pulmonares; incluso hacerlo poco antes aporta algo.
+q: Why is quitting smoking recommended before surgery?
+= Because it reduces respiratory and wound complications
+- Because anaesthesia contains nicotine
+- Because then no anaesthesia is needed
+- It has no advantage
+x: Quitting, ideally weeks beforehand, reduces infections, healing problems and lung complications; even quitting shortly before helps a little.
+
+@tabaco|est|cuidar-los-pulmones/cigarrillo-electronico-vapeo-y-tabaco-calentado/|nicotina
+Q: ¿Qué contienen la mayoría de los líquidos de cigarrillo electrónico?
+= Nicotina, propilenglicol o glicerina y aromas
+- Solo vapor de agua
+- Vitaminas
+- Oxígeno puro
+X: El aerosol del vapeo no es vapor de agua: lleva nicotina, partículas y sustancias irritantes; en jóvenes favorece la adicción.
+q: What do most e-cigarette liquids contain?
+= Nicotine, propylene glycol or glycerine and flavourings
+- Only water vapour
+- Vitamins
+- Pure oxygen
+x: Vaping aerosol is not water vapour: it carries nicotine, particles and irritants; in young people it promotes addiction.
+
+@tabaco|est|cuidar-los-pulmones/contaminacion-del-aire/|partículas
+Q: ¿Qué contaminante del aire penetra más profundamente en los pulmones y se asocia a más enfermedad?
+= Las partículas finas (PM2,5)
+- Las partículas de arena gruesa
+- El oxígeno
+- El vapor de agua
+X: Las PM2,5 llegan a los alvéolos e incluso a la sangre; se asocian a asma, EPOC, cáncer de pulmón y enfermedad cardiovascular.
+q: Which air pollutant penetrates deepest into the lungs and is linked to most disease?
+= Fine particles (PM2.5)
+- Coarse sand particles
+- Oxygen
+- Water vapour
+x: PM2.5 reach the alveoli and even the blood; they are linked to asthma, COPD, lung cancer and cardiovascular disease.
+
+@tabaco|pro|deshabituacion-tabaquica/terapias-sin-pruebas/|hipnosis
+Q: ¿Qué dice la evidencia sobre la acupuntura, la hipnosis o el láser para dejar de fumar?
+= No han demostrado eficacia frente a placebo de forma consistente
+- Son más eficaces que la vareniclina
+- Son el tratamiento de primera línea en las guías
+- Funcionan en el 90 % de los casos
+X: Las revisiones Cochrane no encuentran pruebas sólidas de beneficio; las opciones con evidencia son el apoyo conductual y los fármacos.
+q: What does the evidence say about acupuncture, hypnosis or laser to quit smoking?
+= They have not consistently shown efficacy over placebo
+- They work better than varenicline
+- They are first-line treatment in guidelines
+- They work in 90% of cases
+x: Cochrane reviews find no solid evidence of benefit; the evidence-based options are behavioural support and medication.
+
+@historia|est|personajes/rene-laennec/|estetoscopio
+Q: ¿Qué inventó el médico francés René Laennec en 1816?
+= El estetoscopio
+- La radiografía
+- La espirometría
+- La vacuna de la tuberculosis
+X: Laennec creó el estetoscopio y describió los ruidos respiratorios, base de la auscultación moderna.
+q: What did the French physician René Laennec invent in 1816?
+= The stethoscope
+- The X-ray
+- Spirometry
+- The tuberculosis vaccine
+x: Laennec created the stethoscope and described breath sounds, the basis of modern auscultation.
+
+@historia|est|personajes/robert-koch/|1882
+Q: ¿Qué descubrió Robert Koch en 1882?
+= El bacilo de la tuberculosis
+- La penicilina
+- El virus de la gripe
+- El surfactante
+X: Koch identificó Mycobacterium tuberculosis en 1882; el 24 de marzo, aniversario de su anuncio, es el Día Mundial de la Tuberculosis.
+q: What did Robert Koch discover in 1882?
+= The tuberculosis bacillus
+- Penicillin
+- The influenza virus
+- Surfactant
+x: Koch identified Mycobacterium tuberculosis in 1882; 24 March, the anniversary of his announcement, is World Tuberculosis Day.
+
+@historia|pro|personajes/selman-waksman/|estreptomicina
+Q: ¿Qué antibiótico, el primero eficaz contra la tuberculosis, se descubrió en el laboratorio de Selman Waksman?
+= La estreptomicina
+- La penicilina
+- La isoniazida
+- La rifampicina
+X: La estreptomicina, obtenida en 1943 de un microorganismo del suelo, dio a Waksman el premio Nobel en 1952.
+q: Which antibiotic, the first effective against tuberculosis, was discovered in Selman Waksman's laboratory?
+= Streptomycin
+- Penicillin
+- Isoniazid
+- Rifampicin
+x: Streptomycin, obtained in 1943 from a soil organism, earned Waksman the Nobel Prize in 1952.
+
+@historia|pro|personajes/richard-doll-y-austin-bradford-hill/|cáncer de pulmón
+Q: ¿Qué demostraron Richard Doll y Austin Bradford Hill en los años cincuenta?
+= La relación causal entre el tabaco y el cáncer de pulmón
+- Que el asma es contagioso
+- Que la tuberculosis se transmite por el agua
+- Que el radón protege del cáncer
+X: Sus estudios de casos y controles y la cohorte de médicos británicos establecieron que fumar causa cáncer de pulmón.
+q: What did Richard Doll and Austin Bradford Hill show in the 1950s?
+= The causal link between smoking and lung cancer
+- That asthma is contagious
+- That tuberculosis spreads through water
+- That radon protects against cancer
+x: Their case-control studies and the British doctors cohort established that smoking causes lung cancer.
+
+@historia|pro|personajes/colin-sullivan/|CPAP
+Q: ¿Por qué es conocido el médico australiano Colin Sullivan?
+= Por inventar la CPAP nasal para la apnea del sueño (1981)
+- Por descubrir el bacilo de Koch
+- Por realizar el primer trasplante de pulmón
+- Por inventar el pulsioxímetro
+X: Sullivan publicó en 1981 el uso de la CPAP nasal para la apnea obstructiva, que sigue siendo el tratamiento de referencia.
+q: What is the Australian physician Colin Sullivan known for?
+= Inventing nasal CPAP for sleep apnoea (1981)
+- Discovering Koch's bacillus
+- Performing the first lung transplant
+- Inventing the pulse oximeter
+x: Sullivan published the use of nasal CPAP for obstructive apnoea in 1981, which is still the reference treatment.

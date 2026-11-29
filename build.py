@@ -5,7 +5,7 @@ Uso: python3 build.py  ->  escribe la web en dist/
 Contenido en src/es/<sección>/NN-slug.md (cabecera --- clave: valor ---).
 Imágenes: assets/img/<clave>.jpg con sus créditos en src/imagenes.json.
 """
-import html, json, os, re, runpy, shutil
+import html, json, os, re, runpy, shutil, sys
 import markdown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -705,6 +705,8 @@ def main():
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
     open(os.path.join(OUT, "589e117238b418ae64343cbffd9ead88.txt"), "w").write("589e117238b418ae64343cbffd9ead88")  # clave IndexNow
     print(len(urls), "páginas")
+    # Exámenes tipo test (5 preguntas gratuitas + enlace a Medpedia). No quitar: si no, el examen desaparece al regenerar.
+    sys.path.insert(0, os.path.join(ROOT, "tools")); import examenes_post; examenes_post.run(OUT)
 
 
 if __name__ == "__main__":

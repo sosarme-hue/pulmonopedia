@@ -1,0 +1,349 @@
+@diagnostico|est|diagnostico/espirometria/|FEV1
+Q: En la espirometría, ¿qué mide el FEV1?
+= El volumen de aire expulsado en el primer segundo de una espiración forzada
+- El volumen total de aire que cabe en los pulmones
+- La cantidad de oxígeno en la sangre
+- El aire que queda en los pulmones tras espirar
+X: El FEV1 es el volumen espirado en el primer segundo tras una inspiración máxima; junto a la FVC permite detectar la obstrucción bronquial.
+q: In spirometry, what does FEV1 measure?
+= The volume of air blown out in the first second of a forced expiration
+- The total volume of air the lungs can hold
+- The amount of oxygen in the blood
+- The air left in the lungs after breathing out
+x: FEV1 is the volume exhaled in the first second after a maximal breath in; together with FVC it detects airflow obstruction.
+
+@diagnostico|est|diagnostico/como-interpretar-una-espirometria/|obstrucción
+Q: ¿Qué hallazgo espirométrico define una obstrucción al flujo aéreo?
+= Un cociente FEV1/FVC reducido
+- Una FVC aumentada
+- Un FEV1/FVC por encima de lo normal con FVC baja
+- Una saturación de oxígeno baja
+X: La obstrucción se define por un cociente FEV1/FVC bajo (menor de 0,70 o por debajo del límite inferior de la normalidad), como en el asma o la EPOC.
+q: Which spirometry finding defines airflow obstruction?
+= A reduced FEV1/FVC ratio
+- An increased FVC
+- An above-normal FEV1/FVC with low FVC
+- Low oxygen saturation
+x: Obstruction is defined by a low FEV1/FVC ratio (below 0.70 or below the lower limit of normal), as in asthma or COPD.
+
+@diagnostico|pro|diagnostico/como-interpretar-una-espirometria/|restricción
+Q: Una espirometría con FVC baja y cociente FEV1/FVC normal o alto sugiere restricción. ¿Qué prueba la confirma?
+= La medición de la capacidad pulmonar total por pletismografía
+- La prueba broncodilatadora
+- La pulsioximetría
+- El medidor de pico flujo
+X: La espirometría solo sugiere restricción; para confirmarla hay que demostrar una capacidad pulmonar total reducida con pletismografía o dilución de gases.
+q: A spirometry with low FVC and a normal or high FEV1/FVC ratio suggests restriction. Which test confirms it?
+= Measuring total lung capacity by plethysmography
+- The bronchodilator test
+- Pulse oximetry
+- The peak flow meter
+x: Spirometry only suggests restriction; to confirm it you must show a reduced total lung capacity by plethysmography or gas dilution.
+
+@diagnostico|pro|diagnostico/prueba-broncodilatadora/|10 %
+Q: Según los criterios ERS/ATS de 2022, ¿cuándo se considera positiva la prueba broncodilatadora?
+= Cuando el FEV1 o la FVC aumentan más de un 10 % del valor teórico
+- Cuando el FEV1 aumenta al menos 50 ml
+- Cuando la saturación sube un 2 %
+- Cuando el cociente FEV1/FVC baja tras el fármaco
+X: La recomendación ERS/ATS de 2022 expresa la respuesta como cambio superior al 10 % respecto al valor teórico; antes se usaba 12 % y 200 ml sobre el basal, criterio que aún recogen algunas guías.
+q: Under the 2022 ERS/ATS criteria, when is the bronchodilator test positive?
+= When FEV1 or FVC rises by more than 10% of the predicted value
+- When FEV1 rises by at least 50 ml
+- When saturation rises by 2%
+- When the FEV1/FVC ratio falls after the drug
+x: The 2022 ERS/ATS recommendation expresses response as a change above 10% of the predicted value; previously 12% and 200 ml over baseline was used, still quoted in some guidelines.
+
+@diagnostico|pro|diagnostico/capacidad-de-difusion-dlco/|enfisema
+Q: Un paciente con obstrucción tiene una DLCO muy baja. ¿Qué sugiere más?
+= Enfisema
+- Asma bien controlada
+- Hemorragia alveolar
+- Obesidad
+X: En el enfisema se destruyen alvéolos y capilares, por lo que la DLCO baja; en el asma suele ser normal o alta. La hemorragia alveolar aumenta la DLCO.
+q: A patient with obstruction has a very low DLCO. What does this suggest most?
+= Emphysema
+- Well-controlled asthma
+- Alveolar haemorrhage
+- Obesity
+x: Emphysema destroys alveoli and capillaries, so DLCO falls; in asthma it is usually normal or high. Alveolar haemorrhage increases DLCO.
+
+@diagnostico|est|diagnostico/pulsioximetria/|pulsioxímetro
+Q: ¿Qué mide un pulsioxímetro colocado en el dedo?
+= La saturación de oxígeno de la hemoglobina y el pulso
+- La presión arterial de CO2
+- La glucosa en sangre
+- El volumen de aire espirado
+X: El pulsioxímetro estima la SpO2 por la absorción de la luz; no mide el CO2 y puede fallar con mala perfusión, esmalte de uñas o intoxicación por monóxido de carbono.
+q: What does a finger pulse oximeter measure?
+= Haemoglobin oxygen saturation and pulse
+- Arterial CO2 pressure
+- Blood glucose
+- Exhaled air volume
+x: The pulse oximeter estimates SpO2 from light absorption; it does not measure CO2 and can be wrong with poor perfusion, nail polish or carbon monoxide poisoning.
+
+@diagnostico|pro|diagnostico/pulsioximetria/|monóxido de carbono
+Q: En una intoxicación por monóxido de carbono, ¿qué ocurre con la pulsioximetría convencional?
+= Puede dar una saturación falsamente normal
+- Muestra siempre una saturación muy baja
+- No puede encenderse
+- Mide directamente la carboxihemoglobina
+X: El pulsioxímetro convencional confunde la carboxihemoglobina con oxihemoglobina; se necesita una cooximetría para medirla.
+q: In carbon monoxide poisoning, what happens with standard pulse oximetry?
+= It can show a falsely normal saturation
+- It always shows a very low saturation
+- It cannot switch on
+- It measures carboxyhaemoglobin directly
+x: A standard pulse oximeter mistakes carboxyhaemoglobin for oxyhaemoglobin; CO-oximetry is needed to measure it.
+
+@diagnostico|est|diagnostico/gasometria-arterial/|arteria radial
+Q: ¿De dónde se obtiene habitualmente la muestra para una gasometría arterial?
+= De la arteria radial, en la muñeca
+- De una vena del antebrazo
+- Del lóbulo de la oreja con una lanceta, siempre
+- De la arteria carótida
+X: La gasometría arterial se hace casi siempre pinchando la arteria radial; antes se comprueba la circulación colateral de la mano.
+q: Where is the sample for an arterial blood gas usually taken from?
+= The radial artery, at the wrist
+- A vein in the forearm
+- The earlobe with a lancet, always
+- The carotid artery
+x: Arterial blood gases are almost always taken from the radial artery; collateral circulation of the hand is checked first.
+
+@diagnostico|pro|diagnostico/gasometria-arterial/|acidosis respiratoria
+Q: pH 7,28, PaCO2 62 mmHg y bicarbonato 28 mmol/l en un paciente con EPOC agudizada. ¿Qué trastorno es?
+= Acidosis respiratoria aguda (con compensación parcial)
+- Alcalosis metabólica
+- Acidosis metabólica pura
+- Alcalosis respiratoria
+X: pH bajo con CO2 alto indica acidosis respiratoria; el bicarbonato apenas elevado señala que la compensación renal aún no se ha completado.
+q: pH 7.28, PaCO2 62 mmHg and bicarbonate 28 mmol/l in a patient with a COPD exacerbation. What disorder is it?
+= Acute respiratory acidosis (partly compensated)
+- Metabolic alkalosis
+- Pure metabolic acidosis
+- Respiratory alkalosis
+x: Low pH with high CO2 means respiratory acidosis; a barely raised bicarbonate shows renal compensation is not yet complete.
+
+@diagnostico|est|diagnostico/radiografia-de-torax/|radiografía
+Q: ¿Cuál suele ser la primera prueba de imagen ante sospecha de neumonía?
+= La radiografía de tórax
+- La resonancia magnética
+- La PET-TC
+- La gammagrafía ósea
+X: La radiografía de tórax es rápida, barata y suficiente para confirmar la mayoría de las neumonías; la TC se reserva para dudas o complicaciones.
+q: What is usually the first imaging test when pneumonia is suspected?
+= The chest X-ray
+- MRI
+- PET-CT
+- Bone scan
+x: The chest X-ray is quick, cheap and enough to confirm most pneumonias; CT is kept for doubtful cases or complications.
+
+@diagnostico|pro|diagnostico/tc-de-torax/|alta resolución
+Q: ¿Qué técnica es clave para estudiar las enfermedades pulmonares intersticiales?
+= La TC de alta resolución
+- La radiografía lateral de tórax
+- La ecografía abdominal
+- La gammagrafía de perfusión
+X: La TC de alta resolución usa cortes finos que muestran el patrón intersticial (panal, reticulación, vidrio deslustrado) y a menudo permite el diagnóstico sin biopsia.
+q: Which technique is key for studying interstitial lung disease?
+= High-resolution CT
+- Lateral chest X-ray
+- Abdominal ultrasound
+- Perfusion scan
+x: High-resolution CT uses thin slices showing the interstitial pattern (honeycombing, reticulation, ground glass) and often allows diagnosis without biopsy.
+
+@diagnostico|pro|diagnostico/angio-tc-y-gammagrafia-pulmonar/|gammagrafía
+Q: Embarazada con sospecha de embolia pulmonar y radiografía normal. ¿Qué prueba puede preferirse a la angio-TC?
+= La gammagrafía de perfusión
+- La broncoscopia
+- La PET-TC
+- La espirometría
+X: Con radiografía normal, la gammagrafía de perfusión es una alternativa válida que da menos radiación a la mama materna; las guías aceptan ambas opciones.
+q: A pregnant woman with suspected pulmonary embolism and a normal chest X-ray. Which test may be preferred to CT angiography?
+= A perfusion scan
+- Bronchoscopy
+- PET-CT
+- Spirometry
+x: With a normal X-ray, a perfusion scan is a valid alternative that gives less radiation to maternal breast tissue; guidelines accept both options.
+
+@diagnostico|est|diagnostico/broncoscopia/|broncoscopio
+Q: ¿Qué es una broncoscopia?
+= La exploración de la tráquea y los bronquios con un tubo fino con cámara
+- Una radiografía con contraste del pulmón
+- Una prueba de esfuerzo en bicicleta
+- Una ecografía del corazón
+X: El broncoscopio, normalmente flexible, se introduce por la nariz o la boca para ver las vías aéreas, tomar muestras o biopsias y tratar algunas lesiones.
+q: What is a bronchoscopy?
+= Examining the trachea and bronchi with a thin tube with a camera
+- A contrast X-ray of the lung
+- An exercise test on a bike
+- An ultrasound of the heart
+x: The bronchoscope, usually flexible, is passed through the nose or mouth to see the airways, take samples or biopsies, and treat some lesions.
+
+@diagnostico|pro|diagnostico/ebus-y-biopsias-pulmonares/|ganglios
+Q: ¿Para qué se usa principalmente la ecobroncoscopia (EBUS) lineal?
+= Para puncionar ganglios del mediastino y estadificar el cáncer de pulmón
+- Para tratar el neumotórax
+- Para medir la DLCO
+- Para colocar marcapasos
+X: El EBUS lineal permite punción-aspiración en tiempo real de ganglios mediastínicos e hiliares; ha sustituido en gran parte a la mediastinoscopia para estadificar.
+q: What is linear endobronchial ultrasound (EBUS) mainly used for?
+= Sampling mediastinal lymph nodes and staging lung cancer
+- Treating pneumothorax
+- Measuring DLCO
+- Placing pacemakers
+x: Linear EBUS allows real-time needle aspiration of mediastinal and hilar nodes; it has largely replaced mediastinoscopy for staging.
+
+@diagnostico|est|diagnostico/fraccion-exhalada-de-oxido-nitrico/|eosinofílica
+Q: ¿Qué refleja una FeNO (óxido nítrico exhalado) elevada?
+= Inflamación eosinofílica (tipo 2) de las vías respiratorias
+- Una infección bacteriana
+- Una fibrosis pulmonar
+- Un déficit de oxígeno en sangre
+X: La FeNO alta indica inflamación tipo 2, típica del asma alérgica o eosinofílica, y ayuda a predecir la respuesta a los corticoides inhalados.
+q: What does a high FeNO (exhaled nitric oxide) reflect?
+= Eosinophilic (type 2) airway inflammation
+- A bacterial infection
+- Pulmonary fibrosis
+- Low blood oxygen
+x: High FeNO indicates type 2 inflammation, typical of allergic or eosinophilic asthma, and helps predict response to inhaled corticosteroids.
+
+@diagnostico|pro|diagnostico/pruebas-de-provocacion-bronquial/|metacolina
+Q: Sospecha de asma con espirometría y prueba broncodilatadora normales. ¿Qué prueba ayuda a confirmarla?
+= La prueba de provocación bronquial con metacolina
+- La TC de tórax
+- La gasometría arterial
+- La prueba de la marcha de 6 minutos
+X: Una provocación con metacolina negativa hace muy improbable el asma; si es positiva, demuestra hiperrespuesta bronquial compatible.
+q: Suspected asthma with normal spirometry and bronchodilator test. Which test helps confirm it?
+= Bronchial challenge with methacholine
+- Chest CT
+- Arterial blood gas
+- The 6-minute walk test
+x: A negative methacholine challenge makes asthma very unlikely; a positive one shows bronchial hyperresponsiveness consistent with asthma.
+
+@diagnostico|est|diagnostico/prueba-de-la-marcha-de-6-minutos/|metros
+Q: ¿Qué se mide en la prueba de la marcha de 6 minutos?
+= Los metros recorridos caminando y la saturación durante la prueba
+- El tiempo que se tarda en subir 6 pisos
+- La fuerza de los músculos de las piernas
+- La FEV1 tras caminar
+X: Es una prueba sencilla de capacidad de ejercicio; la distancia y la desaturación tienen valor pronóstico en EPOC, fibrosis o hipertensión pulmonar.
+q: What is measured in the 6-minute walk test?
+= The metres walked and saturation during the test
+- The time taken to climb 6 floors
+- Leg muscle strength
+- FEV1 after walking
+x: It is a simple exercise capacity test; distance and desaturation have prognostic value in COPD, fibrosis or pulmonary hypertension.
+
+@diagnostico|est|diagnostico/polisomnografia-y-poligrafia/|polisomnografía
+Q: ¿Cuál es la prueba de referencia para diagnosticar la apnea del sueño?
+= La polisomnografía nocturna
+- La espirometría
+- La radiografía de cuello
+- El electrocardiograma de 24 horas
+X: La polisomnografía registra respiración, oxígeno y sueño (con electroencefalograma); la poligrafía respiratoria domiciliaria es una alternativa válida en casos de alta sospecha.
+q: What is the reference test for diagnosing sleep apnoea?
+= Overnight polysomnography
+- Spirometry
+- Neck X-ray
+- 24-hour ECG
+x: Polysomnography records breathing, oxygen and sleep (with EEG); home respiratory polygraphy is a valid alternative when suspicion is high.
+
+@diagnostico|pro|diagnostico/pruebas-de-tuberculosis/|IGRA
+Q: ¿Qué ventaja tienen los IGRA frente a la prueba de Mantoux?
+= No dan falsos positivos por la vacuna BCG
+- Distinguen la infección latente de la tuberculosis activa
+- Son positivos a las pocas horas de la infección
+- No necesitan sangre
+X: Los IGRA usan antígenos ausentes en la BCG; sin embargo, igual que el Mantoux, no distinguen infección latente de enfermedad activa.
+q: What advantage do IGRAs have over the Mantoux test?
+= They give no false positives from BCG vaccination
+- They distinguish latent infection from active TB
+- They turn positive within hours of infection
+- They need no blood
+x: IGRAs use antigens absent from BCG; however, like Mantoux, they do not distinguish latent infection from active disease.
+
+@diagnostico|pro|diagnostico/toracocentesis-y-biopsia-pleural/|Light
+Q: ¿Qué criterios se usan para distinguir un derrame pleural exudado de un trasudado?
+= Los criterios de Light
+- Los criterios de Wells
+- Los criterios de Duke
+- La escala CURB-65
+X: Los criterios de Light comparan proteínas y LDH del líquido con las del suero; basta uno positivo para considerar exudado.
+q: Which criteria are used to tell a pleural exudate from a transudate?
+= Light's criteria
+- Wells criteria
+- Duke criteria
+- The CURB-65 score
+x: Light's criteria compare fluid protein and LDH with serum values; one positive criterion is enough to call it an exudate.
+
+@diagnostico|pro|diagnostico/cateterismo-cardiaco-derecho/|20 mmHg
+Q: ¿Qué presión arterial pulmonar media define hoy la hipertensión pulmonar en el cateterismo derecho?
+= Mayor de 20 mmHg en reposo
+- Mayor de 40 mmHg en reposo
+- Mayor de 10 mmHg en reposo
+- Mayor de 30 mmHg con el ejercicio
+X: Las guías ESC/ERS de 2022 bajaron el umbral de 25 a más de 20 mmHg de presión media en reposo, medida por cateterismo derecho.
+q: Which mean pulmonary arterial pressure now defines pulmonary hypertension at right heart catheterisation?
+= Above 20 mmHg at rest
+- Above 40 mmHg at rest
+- Above 10 mmHg at rest
+- Above 30 mmHg on exercise
+x: The 2022 ESC/ERS guidelines lowered the threshold from 25 to above 20 mmHg mean pressure at rest, measured by right heart catheterisation.
+
+@diagnostico|pro|diagnostico/ecografia-toracica/|derrame
+Q: ¿Para qué es especialmente útil la ecografía torácica a pie de cama?
+= Para detectar derrame pleural y guiar su punción
+- Para medir el FEV1
+- Para ver el interior de los bronquios
+- Para estudiar los ganglios del mediastino posterior con detalle
+X: La ecografía detecta pequeños derrames mejor que la radiografía y aumenta la seguridad de la toracocentesis; también ayuda en neumotórax y edema.
+q: What is bedside chest ultrasound especially useful for?
+= Detecting pleural effusion and guiding its drainage
+- Measuring FEV1
+- Seeing inside the bronchi
+- Studying posterior mediastinal nodes in detail
+x: Ultrasound detects small effusions better than an X-ray and makes thoracentesis safer; it also helps in pneumothorax and oedema.
+
+@diagnostico|est|diagnostico/alfa-1-antitripsina-test-del-sudor-y-genetica/|sudor
+Q: ¿Qué prueba clásica se usa para diagnosticar la fibrosis quística?
+= El test del sudor (cloro en sudor)
+- La prueba de Mantoux
+- La FeNO
+- La DLCO
+X: Un cloro en sudor elevado confirma la fibrosis quística junto con el estudio genético; hoy muchos casos se sospechan por el cribado neonatal.
+q: Which classic test is used to diagnose cystic fibrosis?
+= The sweat test (sweat chloride)
+- The Mantoux test
+- FeNO
+- DLCO
+x: A raised sweat chloride confirms cystic fibrosis together with genetic testing; many cases are now flagged by newborn screening.
+
+@diagnostico|pro|diagnostico/ergoespirometria/|consumo máximo de oxígeno
+Q: ¿Qué parámetro principal ofrece la ergoespirometría?
+= El consumo de oxígeno máximo o pico
+- La DLCO en reposo
+- La resistencia de las vías aéreas por oscilometría
+- El índice de apnea-hipopnea
+X: La prueba de esfuerzo cardiopulmonar mide gases espirados durante el ejercicio y da el consumo de oxígeno pico, útil para valorar disnea y riesgo quirúrgico.
+q: What is the main parameter provided by cardiopulmonary exercise testing?
+= Maximal or peak oxygen uptake
+- Resting DLCO
+- Airway resistance by oscillometry
+- The apnoea-hypopnoea index
+x: Cardiopulmonary exercise testing measures exhaled gases during exercise and gives peak oxygen uptake, useful to assess breathlessness and surgical risk.
+
+@diagnostico|pro|diagnostico/volumenes-pulmonares-y-pletismografia/|volumen residual
+Q: ¿Qué volumen pulmonar no puede medirse con la espirometría simple?
+= El volumen residual
+- La capacidad vital forzada
+- El FEV1
+- El volumen corriente
+X: El volumen residual es el aire que queda tras espirar al máximo; solo puede medirse por pletismografía, dilución de helio o lavado de nitrógeno.
+q: Which lung volume cannot be measured with simple spirometry?
+= Residual volume
+- Forced vital capacity
+- FEV1
+- Tidal volume
+x: Residual volume is the air left after maximal expiration; it can only be measured by plethysmography, helium dilution or nitrogen washout.

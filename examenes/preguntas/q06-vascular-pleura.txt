@@ -1,0 +1,279 @@
+@vascular|est|enfermedades/tromboembolismo-pulmonar/|piernas
+Q: ¿De dónde procede con más frecuencia el coágulo que causa una embolia pulmonar?
+= De las venas profundas de las piernas
+- De las arterias del cerebro
+- Del ventrículo izquierdo siempre
+- De las venas del brazo en todos los casos
+X: La mayoría de las embolias pulmonares proceden de una trombosis venosa profunda de las piernas o la pelvis.
+q: Where does the clot causing a pulmonary embolism most often come from?
+= The deep veins of the legs
+- The arteries of the brain
+- Always the left ventricle
+- The arm veins in every case
+x: Most pulmonary emboli come from deep vein thrombosis in the legs or pelvis.
+
+@vascular|pro|enfermedades/tromboembolismo-pulmonar/|dímero D
+Q: ¿Para qué sirve el dímero D en la sospecha de embolia pulmonar?
+= Para descartarla cuando la probabilidad clínica es baja o intermedia y el resultado es normal
+- Para confirmarla siempre que esté elevado
+- Para decidir la dosis de anticoagulante
+- Para localizar el émbolo
+X: El dímero D es muy sensible pero poco específico: normal, descarta la embolia en probabilidad no alta; elevado, obliga a hacer pruebas de imagen.
+q: What is D-dimer used for when pulmonary embolism is suspected?
+= To rule it out when clinical probability is low or intermediate and the result is normal
+- To confirm it whenever raised
+- To decide the anticoagulant dose
+- To locate the embolus
+x: D-dimer is very sensitive but not specific: normal, it rules out embolism when probability is not high; raised, imaging is needed.
+
+@vascular|pro|valores-normales/escalas-pronosticas-respiratorias/|Wells
+Q: ¿Qué escala estima la probabilidad clínica de embolia pulmonar antes de pedir pruebas?
+= La escala de Wells
+- La escala BODE
+- La escala CURB-65
+- La escala GAP
+X: La escala de Wells (o la de Ginebra) clasifica la probabilidad; con ella se decide si usar el dímero D o ir directo a la angio-TC.
+q: Which score estimates the clinical probability of pulmonary embolism before ordering tests?
+= The Wells score
+- The BODE index
+- The CURB-65 score
+- The GAP index
+x: The Wells (or Geneva) score grades probability; it decides whether to use D-dimer or go straight to CT angiography.
+
+@vascular|pro|valores-normales/escalas-pronosticas-respiratorias/|PESI
+Q: ¿Qué escala ayuda a identificar embolias pulmonares de bajo riesgo que pueden tratarse en casa?
+= PESI o su versión simplificada (sPESI)
+- Escala de Glasgow
+- Escala de Epworth
+- Escala mMRC
+X: Un sPESI de 0 indica bajo riesgo de mortalidad a 30 días; junto a otros criterios permite el alta precoz con anticoagulación oral.
+q: Which score helps identify low-risk pulmonary emboli that can be treated at home?
+= PESI or its simplified version (sPESI)
+- Glasgow scale
+- Epworth scale
+- mMRC scale
+x: An sPESI of 0 indicates low 30-day mortality risk; with other criteria it allows early discharge on oral anticoagulation.
+
+@vascular|pro|farmacos/anticoagulantes-en-la-embolia-pulmonar/|trombólisis
+Q: ¿Qué embolia pulmonar es indicación clara de trombólisis sistémica?
+= La de alto riesgo, con shock o hipotensión mantenida
+- Cualquier embolia subsegmentaria
+- Toda embolia en mayores de 65 años
+- La de bajo riesgo con sPESI de 0
+X: La trombólisis se reserva para la embolia con inestabilidad hemodinámica, por su riesgo de hemorragia grave; en riesgo intermedio se vigila y se reserva como rescate.
+q: Which pulmonary embolism is a clear indication for systemic thrombolysis?
+= High-risk embolism with shock or sustained hypotension
+- Any subsegmental embolism
+- All embolism in over-65s
+- Low-risk embolism with sPESI of 0
+x: Thrombolysis is reserved for embolism with haemodynamic instability, because of its major bleeding risk; in intermediate risk, patients are monitored and it is kept as rescue.
+
+@vascular|pro|farmacos/anticoagulantes-en-la-embolia-pulmonar/|3 meses
+Q: ¿Cuánto dura como mínimo la anticoagulación tras una embolia pulmonar?
+= Al menos 3 meses
+- Una semana
+- 10 días
+- Solo mientras dure el ingreso
+X: Todos los pacientes reciben al menos 3 meses; si la causa no fue un factor transitorio, se valora prolongarla indefinidamente según el riesgo de sangrado.
+q: What is the minimum duration of anticoagulation after a pulmonary embolism?
+= At least 3 months
+- One week
+- 10 days
+- Only during the hospital stay
+x: All patients receive at least 3 months; if the cause was not a transient factor, extended treatment is considered according to bleeding risk.
+
+@vascular|pro|enfermedades/hipertension-pulmonar/|grupos
+Q: ¿Cuál es la causa más frecuente de hipertensión pulmonar?
+= Las enfermedades del corazón izquierdo (grupo 2)
+- La hipertensión arterial pulmonar idiopática (grupo 1)
+- La tromboembólica crónica (grupo 4)
+- Las causas multifactoriales (grupo 5)
+X: La mayoría de las hipertensiones pulmonares se deben a cardiopatía izquierda o a enfermedad pulmonar e hipoxia (grupos 2 y 3); la arterial pulmonar idiopática es rara.
+q: What is the most common cause of pulmonary hypertension?
+= Left heart disease (group 2)
+- Idiopathic pulmonary arterial hypertension (group 1)
+- Chronic thromboembolic (group 4)
+- Multifactorial causes (group 5)
+x: Most pulmonary hypertension is due to left heart disease or lung disease and hypoxia (groups 2 and 3); idiopathic pulmonary arterial hypertension is rare.
+
+@vascular|pro|farmacos/farmacos-de-la-hipertension-pulmonar/|endotelina
+Q: ¿A qué grupo farmacológico pertenecen el bosentán, el ambrisentán y el macitentán?
+= Antagonistas de los receptores de la endotelina
+- Inhibidores de la fosfodiesterasa 5
+- Prostanoides
+- Estimuladores de la guanilato ciclasa soluble
+X: Bloquean la endotelina, potente vasoconstrictor; se combinan a menudo con inhibidores de la PDE5 (sildenafilo, tadalafilo) en la hipertensión arterial pulmonar.
+q: Which drug class do bosentan, ambrisentan and macitentan belong to?
+= Endothelin receptor antagonists
+- Phosphodiesterase-5 inhibitors
+- Prostanoids
+- Soluble guanylate cyclase stimulators
+x: They block endothelin, a powerful vasoconstrictor; they are often combined with PDE5 inhibitors (sildenafil, tadalafil) in pulmonary arterial hypertension.
+
+@vascular|pro|novedades/sotatercept-y-la-hipertension-pulmonar/|activina
+Q: ¿Sobre qué vía actúa el sotatercept en la hipertensión arterial pulmonar?
+= Sobre la señalización de la activina, reequilibrando la vía BMPR2
+- Sobre los receptores de la endotelina
+- Sobre la fosfodiesterasa 5
+- Sobre los canales de calcio
+X: El sotatercept es una proteína de fusión que atrapa ligandos de la activina; es el primer fármaco que actúa sobre la remodelación vascular y no solo sobre el tono.
+q: Which pathway does sotatercept act on in pulmonary arterial hypertension?
+= Activin signalling, rebalancing the BMPR2 pathway
+- Endothelin receptors
+- Phosphodiesterase 5
+- Calcium channels
+x: Sotatercept is a fusion protein that traps activin ligands; it is the first drug to act on vascular remodelling rather than only on tone.
+
+@vascular|pro|enfermedades/hipertension-pulmonar-tromboembolica-cronica/|endarterectomía
+Q: ¿Cuál es el tratamiento de elección, potencialmente curativo, de la hipertensión pulmonar tromboembólica crónica operable?
+= La endarterectomía pulmonar
+- La lobectomía
+- El trasplante cardiaco
+- La pleurodesis
+X: La endarterectomía extrae el material trombótico organizado de las arterias pulmonares; si no es operable, se usan angioplastia con balón y riociguat.
+q: What is the treatment of choice, potentially curative, for operable chronic thromboembolic pulmonary hypertension?
+= Pulmonary endarterectomy
+- Lobectomy
+- Heart transplant
+- Pleurodesis
+x: Endarterectomy removes organised thrombotic material from the pulmonary arteries; if inoperable, balloon angioplasty and riociguat are used.
+
+@vascular|pro|diagnostico/angio-tc-y-gammagrafia-pulmonar/|tromboembólica crónica
+Q: ¿Qué prueba se recomienda para cribar la hipertensión pulmonar tromboembólica crónica, por su alta sensibilidad?
+= La gammagrafía de ventilación-perfusión
+- La espirometría
+- La radiografía simple
+- La FeNO
+X: Una gammagrafía V/Q normal prácticamente descarta la hipertensión pulmonar tromboembólica crónica; es más sensible que la angio-TC para este fin.
+q: Which test is recommended to screen for chronic thromboembolic pulmonary hypertension, because of its high sensitivity?
+= The ventilation-perfusion scan
+- Spirometry
+- Plain X-ray
+- FeNO
+x: A normal V/Q scan practically rules out chronic thromboembolic pulmonary hypertension; it is more sensitive than CT angiography for this purpose.
+
+@vascular|est|enfermedades/neumotorax/|neumotórax
+Q: ¿Qué es un neumotórax?
+= La entrada de aire en el espacio pleural, que colapsa total o parcialmente el pulmón
+- La inflamación de los bronquios
+- Un coágulo en la arteria pulmonar
+- Líquido en los alvéolos
+X: El neumotórax produce dolor torácico brusco y disnea; el espontáneo primario es típico de varones jóvenes, altos y delgados, sobre todo fumadores.
+q: What is a pneumothorax?
+= Air entering the pleural space, collapsing the lung fully or partly
+- Inflammation of the bronchi
+- A clot in the pulmonary artery
+- Fluid in the alveoli
+x: Pneumothorax causes sudden chest pain and breathlessness; primary spontaneous pneumothorax is typical in tall, thin young men, especially smokers.
+
+@vascular|pro|enfermedades/neumotorax/|a tensión
+Q: Neumotórax con hipotensión, desviación traqueal e ingurgitación yugular. ¿Qué hay que hacer de inmediato?
+= Descomprimir con aguja o toracostomía sin esperar a la radiografía
+- Pedir una TC de tórax antes de actuar
+- Dar oxígeno y esperar 24 horas
+- Iniciar anticoagulación
+X: El neumotórax a tensión es una urgencia vital; el diagnóstico es clínico y la descompresión no debe retrasarse por pruebas de imagen.
+q: Pneumothorax with hypotension, tracheal deviation and distended neck veins. What must be done immediately?
+= Needle decompression or thoracostomy without waiting for an X-ray
+- Order a chest CT before acting
+- Give oxygen and wait 24 hours
+- Start anticoagulation
+x: Tension pneumothorax is life-threatening; diagnosis is clinical and decompression must not be delayed by imaging.
+
+@vascular|pro|guias-de-actuacion/neumotorax/|conservador
+Q: Según las guías actuales, ¿cuál puede ser una opción en un neumotórax espontáneo primario con pocos síntomas, aunque sea grande?
+= El tratamiento conservador con observación
+- La cirugía urgente siempre
+- La pleurodesis química inmediata
+- La intubación
+X: Ensayos recientes muestran que el tratamiento conservador es seguro en pacientes estables y poco sintomáticos, con menos recurrencias que el drenaje.
+q: According to current guidelines, what can be an option in primary spontaneous pneumothorax with few symptoms, even if large?
+= Conservative management with observation
+- Urgent surgery always
+- Immediate chemical pleurodesis
+- Intubation
+x: Recent trials show conservative management is safe in stable, minimally symptomatic patients, with fewer recurrences than drainage.
+
+@vascular|est|enfermedades/derrame-pleural/|insuficiencia cardiaca
+Q: ¿Cuál es la causa más frecuente de derrame pleural?
+= La insuficiencia cardiaca
+- El mesotelioma
+- La tuberculosis
+- La embolia pulmonar
+X: La insuficiencia cardiaca causa trasudados, normalmente bilaterales; entre los exudados predominan la neumonía (paraneumónico) y el cáncer.
+q: What is the most common cause of pleural effusion?
+= Heart failure
+- Mesothelioma
+- Tuberculosis
+- Pulmonary embolism
+x: Heart failure causes transudates, usually bilateral; among exudates, pneumonia (parapneumonic) and cancer predominate.
+
+@vascular|pro|guias-de-actuacion/derrame-pleural/|pH
+Q: En un derrame paraneumónico, ¿qué dato del líquido indica que hay que drenarlo?
+= pH menor de 7,2 (o pus o gérmenes en el Gram)
+- pH mayor de 7,6
+- Glucosa normal y líquido claro
+- Proteínas bajas
+X: Un pH bajo, glucosa baja, pus o gérmenes indican derrame complicado o empiema, que requieren drenaje torácico.
+q: In a parapneumonic effusion, which fluid finding indicates the need for drainage?
+= pH below 7.2 (or pus or organisms on Gram stain)
+- pH above 7.6
+- Normal glucose and clear fluid
+- Low protein
+x: Low pH, low glucose, pus or organisms indicate a complicated effusion or empyema, which need chest drainage.
+
+@vascular|pro|enfermedades/derrame-pleural/|adenosina desaminasa
+Q: ¿Qué marcador del líquido pleural orienta a tuberculosis pleural, sobre todo con predominio linfocítico?
+= La adenosina desaminasa (ADA) elevada
+- La amilasa elevada
+- Los triglicéridos elevados
+- La glucosa muy alta
+X: Un ADA alto en un exudado linfocítico es muy sugestivo de tuberculosis pleural en zonas de prevalencia media como España.
+q: Which pleural fluid marker points to pleural tuberculosis, especially with lymphocyte predominance?
+= Raised adenosine deaminase (ADA)
+- Raised amylase
+- Raised triglycerides
+- Very high glucose
+x: A high ADA in a lymphocytic exudate strongly suggests pleural tuberculosis in medium-prevalence areas like Spain.
+
+@vascular|pro|tratamientos/drenaje-toracico-y-pleurodesis/|catéter pleural tunelizado
+Q: Derrame pleural maligno recidivante con pulmón atrapado que no se reexpande. ¿Qué opción es preferible?
+= Un catéter pleural tunelizado
+- Pleurodesis con talco
+- Toracocentesis diaria indefinida
+- Nada, porque no tiene tratamiento
+X: Si el pulmón no se reexpande, la pleurodesis fracasa; el catéter tunelizado permite drenar en casa y alivia la disnea.
+q: Recurrent malignant pleural effusion with a trapped lung that does not re-expand. Which option is preferable?
+= A tunnelled pleural catheter
+- Talc pleurodesis
+- Indefinite daily thoracentesis
+- Nothing, because it cannot be treated
+x: If the lung does not re-expand, pleurodesis fails; the tunnelled catheter allows drainage at home and relieves breathlessness.
+
+@vascular|pro|enfermedades/quilotorax-hemotorax-y-fibrotorax/|triglicéridos
+Q: ¿Qué hallazgo en el líquido pleural confirma un quilotórax?
+= Triglicéridos mayores de 110 mg/dl
+- ADA elevada
+- Hematocrito mayor del 50 % del sanguíneo
+- pH menor de 7
+X: El quilotórax contiene linfa rica en grasas: líquido lechoso con triglicéridos altos (y quilomicrones). Suele deberse a traumatismo del conducto torácico o a linfomas.
+q: Which pleural fluid finding confirms a chylothorax?
+= Triglycerides above 110 mg/dl
+- Raised ADA
+- Haematocrit over 50% of blood's
+- pH below 7
+x: Chylothorax contains fat-rich lymph: milky fluid with high triglycerides (and chylomicrons). It is usually due to thoracic duct trauma or lymphoma.
+
+@vascular|pro|enfermedades/mesotelioma-pleural/|amianto
+Q: ¿Cuál es el principal factor de riesgo del mesotelioma pleural?
+= La exposición al amianto
+- El tabaco
+- El consumo de alcohol
+- La infección por VPH
+X: La mayoría de los mesoteliomas se deben al amianto, con una latencia de décadas; el tabaco, curiosamente, no aumenta el riesgo de mesotelioma.
+q: What is the main risk factor for pleural mesothelioma?
+= Asbestos exposure
+- Smoking
+- Alcohol
+- HPV infection
+x: Most mesotheliomas are due to asbestos, with a latency of decades; smoking, interestingly, does not increase mesothelioma risk.

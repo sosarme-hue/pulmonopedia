@@ -1,0 +1,363 @@
+@infecciones|est|enfermedades/neumonia-adquirida-en-la-comunidad/|neumococo
+Q: ¿Cuál es la bacteria que causa con más frecuencia la neumonía adquirida en la comunidad?
+= Streptococcus pneumoniae (neumococo)
+- Escherichia coli
+- Staphylococcus epidermidis
+- Clostridium difficile
+X: El neumococo sigue siendo la primera causa bacteriana de neumonía comunitaria; por eso se recomienda la vacuna a mayores y personas de riesgo.
+q: Which bacterium most often causes community-acquired pneumonia?
+= Streptococcus pneumoniae (pneumococcus)
+- Escherichia coli
+- Staphylococcus epidermidis
+- Clostridium difficile
+x: Pneumococcus remains the leading bacterial cause of community-acquired pneumonia, which is why the vaccine is recommended for older and at-risk people.
+
+@infecciones|est|valores-normales/escalas-pronosticas-respiratorias/|CURB-65
+Q: ¿Qué escala se usa para valorar la gravedad de una neumonía y decidir si ingresar?
+= CURB-65
+- Escala de Wells
+- Escala de Epworth
+- Escala de Fagerström
+X: CURB-65 puntúa confusión, urea, frecuencia respiratoria, presión arterial y edad de 65 o más; con 0-1 puntos suele poder tratarse en casa.
+q: Which score is used to assess pneumonia severity and decide on admission?
+= CURB-65
+- Wells score
+- Epworth scale
+- Fagerström test
+x: CURB-65 scores confusion, urea, respiratory rate, blood pressure and age 65 or over; with 0-1 points it can usually be treated at home.
+
+@infecciones|pro|valores-normales/escalas-pronosticas-respiratorias/|urea
+Q: ¿Qué letra «U» representa en la escala CURB-65?
+= Urea elevada en sangre
+- Uso de oxígeno
+- Úlcera previa
+- Uremia por insuficiencia cardiaca únicamente
+X: La U corresponde a una urea elevada (más de 7 mmol/l, unos 42 mg/dl). La versión CRB-65 la omite para usarla en atención primaria.
+q: What does the letter "U" stand for in the CURB-65 score?
+= Raised blood urea
+- Use of oxygen
+- Previous ulcer
+- Uraemia from heart failure only
+x: U stands for raised urea (above 7 mmol/l). The CRB-65 version leaves it out for use in primary care.
+
+@infecciones|pro|guias-de-actuacion/neumonia-adquirida-en-la-comunidad/|amoxicilina
+Q: Adulto sano con neumonía comunitaria leve tratada en casa en España. ¿Qué antibiótico es una opción de primera línea habitual?
+= Amoxicilina a dosis altas
+- Vancomicina
+- Meropenem
+- Fluconazol
+X: La amoxicilina a dosis altas cubre bien el neumococo; según el caso puede añadirse un macrólido o usarse una alternativa en alérgicos.
+q: Healthy adult with mild community-acquired pneumonia treated at home in Spain. Which antibiotic is a usual first-line option?
+= High-dose amoxicillin
+- Vancomycin
+- Meropenem
+- Fluconazole
+x: High-dose amoxicillin covers pneumococcus well; depending on the case a macrolide can be added or an alternative used in allergic patients.
+
+@infecciones|pro|enfermedades/legionella-y-neumonias-atipicas/|orina
+Q: ¿Qué prueba rápida es útil para diagnosticar la neumonía por Legionella?
+= El antígeno de Legionella en orina
+- La prueba de Mantoux
+- El test del sudor
+- La FeNO
+X: El antígeno urinario detecta el serogrupo 1 de Legionella pneumophila, responsable de la mayoría de los casos; no descarta otros serogrupos.
+q: Which rapid test is useful to diagnose Legionella pneumonia?
+= The Legionella urinary antigen
+- The Mantoux test
+- The sweat test
+- FeNO
+x: The urinary antigen detects Legionella pneumophila serogroup 1, responsible for most cases; it does not rule out other serogroups.
+
+@infecciones|pro|enfermedades/legionella-y-neumonias-atipicas/|betalactámicos
+Q: ¿Por qué no sirven las penicilinas frente a Mycoplasma pneumoniae?
+= Porque carece de pared celular, diana de los betalactámicos
+- Porque es un virus
+- Porque vive solo en el agua
+- Porque es un hongo
+X: Mycoplasma no tiene pared celular, de modo que los betalactámicos no actúan; se trata con macrólidos, tetraciclinas o quinolonas.
+q: Why do penicillins not work against Mycoplasma pneumoniae?
+= Because it lacks a cell wall, the target of beta-lactams
+- Because it is a virus
+- Because it only lives in water
+- Because it is a fungus
+x: Mycoplasma has no cell wall, so beta-lactams do not work; it is treated with macrolides, tetracyclines or quinolones.
+
+@infecciones|pro|enfermedades/neumonia-nosocomial-y-asociada-a-ventilacion/|48 horas
+Q: ¿Desde cuándo se considera nosocomial una neumonía en un paciente ingresado?
+= Si aparece 48 horas o más después del ingreso
+- Si aparece en las primeras 6 horas
+- Solo si el paciente está intubado
+- Solo si aparece tras el alta
+X: La neumonía nosocomial aparece a partir de las 48 horas del ingreso; la asociada a ventilación mecánica, tras 48 horas de intubación. Implica otros gérmenes y antibióticos.
+q: From when is pneumonia in an admitted patient considered hospital-acquired?
+= If it appears 48 hours or more after admission
+- If it appears in the first 6 hours
+- Only if the patient is intubated
+- Only if it appears after discharge
+x: Hospital-acquired pneumonia appears from 48 hours after admission; ventilator-associated pneumonia after 48 hours of intubation. It involves other germs and antibiotics.
+
+@infecciones|pro|enfermedades/neumonia-por-aspiracion-y-disfagia/|disfagia
+Q: ¿Qué factor predispone con más fuerza a la neumonía por aspiración en personas mayores?
+= La disfagia (dificultad para tragar)
+- La miopía
+- La hipertensión arterial bien controlada
+- La artrosis de rodilla
+X: La disfagia tras un ictus, en demencias o enfermedades neurológicas permite que pasen saliva o alimento a la vía aérea; su detección y adaptación de la dieta previenen neumonías.
+q: Which factor most strongly predisposes older people to aspiration pneumonia?
+= Dysphagia (difficulty swallowing)
+- Short-sightedness
+- Well-controlled high blood pressure
+- Knee osteoarthritis
+x: Dysphagia after stroke, in dementia or neurological disease lets saliva or food enter the airway; detecting it and adapting the diet prevents pneumonia.
+
+@infecciones|est|enfermedades/tuberculosis/|Mycobacterium tuberculosis
+Q: ¿Qué microorganismo causa la tuberculosis?
+= Mycobacterium tuberculosis
+- Streptococcus pneumoniae
+- Virus de la gripe
+- Aspergillus fumigatus
+X: La tuberculosis la causa Mycobacterium tuberculosis, el bacilo de Koch, que se transmite por el aire al toser o hablar una persona con enfermedad pulmonar activa.
+q: Which organism causes tuberculosis?
+= Mycobacterium tuberculosis
+- Streptococcus pneumoniae
+- Influenza virus
+- Aspergillus fumigatus
+x: Tuberculosis is caused by Mycobacterium tuberculosis, Koch's bacillus, spread through the air when a person with active lung disease coughs or talks.
+
+@infecciones|est|enfermedades/tuberculosis/|latente
+Q: ¿Qué es la infección tuberculosa latente?
+= La presencia del bacilo sin enfermedad ni contagio, con riesgo de activarse en el futuro
+- Una tuberculosis muy contagiosa sin síntomas
+- Una tuberculosis curada que ya no puede volver
+- Una alergia a la vacuna BCG
+X: En la infección latente el sistema inmunitario contiene el bacilo; la persona no contagia, pero puede enfermar más adelante, por eso a veces se trata de forma preventiva.
+q: What is latent tuberculosis infection?
+= Carrying the bacillus without disease or infectiousness, with a risk of future activation
+- Highly contagious TB without symptoms
+- Cured TB that can never return
+- An allergy to the BCG vaccine
+x: In latent infection the immune system contains the bacillus; the person is not infectious but may fall ill later, which is why preventive treatment is sometimes given.
+
+@infecciones|pro|guias-de-actuacion/tuberculosis/|6 meses
+Q: ¿Cuál es la pauta estándar para la tuberculosis pulmonar sensible?
+= Isoniazida, rifampicina, pirazinamida y etambutol 2 meses, y luego isoniazida y rifampicina 4 meses (6 meses en total)
+- Amoxicilina durante 10 días
+- Isoniazida sola durante 2 semanas
+- Rifampicina sola durante 1 año
+X: La pauta clásica dura 6 meses con cuatro fármacos en la fase inicial; el tratamiento directamente observado ayuda a la adherencia y evita resistencias.
+q: What is the standard regimen for drug-sensitive pulmonary tuberculosis?
+= Isoniazid, rifampicin, pyrazinamide and ethambutol for 2 months, then isoniazid and rifampicin for 4 months (6 months in all)
+- Amoxicillin for 10 days
+- Isoniazid alone for 2 weeks
+- Rifampicin alone for 1 year
+x: The classic regimen lasts 6 months with four drugs in the initial phase; directly observed therapy aids adherence and prevents resistance.
+
+@infecciones|pro|farmacos/antituberculosos/|neuritis óptica
+Q: ¿Qué efecto adverso característico obliga a vigilar la visión con el etambutol?
+= La neuritis óptica
+- La ototoxicidad
+- La orina de color rojo-naranja
+- La hiperuricemia
+X: El etambutol puede causar neuritis óptica (pérdida de agudeza y de la visión de los colores). La rifampicina tiñe la orina y la pirazinamida eleva el ácido úrico.
+q: Which typical side effect requires monitoring vision with ethambutol?
+= Optic neuritis
+- Ototoxicity
+- Red-orange urine
+- Hyperuricaemia
+x: Ethambutol can cause optic neuritis (loss of acuity and colour vision). Rifampicin colours urine and pyrazinamide raises uric acid.
+
+@infecciones|pro|novedades/tuberculosis-resistente-pautas-cortas/|BPaLM
+Q: ¿Qué pauta corta, de 6 meses, recomienda la OMS para la tuberculosis multirresistente?
+= BPaLM: bedaquilina, pretomanid, linezolid y moxifloxacino
+- Isoniazida y rifampicina durante 6 meses
+- Estreptomicina sola durante 2 años
+- Amoxicilina-clavulánico y claritromicina
+X: La pauta BPaLM, totalmente oral, ha sustituido a los antiguos tratamientos de 18-24 meses con inyectables.
+q: Which short, 6-month regimen does WHO recommend for multidrug-resistant tuberculosis?
+= BPaLM: bedaquiline, pretomanid, linezolid and moxifloxacin
+- Isoniazid and rifampicin for 6 months
+- Streptomycin alone for 2 years
+- Amoxicillin-clavulanate and clarithromycin
+x: The all-oral BPaLM regimen has replaced the old 18-24-month treatments with injectables.
+
+@infecciones|est|enfermedades/gripe/|vacuna
+Q: ¿Cuál es la mejor medida para prevenir la gripe y sus complicaciones en personas de riesgo?
+= La vacunación anual
+- Tomar antibióticos cada invierno
+- Evitar la vitamina C
+- Una única vacuna para toda la vida
+X: El virus cambia cada temporada, por eso la vacuna se actualiza y se pone cada año, sobre todo a mayores, enfermos crónicos, embarazadas y sanitarios.
+q: What is the best way to prevent flu and its complications in at-risk people?
+= Annual vaccination
+- Taking antibiotics every winter
+- Avoiding vitamin C
+- A single vaccine for life
+x: The virus changes each season, so the vaccine is updated and given every year, especially to older people, the chronically ill, pregnant women and health workers.
+
+@infecciones|pro|farmacos/antivirales-y-anticuerpos-respiratorios/|oseltamivir
+Q: ¿Qué antiviral, inhibidor de la neuraminidasa, se usa en la gripe grave o en pacientes de riesgo?
+= Oseltamivir
+- Aciclovir
+- Ribavirina oral de rutina
+- Remdesivir
+X: El oseltamivir es más útil si se empieza en las primeras 48 horas, aunque en pacientes graves u hospitalizados se recomienda iniciarlo aunque haya pasado más tiempo.
+q: Which antiviral, a neuraminidase inhibitor, is used in severe flu or at-risk patients?
+= Oseltamivir
+- Aciclovir
+- Routine oral ribavirin
+- Remdesivir
+x: Oseltamivir works best if started within 48 hours, although in severe or admitted patients it is recommended even later.
+
+@infecciones|est|enfermedades/virus-respiratorio-sincitial-y-bronquiolitis/|bronquiolitis
+Q: ¿Qué virus es la causa más frecuente de bronquiolitis en lactantes?
+= El virus respiratorio sincitial (VRS)
+- El virus del sarampión
+- El virus de la hepatitis B
+- El virus del papiloma humano
+X: El VRS causa la mayoría de las bronquiolitis; hoy se protege a los bebés con el anticuerpo nirsevimab o con la vacuna materna durante el embarazo.
+q: Which virus is the most common cause of bronchiolitis in infants?
+= Respiratory syncytial virus (RSV)
+- Measles virus
+- Hepatitis B virus
+- Human papillomavirus
+x: RSV causes most cases of bronchiolitis; babies are now protected with the antibody nirsevimab or with maternal vaccination in pregnancy.
+
+@infecciones|pro|novedades/vacunas-frente-al-vrs-y-nirsevimab/|nirsevimab
+Q: ¿Qué es el nirsevimab?
+= Un anticuerpo monoclonal de acción prolongada que protege a los lactantes frente al VRS
+- Una vacuna oral contra la tuberculosis
+- Un antiviral para la gripe
+- Un antibiótico para la tos ferina
+X: Una sola dosis de nirsevimab protege toda la temporada y ha reducido de forma drástica los ingresos por bronquiolitis en España.
+q: What is nirsevimab?
+= A long-acting monoclonal antibody that protects infants against RSV
+- An oral tuberculosis vaccine
+- A flu antiviral
+- An antibiotic for whooping cough
+x: A single dose of nirsevimab protects for the whole season and has sharply reduced bronchiolitis admissions in Spain.
+
+@infecciones|est|enfermedades/tos-ferina/|embarazo
+Q: ¿Cómo se protege mejor a los recién nacidos frente a la tos ferina?
+= Vacunando a la madre durante el embarazo
+- Dando antibióticos a todos los bebés al nacer
+- Evitando la lactancia materna
+- Vacunando al bebé el primer día de vida
+X: La vacuna dTpa en el tercer trimestre transfiere anticuerpos al bebé y lo protege en los primeros meses, cuando la tos ferina es más grave.
+q: How are newborns best protected against whooping cough?
+= By vaccinating the mother during pregnancy
+- By giving antibiotics to every baby at birth
+- By avoiding breastfeeding
+- By vaccinating the baby on day one
+x: The Tdap vaccine in the third trimester passes antibodies to the baby and protects it in the first months, when whooping cough is most severe.
+
+@infecciones|pro|enfermedades/aspergilosis-y-micosis-pulmonares/|aspergiloma
+Q: ¿Cómo se llama la «bola de hongos» que crece dentro de una cavidad pulmonar previa?
+= Aspergiloma
+- Granuloma sarcoideo
+- Hamartoma
+- Mesotelioma
+X: El aspergiloma se forma en cavidades residuales (tuberculosis antigua, por ejemplo) y puede causar hemoptisis; se ve en la TC como una masa móvil dentro de la cavidad.
+q: What is the "fungus ball" growing inside an existing lung cavity called?
+= Aspergilloma
+- Sarcoid granuloma
+- Hamartoma
+- Mesothelioma
+x: An aspergilloma forms in residual cavities (old tuberculosis, for example) and can cause haemoptysis; on CT it appears as a mobile mass inside the cavity.
+
+@infecciones|pro|enfermedades/infecciones-pulmonares-en-inmunodeprimidos/|Pneumocystis
+Q: Paciente con VIH y CD4 bajos, con disnea progresiva, hipoxemia y vidrio deslustrado bilateral. ¿Qué infección sospechar primero?
+= Neumonía por Pneumocystis jirovecii
+- Neumonía neumocócica lobar
+- Tuberculosis miliar con cavitación
+- Aspergiloma
+X: La neumonía por Pneumocystis es típica con CD4 menores de 200; se trata con cotrimoxazol (y corticoides si la hipoxemia es importante).
+q: Patient with HIV and low CD4, progressive breathlessness, hypoxaemia and bilateral ground glass. Which infection should be suspected first?
+= Pneumocystis jirovecii pneumonia
+- Lobar pneumococcal pneumonia
+- Miliary tuberculosis with cavitation
+- Aspergilloma
+x: Pneumocystis pneumonia is typical with CD4 below 200; it is treated with co-trimoxazole (and steroids if hypoxaemia is significant).
+
+@infecciones|pro|enfermedades/absceso-pulmonar-y-empiema/|empiema
+Q: ¿Qué es un empiema?
+= Pus en el espacio pleural
+- Aire en el espacio pleural
+- Sangre en el espacio pleural
+- Linfa en el espacio pleural
+X: El empiema necesita drenaje además de antibióticos; a veces se usan fibrinolíticos intrapleurales o cirugía. El aire es neumotórax, la sangre hemotórax y la linfa quilotórax.
+q: What is an empyema?
+= Pus in the pleural space
+- Air in the pleural space
+- Blood in the pleural space
+- Lymph in the pleural space
+x: Empyema needs drainage as well as antibiotics; intrapleural fibrinolytics or surgery are sometimes used. Air is pneumothorax, blood haemothorax and lymph chylothorax.
+
+@infecciones|pro|enfermedades/micobacterias-no-tuberculosas/|avium
+Q: ¿Qué micobacteria no tuberculosa causa con más frecuencia enfermedad pulmonar?
+= El complejo Mycobacterium avium
+- Mycobacterium leprae
+- Mycobacterium bovis BCG
+- Mycobacterium ulcerans
+X: El complejo M. avium afecta sobre todo a personas con bronquiectasias, EPOC o mujeres delgadas mayores; el tratamiento es largo e incluye un macrólido.
+q: Which non-tuberculous mycobacterium most often causes lung disease?
+= Mycobacterium avium complex
+- Mycobacterium leprae
+- Mycobacterium bovis BCG
+- Mycobacterium ulcerans
+x: M. avium complex mainly affects people with bronchiectasis, COPD or thin older women; treatment is long and includes a macrolide.
+
+@infecciones|est|enfermedades/bronquitis-aguda-y-resfriado/|antibióticos
+Q: En una bronquitis aguda en un adulto sano, ¿son necesarios los antibióticos?
+= Normalmente no, porque suele ser vírica y se cura sola
+- Sí, siempre
+- Sí, si la tos dura más de 3 días
+- Sí, si el esputo es amarillento
+X: La bronquitis aguda es casi siempre vírica; la tos puede durar dos o tres semanas. El color del esputo no indica por sí solo infección bacteriana.
+q: In acute bronchitis in a healthy adult, are antibiotics needed?
+= Usually not, because it is usually viral and gets better on its own
+- Yes, always
+- Yes, if the cough lasts more than 3 days
+- Yes, if the sputum is yellowish
+x: Acute bronchitis is almost always viral; the cough may last two or three weeks. Sputum colour alone does not indicate bacterial infection.
+
+@infecciones|pro|enfermedades/covid-19-y-covid-persistente/|dexametasona
+Q: En la COVID-19 grave que necesita oxígeno, ¿qué tratamiento demostró reducir la mortalidad en el estudio RECOVERY?
+= Dexametasona
+- Hidroxicloroquina
+- Ivermectina
+- Azitromicina
+X: La dexametasona redujo la mortalidad en pacientes con oxígeno o ventilación; la hidroxicloroquina, la ivermectina y la azitromicina no mostraron beneficio.
+q: In severe COVID-19 needing oxygen, which treatment reduced mortality in the RECOVERY trial?
+= Dexamethasone
+- Hydroxychloroquine
+- Ivermectin
+- Azithromycin
+x: Dexamethasone reduced mortality in patients on oxygen or ventilation; hydroxychloroquine, ivermectin and azithromycin showed no benefit.
+
+@infecciones|pro|enfermedades/micosis-endemicas/|histoplasmosis
+Q: ¿Qué micosis endémica se asocia a la exposición a excrementos de aves y murciélagos (cuevas, gallineros)?
+= Histoplasmosis
+- Candidiasis
+- Pitiriasis versicolor
+- Tiña
+X: Histoplasma capsulatum vive en suelos ricos en guano; la mayoría de infecciones son leves, pero en inmunodeprimidos puede diseminarse.
+q: Which endemic mycosis is linked to exposure to bird and bat droppings (caves, henhouses)?
+= Histoplasmosis
+- Candidiasis
+- Pityriasis versicolor
+- Ringworm
+x: Histoplasma capsulatum lives in guano-rich soil; most infections are mild, but in immunocompromised people it can spread.
+
+@infecciones|est|tratamientos/vacunas-respiratorias/|neumococo
+Q: ¿Qué vacuna protege frente a la neumonía bacteriana más frecuente?
+= La vacuna antineumocócica
+- La vacuna del tétanos
+- La vacuna de la hepatitis A
+- La vacuna del sarampión
+X: La vacuna antineumocócica conjugada se recomienda a mayores y a personas con enfermedades crónicas respiratorias, cardiacas o inmunodepresión.
+q: Which vaccine protects against the most common bacterial pneumonia?
+= The pneumococcal vaccine
+- The tetanus vaccine
+- The hepatitis A vaccine
+- The measles vaccine
+x: The conjugate pneumococcal vaccine is recommended for older people and those with chronic lung or heart disease or immunosuppression.

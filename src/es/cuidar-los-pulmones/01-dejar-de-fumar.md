@@ -8,6 +8,8 @@ health: si
 grupo: Hábitos
 rel: tratamientos/tratamiento-del-tabaquismo, farmacos/farmacos-para-dejar-de-fumar, guias-de-actuacion/tabaquismo, enfermedades/epoc, enfermedades/cancer-de-pulmon, cuidar-los-pulmones/cigarrillo-electronico-vapeo-y-tabaco-calentado
 ---
+**Importante** Pulmonopedia tiene una sección completa de [deshabituación tabáquica](../../deshabituacion-tabaquica/), con 18 fichas a fondo: [por qué cuesta dejarlo](../../deshabituacion-tabaquica/por-que-cuesta-dejar-de-fumar/), [el plan paso a paso](../../deshabituacion-tabaquica/plan-para-dejar-de-fumar/), [síndrome de abstinencia](../../deshabituacion-tabaquica/sindrome-de-abstinencia/), [vareniclina](../../deshabituacion-tabaquica/vareniclina/), [citisina](../../deshabituacion-tabaquica/citisina/), [parches y chicles](../../deshabituacion-tabaquica/terapia-sustitutiva-con-nicotina/), [recaídas](../../deshabituacion-tabaquica/recaidas/) y [dónde pedir ayuda](../../deshabituacion-tabaquica/donde-pedir-ayuda/).
+
 ## Por qué es lo más importante
 
 El tabaco es la **primera causa evitable de enfermedad respiratoria**. Causa alrededor de **nueve de cada diez casos de [cáncer de pulmón](../../enfermedades/cancer-de-pulmon/)** y es, con diferencia, el principal factor de riesgo de [EPOC](../../enfermedades/epoc/) y de [enfisema](../../enfermedades/enfisema-y-deficit-de-alfa-1-antitripsina/). Además empeora el [asma](../../enfermedades/asma/), multiplica las infecciones respiratorias y retrasa la curación de la [neumonía](../../enfermedades/neumonia-adquirida-en-la-comunidad/) y de la [tuberculosis](../../enfermedades/tuberculosis/).

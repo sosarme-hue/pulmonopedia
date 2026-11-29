@@ -1,0 +1,279 @@
+@fisiologia|est|el-pulmon/alveolos-e-intercambio-de-gases/|alvéolos
+Q: ¿Dónde se produce el intercambio de oxígeno y dióxido de carbono entre el aire y la sangre?
+= En los alvéolos
+- En la tráquea
+- En los bronquios principales
+- En la pleura
+X: Los alvéolos son sacos diminutos rodeados de capilares; su pared, finísima, permite que el oxígeno pase a la sangre y el CO2 salga hacia el aire.
+q: Where does the exchange of oxygen and carbon dioxide between air and blood take place?
+= In the alveoli
+- In the trachea
+- In the main bronchi
+- In the pleura
+x: The alveoli are tiny sacs surrounded by capillaries; their very thin wall lets oxygen pass into the blood and CO2 move out into the air.
+
+@fisiologia|est|el-pulmon/el-diafragma-y-los-musculos-respiratorios/|diafragma
+Q: ¿Cuál es el principal músculo de la inspiración en reposo?
+= El diafragma
+- El esternocleidomastoideo
+- Los abdominales
+- El pectoral mayor
+X: Al contraerse, el diafragma desciende y aumenta el volumen del tórax, lo que hace entrar el aire. Los demás músculos actúan como accesorios cuando la respiración se fuerza.
+q: Which is the main muscle of inspiration at rest?
+= The diaphragm
+- The sternocleidomastoid
+- The abdominal muscles
+- The pectoralis major
+x: When it contracts, the diaphragm moves down and enlarges the chest, drawing air in. The other muscles act as accessory muscles when breathing is forced.
+
+@fisiologia|est|el-pulmon/como-respiramos/|espiración
+Q: En una persona sana en reposo, ¿cómo es la espiración?
+= Pasiva, por la retracción elástica del pulmón y la relajación del diafragma
+- Activa, por contracción de los músculos abdominales
+- Activa, por contracción del diafragma
+- Pasiva, gracias a la contracción de los intercostales externos
+X: En reposo la espiración no requiere esfuerzo: el pulmón, elástico, vuelve a su tamaño al relajarse el diafragma. Solo se hace activa con el ejercicio o en la obstrucción.
+q: In a healthy person at rest, what is expiration like?
+= Passive, from the elastic recoil of the lung and relaxation of the diaphragm
+- Active, through contraction of the abdominal muscles
+- Active, through contraction of the diaphragm
+- Passive, thanks to contraction of the external intercostals
+x: At rest, breathing out needs no effort: the elastic lung returns to its size as the diaphragm relaxes. It only becomes active during exercise or with airway obstruction.
+
+@fisiologia|est|el-pulmon/anatomia-del-aparato-respiratorio/|lóbulos
+Q: ¿Cuántos lóbulos tiene normalmente el pulmón derecho?
+= Tres
+- Dos
+- Cuatro
+- Cinco
+X: El pulmón derecho tiene tres lóbulos (superior, medio e inferior) y el izquierdo dos, porque deja sitio al corazón (la língula hace las veces de lóbulo medio).
+q: How many lobes does the right lung normally have?
+= Three
+- Two
+- Four
+- Five
+x: The right lung has three lobes (upper, middle and lower) and the left has two, leaving room for the heart (the lingula plays the role of a middle lobe).
+
+@fisiologia|est|el-pulmon/las-defensas-del-pulmon/|cilios
+Q: ¿Qué mecanismo arrastra el moco y las partículas atrapadas hacia la garganta?
+= El batido de los cilios del epitelio bronquial
+- La contracción del músculo liso bronquial
+- La difusión a través de los alvéolos
+- La acción del surfactante en la tráquea
+X: Los cilios forman una «escalera mecánica» mucociliar que sube el moco hacia la faringe, donde se traga o se expulsa con la tos.
+q: Which mechanism moves mucus and trapped particles up towards the throat?
+= The beating of cilia on the bronchial lining
+- Contraction of bronchial smooth muscle
+- Diffusion across the alveoli
+- The action of surfactant in the trachea
+x: The cilia form a mucociliary "escalator" that carries mucus up to the pharynx, where it is swallowed or coughed out.
+
+@fisiologia|est|el-pulmon/el-pulmon-del-feto-y-del-recien-nacido/|surfactante
+Q: ¿Qué sustancia reduce la tensión superficial de los alvéolos y evita que se colapsen?
+= El surfactante pulmonar
+- La mucina bronquial
+- La hemoglobina
+- La alfa-1 antitripsina
+X: El surfactante, producido por los neumocitos tipo II, mantiene abiertos los alvéolos. Su falta en el prematuro causa el síndrome de dificultad respiratoria del recién nacido.
+q: Which substance lowers surface tension in the alveoli and stops them collapsing?
+= Pulmonary surfactant
+- Bronchial mucin
+- Haemoglobin
+- Alpha-1 antitrypsin
+x: Surfactant, made by type II pneumocytes, keeps the alveoli open. Its lack in premature babies causes neonatal respiratory distress syndrome.
+
+@fisiologia|est|el-pulmon/el-control-de-la-respiracion/|tronco
+Q: ¿Dónde se encuentran los centros que generan el ritmo automático de la respiración?
+= En el tronco del encéfalo
+- En la corteza frontal
+- En el cerebelo
+- En la médula espinal lumbar
+X: Los centros respiratorios del bulbo y la protuberancia generan el ritmo de forma automática; la corteza solo permite modificarlo voluntariamente.
+q: Where are the centres that generate the automatic rhythm of breathing?
+= In the brainstem
+- In the frontal cortex
+- In the cerebellum
+- In the lumbar spinal cord
+x: The respiratory centres in the medulla and pons generate the rhythm automatically; the cortex only lets us change it voluntarily.
+
+@fisiologia|est|el-pulmon/el-control-de-la-respiracion/|CO2
+Q: En una persona sana, ¿cuál es el principal estímulo químico que regula la ventilación minuto a minuto?
+= El nivel de CO2 en la sangre
+- El nivel de glucosa en la sangre
+- La concentración de sodio
+- La temperatura corporal
+X: Los quimiorreceptores centrales detectan el CO2 (a través del pH) y ajustan la ventilación con gran precisión; el oxígeno pesa más cuando baja mucho.
+q: In a healthy person, what is the main chemical stimulus regulating breathing from minute to minute?
+= The level of CO2 in the blood
+- The blood glucose level
+- The sodium concentration
+- Body temperature
+x: Central chemoreceptors sense CO2 (via pH) and fine-tune ventilation; oxygen matters more once it falls a lot.
+
+@fisiologia|pro|el-pulmon/el-control-de-la-respiracion/|carotídeos
+Q: ¿Qué receptores responden principalmente a la hipoxemia y estimulan la ventilación?
+= Los quimiorreceptores periféricos de los cuerpos carotídeos
+- Los quimiorreceptores centrales del bulbo
+- Los receptores de estiramiento pulmonar
+- Los barorreceptores aórticos
+X: Los cuerpos carotídeos (y en menor medida los aórticos) detectan la caída de la presión arterial de oxígeno; los centrales responden sobre todo al CO2 y al pH.
+q: Which receptors respond mainly to hypoxaemia and stimulate breathing?
+= The peripheral chemoreceptors of the carotid bodies
+- The central chemoreceptors of the medulla
+- Lung stretch receptors
+- Aortic baroreceptors
+x: The carotid bodies (and to a lesser extent the aortic bodies) sense falling arterial oxygen; the central receptors respond mainly to CO2 and pH.
+
+@fisiologia|pro|el-pulmon/la-circulacion-pulmonar/|vasoconstricción
+Q: ¿Cómo responden las arterias pulmonares a la hipoxia alveolar?
+= Con vasoconstricción, que desvía la sangre hacia zonas mejor ventiladas
+- Con vasodilatación, como las arterias sistémicas
+- No responden a la hipoxia
+- Con trombosis local
+X: La vasoconstricción pulmonar hipóxica ajusta la perfusión a la ventilación. Si la hipoxia es global y mantenida, contribuye a la hipertensión pulmonar.
+q: How do the pulmonary arteries respond to alveolar hypoxia?
+= With vasoconstriction, diverting blood to better-ventilated areas
+- With vasodilatation, like systemic arteries
+- They do not respond to hypoxia
+- With local thrombosis
+x: Hypoxic pulmonary vasoconstriction matches perfusion to ventilation. If hypoxia is global and sustained, it contributes to pulmonary hypertension.
+
+@fisiologia|pro|el-pulmon/la-circulacion-pulmonar/|presión
+Q: Comparada con la circulación sistémica, ¿cómo es la circulación pulmonar?
+= De baja presión y baja resistencia
+- De alta presión y alta resistencia
+- De presión igual a la aórtica
+- De alta presión y baja capacidad
+X: El ventrículo derecho bombea todo el gasto cardiaco a un circuito de baja presión (media en torno a 14 mmHg), con vasos finos y muy distensibles.
+q: Compared with the systemic circulation, what is the pulmonary circulation like?
+= Low pressure and low resistance
+- High pressure and high resistance
+- Same pressure as the aorta
+- High pressure and low capacity
+x: The right ventricle pumps the whole cardiac output into a low-pressure circuit (mean around 14 mmHg), with thin, highly distensible vessels.
+
+@fisiologia|pro|el-pulmon/el-oxigeno-y-el-dioxido-de-carbono-en-la-sangre/|hemoglobina
+Q: ¿Cómo se transporta la mayor parte del oxígeno en la sangre?
+= Unido a la hemoglobina de los glóbulos rojos
+- Disuelto en el plasma
+- Como bicarbonato
+- Unido a la albúmina
+X: Más del 98 % del oxígeno viaja unido a la hemoglobina; la fracción disuelta es mínima, aunque es la que mide la PaO2.
+q: How is most oxygen carried in the blood?
+= Bound to haemoglobin in red blood cells
+- Dissolved in plasma
+- As bicarbonate
+- Bound to albumin
+x: More than 98% of oxygen travels bound to haemoglobin; the dissolved fraction is tiny, although that is what PaO2 measures.
+
+@fisiologia|pro|el-pulmon/el-oxigeno-y-el-dioxido-de-carbono-en-la-sangre/|bicarbonato
+Q: ¿En qué forma se transporta principalmente el CO2 en la sangre?
+= Como bicarbonato
+- Unido a la hemoglobina como carboxihemoglobina
+- Disuelto como gas en su mayor parte
+- Unido a las plaquetas
+X: La mayor parte del CO2 se convierte en bicarbonato gracias a la anhidrasa carbónica; una parte menor va unida a la hemoglobina (carbamino) o disuelta.
+q: In what form is CO2 mainly carried in the blood?
+= As bicarbonate
+- Bound to haemoglobin as carboxyhaemoglobin
+- Mostly dissolved as gas
+- Bound to platelets
+x: Most CO2 is turned into bicarbonate by carbonic anhydrase; a smaller part is bound to haemoglobin (carbamino) or dissolved.
+
+@fisiologia|est|el-pulmon/la-pleura/|pleura
+Q: ¿Qué es la pleura?
+= La membrana doble que recubre el pulmón y la cara interna del tórax
+- El cartílago que sostiene la tráquea
+- La capa de músculo que rodea los bronquios
+- El tejido que separa los alvéolos entre sí
+X: La pleura tiene dos hojas, visceral y parietal, separadas por una fina capa de líquido que permite que el pulmón se deslice al respirar.
+q: What is the pleura?
+= The double membrane covering the lung and the inside of the chest wall
+- The cartilage supporting the trachea
+- The muscle layer around the bronchi
+- The tissue separating alveoli from each other
+x: The pleura has two layers, visceral and parietal, separated by a thin film of fluid that lets the lung slide as we breathe.
+
+@fisiologia|est|el-pulmon/las-vias-respiratorias/|nariz
+Q: Además de conducir el aire, ¿qué hace la nariz con el aire inspirado?
+= Lo calienta, lo humedece y lo filtra
+- Extrae oxígeno de él
+- Le añade dióxido de carbono
+- Lo enfría y lo seca
+X: La nariz acondiciona el aire antes de que llegue a los pulmones; respirar por la boca, por ejemplo con el ejercicio, lleva aire más frío y seco a los bronquios.
+q: Apart from conducting air, what does the nose do to inhaled air?
+= It warms, humidifies and filters it
+- It extracts oxygen from it
+- It adds carbon dioxide to it
+- It cools and dries it
+x: The nose conditions air before it reaches the lungs; mouth breathing, for example during exercise, brings colder, drier air to the bronchi.
+
+@fisiologia|est|el-pulmon/el-pulmon-que-envejece/|retracción elástica
+Q: ¿Qué le ocurre al pulmón con el envejecimiento normal?
+= Pierde elasticidad y el FEV1 disminuye poco a poco
+- Gana alvéolos nuevos
+- Aumenta su capacidad de difusión
+- El FEV1 aumenta cada década
+X: Desde los 25-30 años la función pulmonar desciende lentamente: se pierde retracción elástica, se debilitan los músculos y la pared torácica se vuelve más rígida.
+q: What happens to the lung with normal ageing?
+= It loses elasticity and FEV1 falls gradually
+- It grows new alveoli
+- Its diffusing capacity increases
+- FEV1 rises every decade
+x: From the age of 25-30, lung function declines slowly: elastic recoil is lost, muscles weaken and the chest wall becomes stiffer.
+
+@fisiologia|pro|el-pulmon/el-pulmon-del-deportista-y-en-altura/|altitud
+Q: ¿Qué ocurre con la presión parcial de oxígeno del aire inspirado al subir a gran altitud?
+= Disminuye, porque baja la presión barométrica aunque el porcentaje de oxígeno sigue siendo del 21 %
+- Aumenta, porque el aire es más puro
+- No cambia, porque el porcentaje de oxígeno es el mismo
+- Disminuye, porque el aire tiene menos del 21 % de oxígeno
+X: En altura el aire sigue teniendo un 21 % de oxígeno, pero la presión total es menor, de modo que cada respiración aporta menos presión de oxígeno.
+q: What happens to the partial pressure of inspired oxygen at high altitude?
+= It falls, because barometric pressure drops even though oxygen is still 21%
+- It rises, because the air is purer
+- It does not change, because the oxygen percentage is the same
+- It falls, because air holds less than 21% oxygen
+x: At altitude air is still 21% oxygen, but total pressure is lower, so each breath delivers less oxygen pressure.
+
+@fisiologia|pro|el-pulmon/alveolos-e-intercambio-de-gases/|perfusión
+Q: ¿Cuál es la causa más frecuente de hipoxemia en las enfermedades pulmonares?
+= El desequilibrio entre ventilación y perfusión
+- La hipoventilación alveolar pura
+- La altitud
+- El cortocircuito intracardiaco
+X: El desajuste ventilación-perfusión explica la hipoxemia de la EPOC, el asma, la neumonía o la embolia; suele corregirse bien con oxígeno, a diferencia del cortocircuito.
+q: What is the most common cause of hypoxaemia in lung disease?
+= Ventilation-perfusion mismatch
+- Pure alveolar hypoventilation
+- Altitude
+- Intracardiac shunt
+x: Ventilation-perfusion mismatch explains the hypoxaemia of COPD, asthma, pneumonia or embolism; it usually responds well to oxygen, unlike shunt.
+
+@fisiologia|est|el-pulmon/las-vias-respiratorias/|bronquiolos
+Q: ¿Cómo se llaman las vías aéreas más pequeñas, sin cartílago, que llevan el aire a los alvéolos?
+= Bronquiolos
+- Bronquios principales
+- Laringe
+- Tráquea
+X: Los bronquiolos son ramas de menos de 2 mm sin cartílago; terminan en los bronquiolos respiratorios y los conductos alveolares.
+q: What are the smallest airways, without cartilage, that carry air to the alveoli called?
+= Bronchioles
+- Main bronchi
+- Larynx
+- Trachea
+x: Bronchioles are branches under 2 mm wide with no cartilage; they end in respiratory bronchioles and alveolar ducts.
+
+@fisiologia|pro|el-pulmon/como-respiramos/|distensibilidad
+Q: ¿Qué expresa la distensibilidad (compliance) pulmonar?
+= El cambio de volumen que se consigue por cada cambio de presión
+- La velocidad máxima del flujo espiratorio
+- La cantidad de CO2 eliminada por minuto
+- La resistencia de las vías aéreas
+X: Una distensibilidad baja (pulmón rígido, como en la fibrosis) exige más presión para el mismo volumen; en el enfisema está aumentada por la pérdida de tejido elástico.
+q: What does lung compliance express?
+= The change in volume obtained for each change in pressure
+- Peak expiratory flow speed
+- The amount of CO2 removed per minute
+- Airway resistance
+x: Low compliance (a stiff lung, as in fibrosis) needs more pressure for the same volume; in emphysema it is increased by the loss of elastic tissue.

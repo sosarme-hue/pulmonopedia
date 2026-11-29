@@ -1,0 +1,279 @@
+@cancer|est|enfermedades/cancer-de-pulmon/|tabaco
+Q: ¿Cuál es el principal factor de riesgo del cáncer de pulmón?
+= El tabaco
+- El consumo de café
+- El uso de teléfonos móviles
+- La falta de sueño
+X: El tabaco causa en torno al 85 % de los cánceres de pulmón; otros factores son el radón, el amianto, la contaminación y los antecedentes familiares.
+q: What is the main risk factor for lung cancer?
+= Smoking
+- Coffee drinking
+- Mobile phone use
+- Lack of sleep
+x: Smoking causes around 85% of lung cancers; other factors are radon, asbestos, air pollution and family history.
+
+@cancer|est|cuidar-los-pulmones/aire-de-casa-humos-moho-y-radon/|radón
+Q: ¿Qué gas radiactivo natural, que puede acumularse en las casas, es la segunda causa de cáncer de pulmón?
+= El radón
+- El oxígeno
+- El nitrógeno
+- El helio
+X: El radón procede del terreno, sobre todo granítico (Galicia, oeste peninsular); se mide con detectores y se reduce ventilando y sellando el suelo.
+q: Which natural radioactive gas, which can build up in homes, is the second cause of lung cancer?
+= Radon
+- Oxygen
+- Nitrogen
+- Helium
+x: Radon comes from the ground, especially granite areas; it is measured with detectors and reduced by ventilation and sealing the floor.
+
+@cancer|est|enfermedades/cancer-de-pulmon/|no microcítico
+Q: ¿Qué tipo de cáncer de pulmón es el más frecuente?
+= El cáncer de pulmón no microcítico
+- El cáncer microcítico
+- El mesotelioma
+- El tumor carcinoide
+X: El no microcítico supone en torno al 85 % de los casos; el adenocarcinoma es su subtipo más frecuente, también en no fumadores.
+q: Which type of lung cancer is most common?
+= Non-small cell lung cancer
+- Small cell lung cancer
+- Mesothelioma
+- Carcinoid tumour
+x: Non-small cell accounts for around 85% of cases; adenocarcinoma is its commonest subtype, also in non-smokers.
+
+@cancer|pro|enfermedades/cancer-de-pulmon/|adenocarcinoma
+Q: ¿Qué subtipo histológico predomina en el cáncer de pulmón de personas que nunca han fumado?
+= El adenocarcinoma
+- El carcinoma epidermoide
+- El carcinoma microcítico
+- El carcinoma de células grandes
+X: El adenocarcinoma es el más común en general y especialmente en no fumadores, en quienes son frecuentes alteraciones como EGFR o ALK.
+q: Which histological subtype predominates in lung cancer in people who have never smoked?
+= Adenocarcinoma
+- Squamous cell carcinoma
+- Small cell carcinoma
+- Large cell carcinoma
+x: Adenocarcinoma is the commonest overall and especially in never-smokers, in whom alterations such as EGFR or ALK are frequent.
+
+@cancer|pro|tratamientos/terapias-dirigidas-e-inmunoterapia/|osimertinib
+Q: Adenocarcinoma avanzado con mutación activadora de EGFR. ¿Qué tratamiento de primera línea se usa habitualmente?
+= Osimertinib
+- Quimioterapia con cisplatino sola siempre
+- Radioterapia holocraneal profiláctica
+- Nintedanib
+X: Los inhibidores de tirosina cinasa de EGFR, como osimertinib, superan a la quimioterapia en estos pacientes; por eso hay que estudiar los biomarcadores antes de tratar.
+q: Advanced adenocarcinoma with an activating EGFR mutation. Which first-line treatment is usually used?
+= Osimertinib
+- Cisplatin chemotherapy alone always
+- Prophylactic whole-brain radiotherapy
+- Nintedanib
+x: EGFR tyrosine kinase inhibitors, such as osimertinib, outperform chemotherapy in these patients, which is why biomarkers must be tested before treatment.
+
+@cancer|pro|tratamientos/terapias-dirigidas-e-inmunoterapia/|PD-L1
+Q: ¿Qué biomarcador se mide para orientar la inmunoterapia en el cáncer de pulmón no microcítico sin alteraciones dirigibles?
+= La expresión de PD-L1
+- El antígeno prostático específico
+- La alfa-fetoproteína
+- La troponina
+X: Con PD-L1 de 50 % o más, la inmunoterapia sola puede ser suficiente en primera línea; con menos, se combina con quimioterapia.
+q: Which biomarker is measured to guide immunotherapy in non-small cell lung cancer without targetable alterations?
+= PD-L1 expression
+- Prostate-specific antigen
+- Alpha-fetoprotein
+- Troponin
+x: With PD-L1 of 50% or more, immunotherapy alone can be enough in first line; with less, it is combined with chemotherapy.
+
+@cancer|pro|tratamientos/terapias-dirigidas-e-inmunoterapia/|ALK
+Q: ¿Qué alteración genética del cáncer de pulmón se trata con alectinib o lorlatinib?
+= La traslocación de ALK
+- La mutación de KRAS G12C
+- La mutación BRCA2
+- La amplificación de HER2 en exclusiva
+X: Los inhibidores de ALK logran respuestas largas, incluso en metástasis cerebrales; KRAS G12C tiene sus propios inhibidores (sotorasib, adagrasib).
+q: Which lung cancer genetic alteration is treated with alectinib or lorlatinib?
+= ALK rearrangement
+- KRAS G12C mutation
+- BRCA2 mutation
+- HER2 amplification only
+x: ALK inhibitors achieve long responses, even in brain metastases; KRAS G12C has its own inhibitors (sotorasib, adagrasib).
+
+@cancer|pro|diagnostico/cribado-del-cancer-de-pulmon/|baja dosis
+Q: ¿Qué prueba ha demostrado reducir la mortalidad por cáncer de pulmón en fumadores y exfumadores de alto riesgo?
+= La TC de tórax de baja dosis
+- La radiografía de tórax anual
+- La citología de esputo
+- Los marcadores tumorales en sangre
+X: Los ensayos NLST y NELSON mostraron menos muertes por cáncer de pulmón con TC de baja dosis; la radiografía y la citología no lo consiguieron.
+q: Which test has been shown to reduce lung cancer mortality in high-risk smokers and ex-smokers?
+= Low-dose chest CT
+- Annual chest X-ray
+- Sputum cytology
+- Blood tumour markers
+x: The NLST and NELSON trials showed fewer lung cancer deaths with low-dose CT; X-ray and cytology did not achieve this.
+
+@cancer|pro|enfermedades/nodulo-pulmonar/|Fleischner
+Q: ¿Qué guía se usa para decidir el seguimiento de los nódulos pulmonares hallados de forma casual?
+= Las recomendaciones de la Sociedad Fleischner
+- Los criterios de Light
+- La escala de Wells
+- Los criterios de Anthonisen
+X: Fleischner propone el seguimiento según tamaño, tipo (sólido o subsólido) y riesgo del paciente; en programas de cribado se usa Lung-RADS.
+q: Which guideline is used to decide follow-up of incidentally found lung nodules?
+= The Fleischner Society recommendations
+- Light's criteria
+- The Wells score
+- The Anthonisen criteria
+x: Fleischner sets follow-up by size, type (solid or subsolid) and patient risk; screening programmes use Lung-RADS.
+
+@cancer|est|enfermedades/nodulo-pulmonar/|benignos
+Q: La mayoría de los nódulos pulmonares pequeños hallados por casualidad, ¿qué son?
+= Benignos
+- Metástasis
+- Cánceres de pulmón avanzados
+- Mesoteliomas
+X: Más del 95 % de los nódulos pequeños casuales son benignos (cicatrices, granulomas, ganglios); el seguimiento con TC sirve para comprobar que no crecen.
+q: What are most small lung nodules found by chance?
+= Benign
+- Metastases
+- Advanced lung cancers
+- Mesotheliomas
+x: More than 95% of small incidental nodules are benign (scars, granulomas, lymph nodes); CT follow-up checks they do not grow.
+
+@cancer|pro|enfermedades/cancer-de-pulmon-microcitico/|neuroendocrino
+Q: ¿Qué caracteriza al cáncer de pulmón microcítico?
+= Es un tumor neuroendocrino agresivo, muy ligado al tabaco y con diseminación precoz
+- Es el más frecuente en no fumadores
+- Crece muy despacio y casi nunca da metástasis
+- Se trata casi siempre solo con cirugía
+X: El microcítico supone cerca del 15 %; suele diagnosticarse con enfermedad extendida y responde al principio a quimioinmunoterapia, aunque recae con frecuencia.
+q: What characterises small cell lung cancer?
+= It is an aggressive neuroendocrine tumour, strongly linked to smoking, that spreads early
+- It is the commonest in never-smokers
+- It grows very slowly and rarely spreads
+- It is almost always treated with surgery alone
+x: Small cell accounts for about 15%; it is usually diagnosed at an extensive stage and initially responds to chemo-immunotherapy, though it often relapses.
+
+@cancer|pro|enfermedades/cancer-de-pulmon-microcitico/|ADH
+Q: ¿Qué síndrome paraneoplásico se asocia típicamente al cáncer microcítico y causa hiponatremia?
+= El síndrome de secreción inadecuada de ADH (SIADH)
+- La hipercalcemia por péptido relacionado con la PTH
+- La acromegalia
+- El síndrome de Cushing por tumor suprarrenal
+X: El SIADH es típico del microcítico; la hipercalcemia por PTHrP se asocia más al carcinoma epidermoide.
+q: Which paraneoplastic syndrome is typically linked to small cell cancer and causes hyponatraemia?
+= Syndrome of inappropriate ADH secretion (SIADH)
+- Hypercalcaemia from PTH-related peptide
+- Acromegaly
+- Cushing's syndrome from an adrenal tumour
+x: SIADH is typical of small cell; hypercalcaemia from PTHrP is more linked to squamous cell carcinoma.
+
+@cancer|pro|novedades/nuevos-tratamientos-del-microcitico/|tarlatamab
+Q: ¿Qué es el tarlatamab, aprobado en el cáncer microcítico en recaída?
+= Un anticuerpo biespecífico que une linfocitos T a células tumorales con DLL3
+- Un inhibidor de EGFR
+- Un antifibrótico
+- Una vacuna preventiva
+X: Tarlatamab acerca los linfocitos T a las células tumorales que expresan DLL3; mejoró la supervivencia frente a la quimioterapia en segunda línea.
+q: What is tarlatamab, approved for relapsed small cell lung cancer?
+= A bispecific antibody linking T cells to tumour cells expressing DLL3
+- An EGFR inhibitor
+- An antifibrotic
+- A preventive vaccine
+x: Tarlatamab brings T cells to tumour cells expressing DLL3; it improved survival over chemotherapy in second line.
+
+@cancer|pro|tratamientos/cirugia-del-cancer-de-pulmon/|lobectomía
+Q: ¿Cuál ha sido la cirugía estándar del cáncer de pulmón no microcítico en estadio inicial?
+= La lobectomía con linfadenectomía
+- La neumonectomía en todos los casos
+- La pleurodesis
+- La traqueostomía
+X: La lobectomía, cada vez más por videotoracoscopia o robótica, es el estándar; en tumores periféricos de hasta 2 cm la segmentectomía ha mostrado resultados equivalentes.
+q: What has been the standard surgery for early-stage non-small cell lung cancer?
+= Lobectomy with lymph node dissection
+- Pneumonectomy in every case
+- Pleurodesis
+- Tracheostomy
+x: Lobectomy, increasingly by video-assisted or robotic surgery, is the standard; in peripheral tumours up to 2 cm, segmentectomy has shown equivalent results.
+
+@cancer|pro|tratamientos/radioterapia-toracica/|SBRT
+Q: Paciente con cáncer de pulmón periférico en estadio I que no puede operarse. ¿Qué tratamiento local es de elección?
+= La radioterapia estereotáctica corporal (SBRT)
+- La quimioterapia sola
+- La observación sin tratamiento
+- La radioterapia holocraneal
+X: La SBRT da dosis altas en pocas sesiones con gran precisión y consigue un control local muy alto en tumores pequeños inoperables.
+q: Patient with peripheral stage I lung cancer who cannot have surgery. Which local treatment is preferred?
+= Stereotactic body radiotherapy (SBRT)
+- Chemotherapy alone
+- Observation without treatment
+- Whole-brain radiotherapy
+x: SBRT gives high doses in a few sessions with great precision and achieves very high local control in small inoperable tumours.
+
+@cancer|pro|novedades/inmunoterapia-perioperatoria-y-terapias-dirigidas/|perioperatoria
+Q: ¿Qué estrategia ha mejorado los resultados del cáncer de pulmón no microcítico operable en estadios II-III?
+= La quimioinmunoterapia perioperatoria (antes y, en algunos esquemas, después de la cirugía)
+- Retrasar la cirugía un año
+- Sustituir la cirugía por antibióticos
+- Radioterapia holocraneal profiláctica a todos
+X: Añadir inmunoterapia a la quimioterapia antes de la cirugía aumenta las respuestas patológicas completas y la supervivencia libre de eventos.
+q: Which strategy has improved outcomes in operable stage II-III non-small cell lung cancer?
+= Perioperative chemo-immunotherapy (before and, in some schemes, after surgery)
+- Delaying surgery for a year
+- Replacing surgery with antibiotics
+- Prophylactic whole-brain radiotherapy for all
+x: Adding immunotherapy to chemotherapy before surgery increases complete pathological responses and event-free survival.
+
+@cancer|pro|enfermedades/tumores-carcinoides-y-del-mediastino/|timoma
+Q: ¿Qué tumor es el más frecuente del mediastino anterior en adultos y puede asociarse a miastenia gravis?
+= El timoma
+- El neurinoma
+- El quiste broncogénico
+- El mesotelioma
+X: El timoma se localiza en el mediastino anterior; hasta un tercio de los pacientes tiene miastenia gravis.
+q: Which tumour is the commonest in the adult anterior mediastinum and may be linked to myasthenia gravis?
+= Thymoma
+- Neurinoma
+- Bronchogenic cyst
+- Mesothelioma
+x: Thymoma sits in the anterior mediastinum; up to a third of patients have myasthenia gravis.
+
+@cancer|pro|enfermedades/tumores-carcinoides-y-del-mediastino/|carcinoide
+Q: ¿Qué caracteriza al tumor carcinoide típico de pulmón?
+= Es un tumor neuroendocrino de bajo grado, a menudo central, que puede causar hemoptisis o neumonías de repetición
+- Es el tumor más agresivo de pulmón
+- Solo aparece en grandes fumadores mayores
+- Se trata siempre con quimioterapia
+X: El carcinoide típico tiene buen pronóstico con cirugía; puede obstruir un bronquio y dar neumonías en la misma zona.
+q: What characterises a typical lung carcinoid tumour?
+= It is a low-grade neuroendocrine tumour, often central, that can cause haemoptysis or recurrent pneumonia
+- It is the most aggressive lung tumour
+- It appears only in older heavy smokers
+- It is always treated with chemotherapy
+x: Typical carcinoid has a good prognosis with surgery; it can block a bronchus and cause pneumonia in the same area.
+
+@cancer|est|enfermedades/hemoptisis/|hemoptisis
+Q: ¿Qué es la hemoptisis?
+= Expulsar sangre con la tos procedente de las vías respiratorias
+- Vomitar sangre del estómago
+- Sangrar por la nariz
+- Tener sangre en la orina
+X: La hemoptisis procede de los pulmones o los bronquios; hay que distinguirla de la hematemesis (digestiva) y del sangrado nasal. En fumadores obliga a descartar cáncer.
+q: What is haemoptysis?
+= Coughing up blood from the airways
+- Vomiting blood from the stomach
+- A nosebleed
+- Blood in the urine
+x: Haemoptysis comes from the lungs or bronchi; it must be told apart from haematemesis (digestive) and nosebleeds. In smokers, cancer must be ruled out.
+
+@cancer|pro|tratamientos/cuidados-paliativos-respiratorios/|opioides
+Q: ¿Qué fármacos a dosis bajas alivian la disnea refractaria en enfermedades respiratorias avanzadas?
+= Los opioides, como la morfina
+- Los antibióticos
+- Los antihistamínicos
+- Los diuréticos en todos los casos
+X: La morfina a dosis bajas reduce la sensación de falta de aire sin causar depresión respiratoria relevante cuando se ajusta bien; se combina con medidas como el ventilador de mano.
+q: Which drugs at low doses relieve refractory breathlessness in advanced lung disease?
+= Opioids, such as morphine
+- Antibiotics
+- Antihistamines
+- Diuretics in every case
+x: Low-dose morphine reduces the feeling of breathlessness without significant respiratory depression when well titrated; it is combined with measures such as a hand-held fan.

@@ -8,6 +8,8 @@ health: si
 grupo: Habits
 rel: tratamientos/tratamiento-del-tabaquismo, farmacos/farmacos-para-dejar-de-fumar, guias-de-actuacion/tabaquismo, enfermedades/epoc, enfermedades/cancer-de-pulmon, cuidar-los-pulmones/cigarrillo-electronico-vapeo-y-tabaco-calentado
 ---
+**Important** Pulmonopedia has a full [quit smoking](../../deshabituacion-tabaquica/) section with 18 in-depth pages: [why quitting is hard](../../deshabituacion-tabaquica/por-que-cuesta-dejar-de-fumar/), [a step-by-step plan](../../deshabituacion-tabaquica/plan-para-dejar-de-fumar/), [withdrawal](../../deshabituacion-tabaquica/sindrome-de-abstinencia/), [varenicline](../../deshabituacion-tabaquica/vareniclina/), [cytisine](../../deshabituacion-tabaquica/citisina/), [patches and gum](../../deshabituacion-tabaquica/terapia-sustitutiva-con-nicotina/), [relapse](../../deshabituacion-tabaquica/recaidas/) and [where to get help](../../deshabituacion-tabaquica/donde-pedir-ayuda/).
+
 ## Why it matters most
 
 Tobacco is the **leading preventable cause of lung disease**. It causes around **nine in ten cases of [lung cancer](../../enfermedades/cancer-de-pulmon/)** and is by far the main risk factor for [COPD](../../enfermedades/epoc/) and [emphysema](../../enfermedades/enfisema-y-deficit-de-alfa-1-antitripsina/). It also worsens [asthma](../../enfermedades/asma/), multiplies respiratory infections and slows recovery from [pneumonia](../../enfermedades/neumonia-adquirida-en-la-comunidad/) and [tuberculosis](../../enfermedades/tuberculosis/).

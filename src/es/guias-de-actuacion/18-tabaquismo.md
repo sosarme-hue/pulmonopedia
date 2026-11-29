@@ -17,6 +17,8 @@ rel: tratamientos/tratamiento-del-tabaquismo, farmacos/farmacos-para-dejar-de-fu
 
 Esta ficha es un **resumen divulgativo** de las guías vigentes, pensado para pacientes informados y profesionales de atención primaria. **El tratamiento concreto lo decide el equipo médico** con cada persona.
 
+**Importante** Pulmonopedia tiene una sección completa de [deshabituación tabáquica](../../deshabituacion-tabaquica/), con 18 fichas a fondo: [por qué cuesta dejarlo](../../deshabituacion-tabaquica/por-que-cuesta-dejar-de-fumar/), [el plan paso a paso](../../deshabituacion-tabaquica/plan-para-dejar-de-fumar/), [síndrome de abstinencia](../../deshabituacion-tabaquica/sindrome-de-abstinencia/), [vareniclina](../../deshabituacion-tabaquica/vareniclina/), [citisina](../../deshabituacion-tabaquica/citisina/), [parches y chicles](../../deshabituacion-tabaquica/terapia-sustitutiva-con-nicotina/), [recaídas](../../deshabituacion-tabaquica/recaidas/) y [dónde pedir ayuda](../../deshabituacion-tabaquica/donde-pedir-ayuda/).
+
 ## Guía de referencia
 
 | Documento | Sociedad | Año | Aportación |

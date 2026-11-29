@@ -15,6 +15,8 @@ rel: cuidar-los-pulmones/dejar-de-fumar, farmacos/farmacos-para-dejar-de-fumar, 
 - **How it works:** Varenicline, cytisine, nicotine replacement therapy and bupropion reduce cravings and withdrawal; with professional support, the chances of success are two to three times higher.
 - **When to get help:** Now. Book an appointment with your GP or ask at your pharmacy or local stop-smoking service; you do not need to wait until you feel "completely ready".
 
+**Important** Pulmonopedia has a full [quit smoking](../../deshabituacion-tabaquica/) section with 18 in-depth pages: [why quitting is hard](../../deshabituacion-tabaquica/por-que-cuesta-dejar-de-fumar/), [a step-by-step plan](../../deshabituacion-tabaquica/plan-para-dejar-de-fumar/), [withdrawal](../../deshabituacion-tabaquica/sindrome-de-abstinencia/), [varenicline](../../deshabituacion-tabaquica/vareniclina/), [cytisine](../../deshabituacion-tabaquica/citisina/), [patches and gum](../../deshabituacion-tabaquica/terapia-sustitutiva-con-nicotina/), [relapse](../../deshabituacion-tabaquica/recaidas/) and [where to get help](../../deshabituacion-tabaquica/donde-pedir-ayuda/).
+
 ## Why smoking is treated as a medical condition
 
 Smoking is not just a habit: it is **nicotine dependence**, recognised as a disorder in medical classifications. Nicotine reaches the brain in about 10 seconds and stimulates nicotinic receptors in the reward pathway, which release dopamine. Over time, the brain adapts and, without nicotine, **withdrawal symptoms** appear (irritability, anxiety, poor sleep, difficulty concentrating, increased appetite) along with intense cravings. On top of this come the automatic routines (coffee, driving, after meals) and the emotional side.

@@ -17,6 +17,8 @@ rel: tratamientos/tratamiento-del-tabaquismo, farmacos/farmacos-para-dejar-de-fu
 
 This page is an **educational summary** of current guidelines for informed patients and primary care professionals. **The specific treatment is decided by the healthcare team** with each person.
 
+**Important** Pulmonopedia has a full [quit smoking](../../deshabituacion-tabaquica/) section with 18 in-depth pages: [why quitting is hard](../../deshabituacion-tabaquica/por-que-cuesta-dejar-de-fumar/), [a step-by-step plan](../../deshabituacion-tabaquica/plan-para-dejar-de-fumar/), [withdrawal](../../deshabituacion-tabaquica/sindrome-de-abstinencia/), [varenicline](../../deshabituacion-tabaquica/vareniclina/), [cytisine](../../deshabituacion-tabaquica/citisina/), [patches and gum](../../deshabituacion-tabaquica/terapia-sustitutiva-con-nicotina/), [relapse](../../deshabituacion-tabaquica/recaidas/) and [where to get help](../../deshabituacion-tabaquica/donde-pedir-ayuda/).
+
 ## Reference guidelines
 
 | Document | Society | Year | Contribution |

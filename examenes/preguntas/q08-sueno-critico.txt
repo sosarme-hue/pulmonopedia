@@ -1,0 +1,279 @@
+@sueno|est|enfermedades/apnea-obstructiva-del-sueno/|ronquidos
+Q: ¿Cuáles son síntomas típicos de la apnea obstructiva del sueño?
+= Ronquidos fuertes, pausas respiratorias observadas y somnolencia de día
+- Fiebre alta y tos con flemas
+- Dolor de rodilla y rigidez matutina
+- Picor de ojos y estornudos
+X: Las pausas durante el sueño fragmentan el descanso; además de somnolencia, la apnea se asocia a hipertensión, arritmias y accidentes de tráfico.
+q: What are typical symptoms of obstructive sleep apnoea?
+= Loud snoring, witnessed pauses in breathing and daytime sleepiness
+- High fever and productive cough
+- Knee pain and morning stiffness
+- Itchy eyes and sneezing
+x: Pauses during sleep fragment rest; besides sleepiness, apnoea is linked to high blood pressure, arrhythmias and road accidents.
+
+@sueno|pro|valores-normales/indice-de-apnea-hipopnea/|30
+Q: ¿A partir de qué índice de apnea-hipopnea (IAH) se considera grave la apnea del sueño en adultos?
+= 30 o más eventos por hora
+- 5 o más eventos por hora
+- 10 o más eventos por hora
+- 100 o más eventos por hora
+X: IAH de 5 a 14 es leve, de 15 a 29 moderada y de 30 o más grave; el tratamiento depende también de los síntomas y del riesgo cardiovascular.
+q: From which apnoea-hypopnoea index (AHI) is sleep apnoea considered severe in adults?
+= 30 or more events per hour
+- 5 or more events per hour
+- 10 or more events per hour
+- 100 or more events per hour
+x: AHI of 5 to 14 is mild, 15 to 29 moderate and 30 or more severe; treatment also depends on symptoms and cardiovascular risk.
+
+@sueno|est|valores-normales/escalas-de-disnea-y-cuestionarios/|Epworth
+Q: ¿Qué cuestionario mide la somnolencia diurna?
+= La escala de Epworth
+- El test de Fagerström
+- La escala mMRC
+- El cuestionario CAT
+X: La escala de Epworth puntúa de 0 a 24 la probabilidad de dormirse en situaciones cotidianas; más de 10 indica somnolencia excesiva.
+q: Which questionnaire measures daytime sleepiness?
+= The Epworth scale
+- The Fagerström test
+- The mMRC scale
+- The CAT questionnaire
+x: The Epworth scale scores from 0 to 24 the chance of dozing in everyday situations; above 10 indicates excessive sleepiness.
+
+@sueno|est|tratamientos/cpap/|CPAP
+Q: ¿Cuál es el tratamiento más eficaz de la apnea obstructiva del sueño moderada o grave con síntomas?
+= La CPAP (presión positiva continua en la vía aérea)
+- Los somníferos
+- Los antibióticos
+- El oxígeno solo por gafas nasales
+X: La CPAP mantiene abierta la vía aérea con aire a presión; elimina las apneas y la somnolencia si se usa la mayor parte de la noche.
+q: What is the most effective treatment for symptomatic moderate or severe obstructive sleep apnoea?
+= CPAP (continuous positive airway pressure)
+- Sleeping pills
+- Antibiotics
+- Oxygen alone by nasal prongs
+x: CPAP keeps the airway open with pressurised air; it eliminates apnoeas and sleepiness if used most of the night.
+
+@sueno|pro|tratamientos/dispositivos-y-cirugia-para-la-apnea/|avance mandibular
+Q: ¿Qué alternativa a la CPAP es útil en la apnea leve-moderada o en quien no tolera la CPAP?
+= El dispositivo de avance mandibular
+- La traqueostomía como primera opción
+- La oxigenoterapia nocturna aislada
+- Los corticoides orales
+X: El dispositivo de avance mandibular, hecho a medida, adelanta la mandíbula y amplía la vía aérea; otras opciones son la terapia posicional o la estimulación del hipogloso.
+q: Which alternative to CPAP is useful in mild-moderate apnoea or in those who cannot tolerate CPAP?
+= A mandibular advancement device
+- Tracheostomy as first choice
+- Night-time oxygen alone
+- Oral corticosteroids
+x: A custom-made mandibular advancement device moves the jaw forward and widens the airway; other options are positional therapy or hypoglossal nerve stimulation.
+
+@sueno|pro|novedades/tirzepatida-y-apnea-del-sueno/|tirzepatida
+Q: ¿Qué fármaco fue el primero aprobado para la apnea obstructiva del sueño en adultos con obesidad?
+= La tirzepatida
+- El modafinilo
+- La melatonina
+- El zolpidem
+X: La tirzepatida, agonista GIP/GLP-1, redujo de forma importante el IAH gracias a la pérdida de peso en los ensayos SURMOUNT-OSA.
+q: Which drug was the first approved for obstructive sleep apnoea in adults with obesity?
+= Tirzepatide
+- Modafinil
+- Melatonin
+- Zolpidem
+x: Tirzepatide, a GIP/GLP-1 agonist, markedly reduced AHI through weight loss in the SURMOUNT-OSA trials.
+
+@sueno|pro|enfermedades/apnea-central-del-sueno/|Cheyne-Stokes
+Q: ¿A qué enfermedad se asocia típicamente la respiración de Cheyne-Stokes?
+= La insuficiencia cardiaca
+- El asma alérgica
+- La neumonía neumocócica
+- La rinitis
+X: La respiración de Cheyne-Stokes alterna fases de respiración creciente y decreciente con apneas centrales; es frecuente en la insuficiencia cardiaca y tras un ictus.
+q: Which disease is Cheyne-Stokes breathing typically linked to?
+= Heart failure
+- Allergic asthma
+- Pneumococcal pneumonia
+- Rhinitis
+x: Cheyne-Stokes breathing alternates waxing and waning breathing with central apnoeas; it is common in heart failure and after a stroke.
+
+@sueno|pro|enfermedades/sindrome-de-obesidad-hipoventilacion/|45 mmHg
+Q: ¿Qué define el síndrome de obesidad-hipoventilación?
+= Obesidad con IMC de 30 o más e hipercapnia diurna (PaCO2 mayor de 45 mmHg) sin otra causa
+- Obesidad con saturación normal y sin síntomas
+- Hipocapnia en personas delgadas
+- Apnea leve sin obesidad
+X: Suele coexistir con apnea obstructiva; se trata con presión positiva (CPAP o ventilación no invasiva) y pérdida de peso.
+q: What defines obesity hypoventilation syndrome?
+= Obesity with BMI 30 or more and daytime hypercapnia (PaCO2 above 45 mmHg) with no other cause
+- Obesity with normal saturation and no symptoms
+- Hypocapnia in thin people
+- Mild apnoea without obesity
+x: It usually coexists with obstructive apnoea; it is treated with positive pressure (CPAP or non-invasive ventilation) and weight loss.
+
+@sueno|est|enfermedades/insuficiencia-respiratoria/|60 mmHg
+Q: ¿Qué cifra de PaO2 respirando aire ambiente define la insuficiencia respiratoria?
+= Menos de 60 mmHg
+- Menos de 100 mmHg
+- Más de 80 mmHg
+- Menos de 90 mmHg
+X: Una PaO2 menor de 60 mmHg (saturación aproximada del 90 %) define la insuficiencia respiratoria; si además la PaCO2 supera 45-50 mmHg, es hipercápnica.
+q: Which PaO2 breathing room air defines respiratory failure?
+= Below 60 mmHg
+- Below 100 mmHg
+- Above 80 mmHg
+- Below 90 mmHg
+x: A PaO2 below 60 mmHg (saturation about 90%) defines respiratory failure; if PaCO2 also exceeds 45-50 mmHg, it is hypercapnic.
+
+@sueno|pro|guias-de-actuacion/oxigenoterapia/|55 mmHg
+Q: En un paciente con EPOC estable, ¿cuándo está indicada la oxigenoterapia crónica domiciliaria?
+= Con PaO2 en reposo de 55 mmHg o menos (o de 56-59 con cor pulmonale o poliglobulia)
+- Con cualquier saturación menor del 97 %
+- Siempre que haya disnea al subir escaleras
+- Solo durante las agudizaciones
+X: La oxigenoterapia crónica al menos 15-16 horas al día prolonga la vida en estos pacientes; con desaturaciones solo al esfuerzo no ha demostrado ese beneficio.
+q: In a patient with stable COPD, when is long-term home oxygen indicated?
+= With resting PaO2 of 55 mmHg or less (or 56-59 with cor pulmonale or polycythaemia)
+- With any saturation below 97%
+- Whenever there is breathlessness on stairs
+- Only during exacerbations
+x: Long-term oxygen for at least 15-16 hours a day prolongs life in these patients; with desaturation only on exertion it has not shown that benefit.
+
+@sueno|pro|enfermedades/sindrome-de-distres-respiratorio-agudo/|Berlín
+Q: ¿Qué criterios han definido clásicamente el síndrome de distrés respiratorio agudo (SDRA)?
+= Los criterios de Berlín (inicio agudo, infiltrados bilaterales, PaO2/FiO2 baja, no explicado solo por fallo cardiaco)
+- Los criterios de Light
+- Los criterios de Duke
+- La escala de Wells
+X: La definición de Berlín clasifica el SDRA por la relación PaO2/FiO2; la nueva definición global de 2023 la amplía a pacientes con alto flujo y a la SpO2.
+q: Which criteria have classically defined acute respiratory distress syndrome (ARDS)?
+= The Berlin criteria (acute onset, bilateral infiltrates, low PaO2/FiO2, not explained by heart failure alone)
+- Light's criteria
+- Duke criteria
+- The Wells score
+x: The Berlin definition grades ARDS by the PaO2/FiO2 ratio; the 2023 global definition extends it to patients on high flow and to SpO2.
+
+@sueno|pro|tratamientos/ventilacion-mecanica-y-ecmo/|prono
+Q: En el SDRA moderado-grave, ¿qué medida ha demostrado reducir la mortalidad junto con la ventilación protectora?
+= El decúbito prono durante muchas horas al día
+- La hiperventilación con volúmenes altos
+- La sedación sin ventilación
+- Los antibióticos profilácticos
+X: El prono mejora la oxigenación y redistribuye la ventilación; se combina con volúmenes corrientes bajos (unos 6 ml/kg de peso ideal) y presión meseta limitada.
+q: In moderate-severe ARDS, which measure has been shown to reduce mortality along with protective ventilation?
+= Prone positioning for many hours a day
+- Hyperventilation with high volumes
+- Sedation without ventilation
+- Prophylactic antibiotics
+x: Prone positioning improves oxygenation and redistributes ventilation; it is combined with low tidal volumes (about 6 ml/kg ideal body weight) and limited plateau pressure.
+
+@sueno|pro|tratamientos/ventilacion-mecanica-y-ecmo/|6 ml/kg
+Q: ¿Qué volumen corriente se recomienda en la ventilación protectora del SDRA?
+= Unos 6 ml/kg de peso ideal
+- 15 ml/kg de peso real
+- 20 ml/kg de peso ideal
+- 2 ml/kg de peso real
+X: Los volúmenes bajos reducen la lesión pulmonar inducida por el ventilador y la mortalidad; se calculan sobre el peso ideal, según talla y sexo.
+q: Which tidal volume is recommended in protective ventilation for ARDS?
+= About 6 ml/kg of ideal body weight
+- 15 ml/kg of actual weight
+- 20 ml/kg of ideal weight
+- 2 ml/kg of actual weight
+x: Low volumes reduce ventilator-induced lung injury and mortality; they are calculated on ideal body weight, from height and sex.
+
+@sueno|pro|tratamientos/ventilacion-mecanica-no-invasiva/|neuromusculares
+Q: Además de la EPOC, ¿en qué pacientes es útil la ventilación no invasiva domiciliaria?
+= En enfermedades neuromusculares, de la caja torácica y en la obesidad-hipoventilación con hipercapnia
+- En el asma leve intermitente
+- En la rinitis alérgica
+- En la neumonía leve tratada en casa
+X: La ventilación no invasiva nocturna mejora síntomas y supervivencia en la ELA y otras enfermedades neuromusculares o de la pared torácica con hipoventilación.
+q: Besides COPD, in which patients is home non-invasive ventilation useful?
+= Neuromuscular and chest wall diseases, and obesity hypoventilation with hypercapnia
+- Mild intermittent asthma
+- Allergic rhinitis
+- Mild pneumonia treated at home
+x: Night-time non-invasive ventilation improves symptoms and survival in ALS and other neuromuscular or chest wall diseases with hypoventilation.
+
+@sueno|pro|enfermedades/enfermedades-neuromusculares-y-respiracion/|tos
+Q: En enfermedades neuromusculares, ¿qué medida ayuda a evitar infecciones cuando la tos es débil?
+= La tos asistida, manual o con un asistente mecánico de la tos
+- Los antitusivos a dosis altas
+- La restricción de líquidos
+- El reposo en decúbito supino estricto
+X: Un pico de flujo de tos bajo indica riesgo de retener secreciones; el asistente mecánico (insuflación-exsuflación) imita una tos eficaz.
+q: In neuromuscular diseases, which measure helps prevent infections when cough is weak?
+= Assisted cough, manual or with a mechanical cough assist device
+- High-dose cough suppressants
+- Fluid restriction
+- Strict lying flat on the back
+x: A low peak cough flow means risk of retained secretions; the mechanical insufflation-exsufflation device mimics an effective cough.
+
+@sueno|est|valores-normales/saturacion-de-oxigeno/|94
+Q: ¿Qué saturación de oxígeno se considera normal en un adulto sano a nivel del mar?
+= Entre el 95 y el 100 %
+- Entre el 80 y el 85 %
+- Entre el 70 y el 80 %
+- Exactamente el 100 % siempre
+X: Una SpO2 de 95-100 % es normal; en los mayores y en la EPOC puede ser algo menor. Por debajo de 92 % conviene valoración médica.
+q: What oxygen saturation is normal in a healthy adult at sea level?
+= Between 95 and 100%
+- Between 80 and 85%
+- Between 70 and 80%
+- Always exactly 100%
+x: SpO2 of 95-100% is normal; in older people and in COPD it may be a little lower. Below 92% medical assessment is advisable.
+
+@sueno|est|valores-normales/frecuencia-respiratoria/|12
+Q: ¿Cuál es la frecuencia respiratoria normal de un adulto en reposo?
+= Entre 12 y 20 respiraciones por minuto
+- Entre 30 y 40 respiraciones por minuto
+- Entre 4 y 6 respiraciones por minuto
+- Más de 50 respiraciones por minuto
+X: Una frecuencia respiratoria alta (taquipnea) es uno de los signos más precoces de gravedad y forma parte de escalas como CURB-65 o NEWS.
+q: What is the normal breathing rate of an adult at rest?
+= Between 12 and 20 breaths per minute
+- Between 30 and 40 breaths per minute
+- Between 4 and 6 breaths per minute
+- More than 50 breaths per minute
+x: A high breathing rate (tachypnoea) is one of the earliest signs of severity and is part of scores such as CURB-65 or NEWS.
+
+@sueno|pro|enfermedades/lesiones-por-inhalacion-y-vapeo/|oxígeno al 100
+Q: ¿Cuál es el tratamiento inicial de la intoxicación por monóxido de carbono?
+= Oxígeno al 100 % con mascarilla de alta concentración
+- Antibióticos intravenosos
+- Broncodilatadores solos
+- Diuréticos
+X: El oxígeno al 100 % acelera la eliminación del CO; la cámara hiperbárica se reserva para casos graves, embarazo o síntomas neurológicos.
+q: What is the initial treatment of carbon monoxide poisoning?
+= 100% oxygen by high-concentration mask
+- Intravenous antibiotics
+- Bronchodilators alone
+- Diuretics
+x: 100% oxygen speeds CO removal; hyperbaric oxygen is kept for severe cases, pregnancy or neurological symptoms.
+
+@sueno|pro|tratamientos/trasplante-pulmonar/|disfunción crónica
+Q: ¿Cuál es la principal causa que limita la supervivencia a largo plazo tras un trasplante pulmonar?
+= La disfunción crónica del injerto (bronquiolitis obliterante)
+- La hipertensión arterial
+- La anemia ferropénica
+- La artrosis
+X: La disfunción crónica del injerto pulmonar, sobre todo en forma de bronquiolitis obliterante, es la principal causa de mortalidad tardía tras el trasplante.
+q: What mainly limits long-term survival after lung transplant?
+= Chronic lung allograft dysfunction (bronchiolitis obliterans)
+- High blood pressure
+- Iron-deficiency anaemia
+- Osteoarthritis
+x: Chronic lung allograft dysfunction, mainly as bronchiolitis obliterans, is the leading cause of late death after transplant.
+
+@sueno|pro|enfermedades/mal-de-altura/|nifedipino
+Q: ¿Qué fármaco se usa en la prevención o tratamiento del edema pulmonar de gran altitud, además de descender?
+= Nifedipino
+- Furosemida
+- Salbutamol en exclusiva
+- Omeprazol
+X: El nifedipino reduce la presión arterial pulmonar; lo esencial es descender y dar oxígeno. La acetazolamida previene el mal agudo de montaña.
+q: Which drug is used to prevent or treat high-altitude pulmonary oedema, besides descending?
+= Nifedipine
+- Furosemide
+- Salbutamol only
+- Omeprazole
+x: Nifedipine lowers pulmonary arterial pressure; the key is to descend and give oxygen. Acetazolamide prevents acute mountain sickness.

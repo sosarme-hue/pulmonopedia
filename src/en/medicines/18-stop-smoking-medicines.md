@@ -15,6 +15,8 @@ rel: tratamientos/tratamiento-del-tabaquismo, guias-de-actuacion/tabaquismo, cui
 - **How much they help:** compared with trying unaided, they more than double the chance of still being smoke-free at 6-12 months; the most effective options are varenicline or a patch combined with fast-acting nicotine, always with behavioural support.
 - **Safety:** they are far safer than continuing to smoke. The large EAGLES study (2016) showed no more serious psychiatric problems with varenicline or bupropion than with placebo.
 
+**Important** Pulmonopedia has a full [quit smoking](../../deshabituacion-tabaquica/) section with 18 in-depth pages: [why quitting is hard](../../deshabituacion-tabaquica/por-que-cuesta-dejar-de-fumar/), [a step-by-step plan](../../deshabituacion-tabaquica/plan-para-dejar-de-fumar/), [withdrawal](../../deshabituacion-tabaquica/sindrome-de-abstinencia/), [varenicline](../../deshabituacion-tabaquica/vareniclina/), [cytisine](../../deshabituacion-tabaquica/citisina/), [patches and gum](../../deshabituacion-tabaquica/terapia-sustitutiva-con-nicotina/), [relapse](../../deshabituacion-tabaquica/recaidas/) and [where to get help](../../deshabituacion-tabaquica/donde-pedir-ayuda/).
+
 ## Why they help
 
 Nicotine reaches the brain about 10-20 seconds after each puff and binds to **α4β2 nicotinic receptors**, releasing dopamine in reward circuits. Over time the brain adapts: when nicotine levels fall, irritability, anxiety, poor concentration, increased appetite, insomnia and an **intense urge to smoke** appear. This withdrawal syndrome peaks in the first week and usually settles within 2-4 weeks, although occasional cravings can last for months.
@@ -39,7 +41,7 @@ In Spain, according to the 2020 European Health Survey, almost **one in five adu
 - In the **EAGLES** study (Anthenelli et al., *Lancet* 2016, about 8,000 people with and without psychiatric illness), continuous abstinence in weeks 9-12 was **33.5%** with varenicline, 22.6% with bupropion, 23.4% with the nicotine patch and 12.5% with placebo.
 - **Side effects**: **nausea** (around 30%, almost always mild and less if taken with food), vivid dreams, insomnia, headache, constipation.
 - The dose is reduced in severe kidney impairment. It can be an option for people with COPD, stable heart disease or stable psychiatric conditions, with follow-up.
-- In 2021 the original brand (Champix) was withdrawn because an impurity (a nitrosamine) exceeded the acceptable limit; the problem lay in manufacturing, not in the active substance. **Generic** varenicline has since been marketed in several countries. In Spain it is funded for people who meet National Health System criteria (generally, highly dependent smokers enrolled in a support programme). In the UK it is again available through NHS stop smoking services; check current availability locally.
+- In 2021 the original brand (Champix) was withdrawn because an impurity (a nitrosamine) exceeded the acceptable limit; the problem lay in manufacturing, not in the active substance. **Generic** varenicline has since been marketed in several countries. In Spain it returned in June 2024 as a generic funded by the National Health System for people who meet its criteria (enrolled in a support programme, 10 or more cigarettes a day and a Fagerström score of 7 or more, one funded attempt a year). In the UK it is again available through NHS stop smoking services; check current availability locally.
 
 ## Cytisine (cytisinicline)
 
