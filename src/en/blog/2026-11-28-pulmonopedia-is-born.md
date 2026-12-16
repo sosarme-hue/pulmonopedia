@@ -64,7 +64,7 @@ Pulmonopedia **does not replace your healthcare team**; it does not make diagnos
 
 ## Write to us
 
-This is only the beginning. If you find a mistake, miss a topic or would like to contribute, write to us at [partenopides@gmail.com](mailto:partenopides@gmail.com).
+This is only the beginning. If you find a mistake, miss a topic or would like to contribute, write to us at [info@medpedia.net](mailto:info@medpedia.net).
 
 ## Sources
 
